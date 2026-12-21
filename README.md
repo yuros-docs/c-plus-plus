@@ -1,2 +1,2 @@
-# numpy
-documentation numpy language assigned by class b
+# c++
+documentation c++ language assigned by class b
