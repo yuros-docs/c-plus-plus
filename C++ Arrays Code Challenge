@@ -1,0 +1,30 @@
+| date | 2026-12-27 |
+| title | Array Code Challenge |
+| group | Array |
+| sorts | 1 |
+| terms | programing |
+| owner | Nayla Nurhafizah |
+| description | untuk menyimpan dan mengakses beberapa tipe data yang sama dalam satu variabel |
+
+## General 
+Array merupakan kumpulan data yang disimpan dalam satu variabel dengan tipe data yang sama. Setiap elemen di dalam aray memiliki nomor indeks yang digunakan untuk mengakses datanya. Indeks array dimulai dari angka 0, jika array memiliki lima elemen, indeks terakhir adalah 4.
+
+## Attribute
+kode program:
+  #include <iostream>
+  using namespace std ;
+
+  int main() {
+             //1) Declare an int array named numbers with 5 elements
+
+            // 2) Set numbers [0] to 10
+           //  3) Set numbers [4] to 50
+
+          //   4) Print numbers [0]
+         //    5) Print numbers [4]
+
+           return 0;
+        }  
+Pada kode program tersebut array numbers dibuat untuk menampung lima elemen bertipe data int. Kemudian nilai 10 dimasukkan ke elemen pertama (numbers[0]) dan nilai 50 ke elemen terakhir (numbers[4]). Setelah itu, keddua nilai ditampilkan menggunakan cout.
+
+
