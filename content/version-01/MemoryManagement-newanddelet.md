@@ -316,9 +316,19 @@ int main() {
 
 
 ## Security and Privacy
-Lupa delete, menghapus memori dua kali, atau memakai pointer setelah dihapus dapat menyebabkan kebocoran memori, crash, dan celah keamanan.
+Memori yang dibuat dengan `new` harus dikembalikan dengan `delete` atau `delete[]` agar tidak terjadi memory leak yang membuat program lambat atau crash. Data masukan pengguna, seperti nama tamu, sebaiknya dipakai seperlunya.
+
 ## Technical Summary
-* Array: new[] dan delete[]
-* Setiap new harus dipasangkan dengan satu delete
+Pembahasan ini menjelaskan `new` dan `delete` untuk mengalokasikan dan membebaskan memori dinamis, termasuk pada *array*, serta risiko memory leak.
+
+## Spesifications
+Alokasi: `new`, `new[]`
+Pembebasan: `delete`, `delete[]`
+Tipe data: `int`, `string`
+Perulangan: `for`
+
+## Compability
+`new` dan `delete` digunakan bersama pointer, array, dan perulangan. 
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_memory_management_new.asp
+W3Schools - C++ Memory Mgmt - new and delete. https://www.w3schools.com/cpp/cpp_memory_management_new.asp
