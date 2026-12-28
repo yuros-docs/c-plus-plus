@@ -89,3 +89,19 @@ cout << ptr << "\n";
     356
     0xdfed8
     0xdfed8
+
+## Security and Privacy
+Pointer yang tidak diinisialisasi atau menunjuk variabel yang sudah tidak ada dapat menyebabkan crash dan celah keamanan.
+
+## Technical Summary
+* Deklarasi: tipe* ptr = &variabel;
+* &variabel mengambil alamat memori
+* ptr berisi alamat, sedangkan *ptr mengakses nilai di alamat tersebut
+* Pointer dapat diubah untuk menunjuk variabel lain
+
+## Specifications
+standar bahasa C++
+
+## References
+https://www.w3schools.com/cpp/cpp_pointers.asp 
+
