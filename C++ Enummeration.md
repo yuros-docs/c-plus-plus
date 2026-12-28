@@ -1,10 +1,12 @@
-| date | 2026-12-27 |
-| title | C++ Enumeration |
-| group | enum |
-| sorts | 1 |
-| terms | programing |
-| owner | Nayla Nurhafizah |
-| description | untuk membuat kumpulan konstanta bernama agar nilai mudah dipahami |
+---
+date: 2026-12-27 
+title: C++ Enumeration 
+group: enums 
+sorts: 3
+terms: programing 
+owner: Nayla Nurhafizah 
+description: untuk membuat kumpulan konstanta bernama agar nilai mudah dipahami 
+---
 
 ## General
 Enum adalah tipe khusus untuk menyimpann sekelompok konstanta, yaitu nilai yang tidak bisa diubah saat program berjalan. Nama enum berasal dari enumeration yang artinya daftar yang disebutkan satu persatu. 
