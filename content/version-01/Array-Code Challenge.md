@@ -146,5 +146,5 @@ Indeks valid: 0 sampai jumlah - 1
 Array merupakan bagian dasar C++ dan dapat digunakan pada compiler umum seperti GCC, Clang, dan MSVC. *Array* dapat digunakan bersama perulangan, fungsi, dan struct.
 
 ## References
-Microsoft Learn. (n.d.). Arrays (C++). https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
+W3Schools - C++ Arrays. https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
 
