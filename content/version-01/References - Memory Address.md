@@ -54,3 +54,17 @@ cout << &stok;
 
     Output:
     0x7ffe12
+
+## Privacy and Security
+Alamat memori yang ditampilkan ke pengguna atau log dapat membantu pihak tidak bertanggung jawab mengeksploitasi program.
+
+## Technical Summary
+• Mengambil alamat: &variabel
+• Alamat biasanya ditampilkan dalam format heksadesimal
+• Reference memiliki alamat yang sama dengan variabel aslinya ketika diakses dengan &
+
+## Specificatios
+standar bahasa C++
+
+## References
+https://www.w3schools.com/cpp/cpp_references_memory.asp 
