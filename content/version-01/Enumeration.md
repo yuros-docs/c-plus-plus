@@ -214,15 +214,18 @@ int main() {
     Hari Senin
 
 ## Security and Privacy
-Enum membatasi pilihan nilai, tetapi data masukan tetap harus divalidasi sebelum diubah menjadi enum.
+Enum membuat nilai berupa konstanta yang tidak bisa diubah saat program berjalan. Pastikan setiap `case` pada `switch` sesuai dengan itemnya, dan hati-hati menampilkan data pribadi.
 
 ## Techinal Summary
-* Deklarasi: enum Nama { ITEM1, ITEM2 };
-* Membuat variabel: Nama variabel = ITEM1;
-* Nilai default dimulai dari 0 dan bertambah 1
+Pembahasan ini menjelaskan *enum* untuk membuat kumpulan konstanta bernama, meliputi nilai bawaan, pemberian nilai sendiri, dan penggunaannya dalam `switch`.
 
 ## Specifications
-standar bahasa C++
+Kata kunci: `enum`
+Tipe nilai: konstanta bilangan bulat
+Nilai awal bawaan: 0
+
+## Compability
+Enum merupakan bagian dasar C++ dan dapat digunakan bersama variabel, `if`, dan `switch`.
 
 ## References
-https://www.w3schools.com/cpp/cpp_enum.asp 
+W3Schools - C++ Enum: https://www.w3schools.com/cpp/cpp_enum.asp 
