@@ -96,15 +96,18 @@ cout << baju << "\n";
     Kemeja
 
 ## Privacy and Security
-Reference dapat mengubah data asli.
+Perubahan pada reference juga mengubah variabel aslinya, karena keduanya mengacu pada lokasi memori yang sama. Ubah nilai melalui reference hanya jika data asli memang ingin diubah.
 
 ## Technical Summary
-• Deklarasi: tipe &nama = variabel;
-• Reference tidak bisa dipindahkan untuk merujuk variabel lain
-• Perubahan pada reference berlaku pada variabel asli
+Pembahasan ini menjelaskan reference sebagai nama lain dari variabel yang sudah ada, meliputi cara membuatnya dan mengubah nilai asli melalui reference.
 
 ## Specifications
-standar bahasa C++
+Tipe data: `string`
+Deklarasi: `tipe &nama = variabel;`
+Tidak dapat dipindahkan ke variabel lain
+
+## Compability
+Reference merupakan bagian dasar C++ dan dapat digunakan bersama variabel, fungsi, dan struct.
 
 ## References
-https://www.w3schools.com/cpp/cpp_references.asp 
+W3School - C++ References. https://www.w3schools.com/cpp/cpp_references.asp 
