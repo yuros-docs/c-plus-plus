@@ -126,3 +126,12 @@ cout << aplikasi << "\n";
     Spotify
     Canva
     Canva
+## Security and Privacy
+Mengubah nilai lewat pointer yang tidak valid dapat merusak data, membuat program crash, atau membuka celah keamanan.
+## Technical Summary
+* Deklarasi: tipe* ptr = &variabel;
+* Membaca nilai: *ptr
+* Mengubah nilai: *ptr = nilaiBaru;
+* Perubahan melalui *ptr berlaku pada variabel asli
+## Reverances
+https://www.w3schools.com/cpp/cpp_pointers_modify.asp
