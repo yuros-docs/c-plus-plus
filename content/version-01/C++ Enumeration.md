@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28
 title: C++ Enumeration 
-group: enum 
+group: enums
 sorts: 3
 terms: programing 
 owner: Nayla Nurhafizah 
