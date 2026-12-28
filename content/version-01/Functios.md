@@ -177,11 +177,20 @@ int main() {
     Paket sedang dalam perjalanan
 
 ## Security and Privacy
-Validasi data yang diterima fungsi agar tidak menimbulkan kesalahan atau celah keamanan
+Function hanya berjalan ketika dipanggil. Pastikan fungsi sudah dideklarasikan sebelum dipanggil dan nama yang dipanggil sesuai agar program tidak error.
+
 ## Technical Summary
-* Deklarasi: returnType namaFungsi(parameter);
-* Panggil fungsinamaFungsi();
-* void berarti tidak mengembalikan nilai
+Pembahasan ini menjelaskan function untuk mengelompokkan kode, meliputi cara membuat, memanggil, serta memisahkan declaration dan definition.
+
+##  Spesifications
+Tipe kembali: `void`
+Deklarasi: `void namaFungsi();`
+Pemanggilan: `namaFungsi();`
+Fungsi utama: `main()`
+
+## Compability
+Function merupakan bagian dasar C++ dan dapat digunakan bersama variabel, percabangan, perulangan, dan class.
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_pointers_modify.asp
+W3Schools - C++ Functions. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
     
