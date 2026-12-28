@@ -126,12 +126,20 @@ cout << aplikasi << "\n";
     Spotify
     Canva
     Canva
+    
 ## Security and Privacy
-Mengubah nilai lewat pointer yang tidak valid dapat merusak data, membuat program crash, atau membuka celah keamanan.
+Mengubah nilai melalui `*ptr` juga mengubah variabel aslinya. Pastikan pointer menunjuk variabel yang benar.
+
 ## Technical Summary
-* Deklarasi: tipe* ptr = &variabel;
-* Membaca nilai: *ptr
-* Mengubah nilai: *ptr = nilaiBaru;
-* Perubahan melalui *ptr berlaku pada variabel asli
+Pembahasan ini menjelaskan cara membaca dan mengubah nilai variabel asli melalui pointer menggunakan `*ptr`.
+
+##Specifications
+Tipe data: `int`, `string`
+Membaca nilai: `*ptr`
+Mengubah nilai: `*ptr = nilaiBaru;
+
+## Compability
+Perubahan nilai melalui pointer dapat digunakan bersama variabel, fungsi, dan array.
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_pointers_modify.asp
+W3Schools - C++ Modify Pointers. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
