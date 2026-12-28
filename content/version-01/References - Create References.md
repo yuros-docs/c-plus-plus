@@ -94,3 +94,17 @@ cout << baju << "\n";
     Outpu:
     Kemeja
     Kemeja
+
+## Privacy and Security
+Reference dapat mengubah data asli.
+
+## Technical Summary
+• Deklarasi: tipe &nama = variabel;
+• Reference tidak bisa dipindahkan untuk merujuk variabel lain
+• Perubahan pada reference berlaku pada variabel asli
+
+## Specifications
+standar bahasa C++
+
+## References
+https://www.w3schools.com/cpp/cpp_references.asp 
