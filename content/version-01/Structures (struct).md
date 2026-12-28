@@ -200,15 +200,17 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
     Perpustakaan Depok
     5000
 ## Security and privacy
-Tidak ada
+Struct menyimpan beberapa data dalam satu kelompok, termasuk data pribadi seperti nama dan umur pada contoh data karyawan dan mahasiswa. Setiap member diakses dengan tanda titik (.), jadi tampilkan hanya data yang diperlukan.
 
 ## Techinical summary
-* Eklarasi: struct Nama { tipe member; };
-* Membuat variabel: Nama variabel;
-* Akses member: variabel.member
+Pembahasan ini menjelaskan *struct* untuk mengelompokkan beberapa data berbeda tipe, meliputi pembuatan structure, akses member, dan penggunaan satu structure untuk banyak variabel.
 
 ## Spesification
-Standar bahasa C++
+Kata kunci: `struct`
+Tipe data member: `int`, `string`, `bool`
+
+## Compability
+Struct dapat digunakan bersama array, fungsi, dan pointer.
 
 ## Reference
-https://www.w3schools.com/cpp/cpp_structs.asp
+W3School-C++ Structures https://www.w3schools.com/cpp/cpp_structs.asp
