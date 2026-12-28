@@ -199,3 +199,16 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
     Output:
     Perpustakaan Depok
     5000
+## Security and privacy
+Tidak ada
+
+## Techinical summary
+* Eklarasi: struct Nama { tipe member; };
+* Membuat variabel: Nama variabel;
+* Akses member: variabel.member
+
+## Spesification
+Standar bahasa C++
+
+## Reference
+https://www.w3schools.com/cpp/cpp_structs.asp
