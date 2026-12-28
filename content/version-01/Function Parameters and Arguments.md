@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28
-title: Function Parameters adn Arguments
+title: Function Parameters and Arguments
 group: Function
 sorts: 13
 terms: programing 
