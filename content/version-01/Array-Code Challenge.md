@@ -130,3 +130,17 @@ int main() {
 Output: 
 88
 101
+
+## Security and Privacy
+Array di C++ tidak memeriksa batas indeks, sehingga akses di luar indeks yang valid dapat menyebabkan program crash dan data rusak.
+
+## Technical Summary 
+* Deklarasi: tipe nama[jumlah];
+* Akses elemen: nama[indeks]
+* Elemen disimpan berurutan di memori
+
+## Spesifications 
+Standart bahasa c++
+
+## References
+https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
