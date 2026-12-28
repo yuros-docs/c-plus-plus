@@ -313,3 +313,12 @@ int main() {
     Museum Wayang
     Museum Nasional
     Museum Tekstil
+
+
+## Security and Privacy
+Lupa delete, menghapus memori dua kali, atau memakai pointer setelah dihapus dapat menyebabkan kebocoran memori, crash, dan celah keamanan.
+## Technical Summary
+* Array: new[] dan delete[]
+* Setiap new harus dipasangkan dengan satu delete
+## Reverances
+https://www.w3schools.com/cpp/cpp_memory_management_new.asp
