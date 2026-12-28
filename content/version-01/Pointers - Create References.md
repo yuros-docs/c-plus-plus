@@ -94,14 +94,16 @@ cout << ptr << "\n";
 Pointer yang tidak diinisialisasi atau menunjuk variabel yang sudah tidak ada dapat menyebabkan crash dan celah keamanan.
 
 ## Technical Summary
-* Deklarasi: tipe* ptr = &variabel;
-* &variabel mengambil alamat memori
-* ptr berisi alamat, sedangkan *ptr mengakses nilai di alamat tersebut
-* Pointer dapat diubah untuk menunjuk variabel lain
+Pembahasan ini menjelaskan *pointer* sebagai variabel yang menyimpan alamat memori, meliputi deklarasi, pengambilan alamat, dan penulisan pointer.
 
 ## Specifications
-standar bahasa C++
+Tipe data: `int`, `string`
+Deklarasi: `tipe* ptr = &variabel;`
+Operator alamat: `&`
+
+## Compability
+Pointer merupakan bagian dasar C++ dan dapat digunakan bersama variabel, array, fungsi, dan memori dinamis.
 
 ## References
-https://www.w3schools.com/cpp/cpp_pointers.asp 
+W3Schools - C++ Pointers. https://www.w3schools.com/cpp/cpp_pointers.asp 
 
