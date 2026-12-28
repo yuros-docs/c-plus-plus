@@ -56,15 +56,19 @@ cout << &stok;
     0x7ffe12
 
 ## Privacy and Security
-Alamat memori yang ditampilkan ke pengguna atau log dapat membantu pihak tidak bertanggung jawab mengeksploitasi program.
+Operator `&` menampilkan lokasi penyimpanan variabel di memori. Tampilkan alamat memori hanya jika diperlukan, misalnya saat mempelajari references dan pointers.
 
 ## Technical Summary
-• Mengambil alamat: &variabel
-• Alamat biasanya ditampilkan dalam format heksadesimal
-• Reference memiliki alamat yang sama dengan variabel aslinya ketika diakses dengan &
+Pembahasan ini menjelaskan memory address, yaitu lokasi penyimpanan variabel di memori, serta cara menampilkannya menggunakan operator `&`.
 
 ## Specificatios
-standar bahasa C++
+Tipe data: `int`, `double`, `string`
+Operator: `&`
+Format tampilan: heksadesimal
+Nilai alamat: dapat berbeda setiap program dijalankan
+
+## Compability
+Operator `&` dapat digunakan pada GCC, Clang, dan MSVC bersama variabel, reference, dan pointer.
 
 ## References
-https://www.w3schools.com/cpp/cpp_references_memory.asp 
+W3School - C++ References-Memory Address. https://www.w3schools.com/cpp/cpp_references_memory.asp 
