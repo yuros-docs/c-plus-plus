@@ -113,10 +113,19 @@ int main() {
     I have Capybara
 
 ## Security and Privacy
-Validasi argumen yang berasal dari masukan pengguna
+Parameter menerima data dari luar fungsi, seperti nama dan nilai siswa. Kirim argumen yang sesuai dengan parameter, dan tampilkan data pribadi hanya jika diperlukan.
+
 ## Technical Summary
-* Parameter: variabel pada definisi fungsi
-* Argumen: nilai yang dikirim saat fungsi dipanggil
-* Beberapa parameter dipisahkan dengan koma
+Pembahasan ini menjelaskan parameter dan argumen untuk mengirim data ke dalam fungsi, baik satu maupun beberapa nilai.
+
+## Specifications
+Tipe data: `string`, `int`
+Parameter: variabel pada definisi fungsi
+Argumen: nilai saat fungsi dipanggil
+Pemisah: koma
+
+## Compability
+Parameter fungsi dapat menggunakan berbagai tipe data, termasuk array, reference, pointer, dan struct. Bahasa C juga mendukung parameter.
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_memory_management.asp
+W3Schools - C++ Functions Parameters and Arguments.(https://www.w3schools.com/cpp/cpp_function_param.asp)
