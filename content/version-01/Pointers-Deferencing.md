@@ -75,15 +75,18 @@ string penyanyi = "Raisa";
   cout << *ptr << "\n";
 
 ## Security and Privacy 
-tidak ada
+Dereference dengan operator `*` membuka nilai yang tersimpan pada alamat yang ditunjuk pointer. Pastikan pointer menunjuk variabel yang benar agar nilai yang ditampilkan sesuai.
 
 ## Technical Summary
-&variabel mengambil alamat memori
-ptr mengakses nilai pada alamat yang disimpan ptr
-ptr = nilaiBaru; mengubah nilai variabel asli
+Pembahasan ini menjelaskan dereference untuk mengambil nilai dari alamat yang disimpan pointer menggunakan operator `*`.
 
 ## Spesifacitions
-standart bahasa C++
+Tipe data: `string`
+Operator alamat: `&`
+Operator dereference: `*`
+
+## Compability
+Dereference digunakan bersama pointer pada berbagai tipe data dan didukung GCC, Clang, serta MSVC.
 
 ## Refences
-https://www.w3schools.com/cpp/cpp_pointers_dereference.asp
+W3Schools - C++ Pointers-Deference. https://www.w3schools.com/cpp/cpp_pointers_dereference.asp
