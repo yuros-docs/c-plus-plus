@@ -177,5 +177,13 @@ int main() {
     Output:
     4 bytes
     4 bytes
-    8 bytes
-    1 bytes
+
+## Security and Privacy
+pengelolaan memori yang salah dapat menyebabkan kebocoran memori, crash, atau terbukanya data ke pihak lain
+## Technical Summary
+* sizeof(variabel) atau sizeof(tipe) menghasilkan ukuran dalam byte
+* Variabel lokal biasa dikelola otomatis
+* Memori dinamis dibuat dengan new dan dilepas dengan delete
+* Ukuran int, float, dan double dapat berbeda tergantung sistem
+## Reverances
+https://www.w3schools.com/cpp/cpp_memory_management.asp
