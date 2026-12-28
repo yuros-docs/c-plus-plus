@@ -179,11 +179,16 @@ int main() {
     4 bytes
 
 ## Security and Privacy
-pengelolaan memori yang salah dapat menyebabkan kebocoran memori, crash, atau terbukanya data ke pihak lain
+Setiap variabel menggunakan memori dengan ukuran tertentu yang dapat dicek dengan `sizeof`. Data pada contoh, seperti keuangan dan kesehatan, termasuk data pribadi sehingga perlu digunakan dengan hati-hati
+
 ## Technical Summary
-* sizeof(variabel) atau sizeof(tipe) menghasilkan ukuran dalam byte
-* Variabel lokal biasa dikelola otomatis
-* Memori dinamis dibuat dengan new dan dilepas dengan delete
-* Ukuran int, float, dan double dapat berbeda tergantung sistem
+*Pembahasan ini menjelaskan *memory management* dan penggunaan `sizeof` untuk mengetahui ukuran memori suatu variabel atau tipe data.
+
+## Specifications
+Tipe data: `int`, `float`, `double`, `char`
+Operator: `sizeof`
+Satuan: byte
+Ukuran umum: 4, 4, 8, dan 1 byte
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_memory_management.asp
+W3Schools - C++ Memory Management. https://www.w3schools.com/cpp/cpp_memory_management.asp
