@@ -131,8 +131,18 @@ int main() {
     Ketoprak
 
 ## Security and Privacy
-Validasi argumen yang berasal dari masukan pengguna.
+Nilai default dipakai otomatis ketika fungsi dipanggil tanpa argumen. Pastikan nilai default yang ditentukan memang sesuai agar hasil yang ditampilkan tidak keliru.
+
 ## Technical Summary
-* Deklarasi: void fungsi(tipe parameter = nilai);
+Pembahasan ini menjelaskan default parameter, yaitu nilai bawaan yang digunakan ketika fungsi dipanggil tanpa argumen.
+
+## Spesifications
+Tipe data: `string`
+Deklarasi: `tipe parameter = nilai`
+Pemanggilan: dengan atau tanpa argumen
+
+## Compability
+Default parameter didukung compiler C++ seperti GCC, Clang, dan MSVC serta dapat digunakan pada fungsi dan class. 
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_memory_management.asp
+W3Schools - C++ Function-Default Parameters. https://www.w3schools.com/cpp/cpp_function_default.asp 
