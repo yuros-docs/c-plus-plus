@@ -1,10 +1,12 @@
-| date | 2026-12-27 |
-| title | C++ Structure (struct) |
-| group | Array |
-| sorts | 1 |
-| terms | programing |
-| owner | Nayla Nurhafizah |
-| description | untuk menggabungkan beberapa tipe data berbeda dalam satu kelompok |
+---
+date: 2026-12-27 
+title: C++ Structures (struct) 
+group: Structures
+sorts: 2
+terms: programing 
+owner: Nayla Nurhafizah 
+description: untuk menggabungkan beberapa tipe data berbeda dalam satu kelompok 
+---
 
 ## General
 Structures atau struct digunakan untuk mengelompokkan beberapa variabel yang saling berhubungan ke dalam satu tempat. Setiap variabel yang ada di dalam structure disebut sebagai member atau anggota struktur. Berbeda dengan array yang hanya dapat menyimpan data dengan tipe yang sama, struct memungkinkan menggabungkan berbagai tipe data, seperti int, string, dan bool dalam satu kelompok.
