@@ -73,3 +73,17 @@ string penyanyi = "Raisa";
 
   cout << ptr << "\n";
   cout << *ptr << "\n";
+
+## Security and Privacy 
+tidak ada
+
+## Technical Summary
+&variabel mengambil alamat memori
+ptr mengakses nilai pada alamat yang disimpan ptr
+ptr = nilaiBaru; mengubah nilai variabel asli
+
+## Spesifacitions
+standart bahasa C++
+
+## Refences
+https://www.w3schools.com/cpp/cpp_pointers_dereference.asp
