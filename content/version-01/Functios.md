@@ -192,5 +192,5 @@ Fungsi utama: `main()`
 Function merupakan bagian dasar C++ dan dapat digunakan bersama variabel, percabangan, perulangan, dan class.
 
 ## Reverances
-W3Schools - C++ Functions. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
+W3Schools - C++ Functions. https://www.w3schools.com/cpp/cpp_functions.asp
     
