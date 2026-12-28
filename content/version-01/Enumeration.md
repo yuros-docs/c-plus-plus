@@ -212,3 +212,17 @@ int main() {
 
     Output:
     Hari Senin
+
+## Security and Privacy
+Enum membatasi pilihan nilai, tetapi data masukan tetap harus divalidasi sebelum diubah menjadi enum.
+
+## Techinal Summary
+* Deklarasi: enum Nama { ITEM1, ITEM2 };
+* Membuat variabel: Nama variabel = ITEM1;
+* Nilai default dimulai dari 0 dan bertambah 1
+
+## Specifications
+standar bahasa C++
+
+## References
+https://www.w3schools.com/cpp/cpp_enum.asp 
