@@ -111,3 +111,12 @@ int main() {
     I have a Kelinci
     I have a Panda
     I have Capybara
+
+## Security and Privacy
+Validasi argumen yang berasal dari masukan pengguna
+## Technical Summary
+* Parameter: variabel pada definisi fungsi
+* Argumen: nilai yang dikirim saat fungsi dipanggil
+* Beberapa parameter dipisahkan dengan koma
+## Reverances
+https://www.w3schools.com/cpp/cpp_memory_management.asp
