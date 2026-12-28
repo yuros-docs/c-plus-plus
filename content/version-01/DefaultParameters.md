@@ -129,3 +129,10 @@ int main() {
     Bakso
     Mie Ayam
     Ketoprak
+
+## Security and Privacy
+Validasi argumen yang berasal dari masukan pengguna.
+## Technical Summary
+* Deklarasi: void fungsi(tipe parameter = nilai);
+## Reverances
+https://www.w3schools.com/cpp/cpp_memory_management.asp
