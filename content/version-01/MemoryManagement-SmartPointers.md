@@ -139,4 +139,12 @@ int main() {
     10
     10
     2
-    
+
+## Security and Privacy
+Smart pointer mengurangi risiko memory leak dan penghapusan ganda, tetapi tidak menghilangkan semua risiko.
+## Technical Summary
+* Header: <memory>
+* unique_ptr: satu pemilik, tidak bisa disalin.
+* shared_ptr: banyak pemilik jumlahnya
+## Reverances
+https://www.w3schools.com/cpp/cpp_smart_pointers.asp
