@@ -1,10 +1,12 @@
-| date | 2026-12-27 |
-| title | Array Code Challenge |
-| group | Array |
-| sorts | 1 |
-| terms | programing |
-| owner | Nayla Nurhafizah |
-| description | untuk menyimpan dan mengakses beberapa tipe data yang sama dalam satu variabel |
+---
+date: 2026-12-27 
+title: Array Code Challenge 
+group: Array 
+sorts: 1 
+terms: programing 
+owner: Nayla Nurhafizah 
+description: untuk menyimpan dan mengakses beberapa tipe data yang sama dalam satu variabel 
+---
 
 ## General 
 Array merupakan kumpulan data yang disimpan dalam satu variabel dengan tipe data yang sama. Setiap elemen di dalam aray memiliki nomor indeks yang digunakan untuk mengakses datanya. Indeks array dimulai dari angka 0, jika array memiliki lima elemen, indeks terakhir adalah 4.
