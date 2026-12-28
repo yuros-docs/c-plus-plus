@@ -142,9 +142,17 @@ int main() {
 
 ## Security and Privacy
 Smart pointer mengurangi risiko memory leak dan penghapusan ganda, tetapi tidak menghilangkan semua risiko.
+
 ## Technical Summary
-* Header: <memory>
-* unique_ptr: satu pemilik, tidak bisa disalin.
-* shared_ptr: banyak pemilik jumlahnya
+Pembahasan ini menjelaskan *smart pointer* yang membebaskan memori secara otomatis, meliputi `unique_ptr`, `shared_ptr`.
+
+## Specifications
+Header: `<memory>`
+Jenis: `unique_ptr`, `shared_ptr`
+Fungsi: `make_shared`, `make_unique`
+
+## Compability
+Smart pointer merupakan bagian pustaka standar C++11 ke atas dan dapat digunakan bersama class, struct, dan container.
+
 ## Reverances
-https://www.w3schools.com/cpp/cpp_smart_pointers.asp
+W3Schools - C++ Smart Pointers. https://www.w3schools.com/cpp/cpp_smart_pointers.asp
