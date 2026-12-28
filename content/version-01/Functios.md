@@ -176,5 +176,12 @@ int main() {
     Output: 
     Paket sedang dalam perjalanan
 
-  
+## Security and Privacy
+Validasi data yang diterima fungsi agar tidak menimbulkan kesalahan atau celah keamanan
+## Technical Summary
+* Deklarasi: returnType namaFungsi(parameter);
+* Panggil fungsinamaFungsi();
+* void berarti tidak mengembalikan nilai
+## Reverances
+https://www.w3schools.com/cpp/cpp_pointers_modify.asp
     
