@@ -15,29 +15,33 @@ Structures atau struct digunakan untuk mengelompokkan beberapa variabel yang sal
 **Membuat structure** 
 Untuk membuat sebuah structure, gunakan kata kunci struct, kemudian menentukan nama struktur dan menuliskan variabel-variabel yang ingin dimasukkan ke dalamnya. Setelah kurung kurawal ditutup tambahkan tanda (;).
 Kode program:
+```
   struct{
             int myNum;             // member bertipe angka bulat
             string myString;       // member bertipe teks 
         }   myStructure;           // nama variabel structure
-
+```
 **Mengakses member structure**
 Setiap member structure diakses dengan tanda titik (.) setelah nama variabel. Dua baris pertama mengisi nilai, lalu cout untuk menampilkannya. "\n" berfungsi untuk pindah baris.
 Kode program:
+```
   myStructure.myNum = 1;
   myStructure.myString = "Hello World";
 
   cout << myStructure.myNum << "\n";
   cout << myStructure.myString << "\n";
-
+```
 **Satu structure banyak variabel**
 Satu structure dapat digunakan untuk membuat beberapa variabel sekaligus dengan memisahkan namanya menggunakan tanda koma (,). Beberapa variabel dapat memiliki susunan member yang sama, tetapi menyimpan data yang berbeda.
 Kode program:
+```
   struct {
        int myNum;
        string myString;
   }   myStruct1, myStruct2, myStruct3;
-
+```
 Contoh:
+```
     struct {
             string brand;
             string model;
@@ -54,7 +58,7 @@ Contoh:
 
         cout << myCar1.brand << " " << myCar1.model << myCar1.year << "\n";
         cout << myCar2.brand << " " << myCar2.model << myCar2.year << "\n";
-
+```
     Output:
     BMW X5 1969
     Ford Mustang 1969
@@ -64,6 +68,7 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 ## Example 
 5 Contoh program:
 1. Data karyawan
+```
 #include <iostream>
     using namespace std;
 
@@ -86,13 +91,14 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }
-
+```
    Output:
    Ripak
    HRD
    30
 
 2. Data barang
+```
 #include <iostream>
     using namespace std;
 
@@ -116,12 +122,13 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }
-
+```
     Output:
     Sepatu 50000
     Hijab 35000
 
 3. Data buku
+```
 #include <iostream>
     using namespace std;
 
@@ -144,13 +151,14 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }    
-
+```
     Output:
     Seposi mie ayam sebelum mati
     Brian Khrisna
     2025
 
 4. Data mahasiswa
+```
 #include <iostream>
     using namespace std;
 
@@ -170,12 +178,13 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }    
-
+```
     Output:
     Alo
     18
 
 5. Data perpustakaan
+```
 #include <iostream>
     using namespace std;
 
