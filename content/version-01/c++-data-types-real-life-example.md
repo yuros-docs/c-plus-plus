@@ -1,11 +1,11 @@
 ---
-date: 2026-12-29
-title: "C++ Data Types - Real-Life Example"
-group: C++
-sorts: 9
+date: 2026-12-29T06:38:00+07:00
+title: "c++ data types - real-life example"
+group: "c++"
+sorts: 133
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: the application of various C++ data types (int, double, float, char, bool, string) in modeling real-world scenarios such as transactions, product catalogs, and statistical data.
+owner: ahmad baihaqi
+description: "the application of various c++ data types (int, double, float, char, bool, string) in modeling real-world scenarios such as transactions, product catalogs, and statistical data.
 ---
 
 ## General
