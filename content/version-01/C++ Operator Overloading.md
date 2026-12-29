@@ -4,7 +4,7 @@ title: "C++ Operator Overloading"
 group: "Operators"
 sorts: 14
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "menentukan arti operator untuk objek buatan sendiri"
 ---
 
