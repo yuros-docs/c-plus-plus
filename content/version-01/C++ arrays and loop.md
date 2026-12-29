@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-24T09:00:00+07:00
 title: C++ arrays and loop
 group: C++
 sorts: 9
@@ -84,11 +84,14 @@ Jaga batas perulangan agar tidak melewati kapasitas array
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Hanya mendukung for loop klasik.
-- C++11 ke atas: Mendukung penuh kedua cara.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Terbatas | Hanya mendukung `for` loop klasik |
+| C++11 ke atas | Didukung penuh | Mendukung penuh kedua cara |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools.  C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
