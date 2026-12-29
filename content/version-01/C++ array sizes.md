@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-28T09:00:00+07:00
 title: C++ array sizes
 group: C++
 sorts: 12
@@ -67,7 +67,6 @@ for (int num : myNumbers) {
 penjelasan: tidak perlu menghitung panjang array secara manual.
 ## Security and Privacy
 
-Contain of information about security and privacy
 
 ## Technical Summary
 Rumus sizeof() tidak bekerja pada pointer hasil konversi array.
@@ -79,11 +78,14 @@ Rumus sizeof() tidak bekerja pada pointer hasil konversi array.
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Tanpa dukungan foreach loop.
-- C++11 ke atas: Mendukung penuh seluruh contoh.
-- Compiler: Berjalan baik di GC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Tidak didukung | Tanpa dukungan *foreach loop* |
+| C++11 ke atas | Didukung penuh | Mendukung penuh seluruh contoh |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools.C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
