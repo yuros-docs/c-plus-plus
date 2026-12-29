@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Convert Strings and Numbers
 group: Strings
-sorts: 10
+sorts: 44
 terms: programing
 owner: Aisyah nabilah
 description: Mengubah teks menjadi angka dan sebaliknya
