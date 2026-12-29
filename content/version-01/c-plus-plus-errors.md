@@ -1,9 +1,9 @@
-| Date |2026-12-27  |
+| Date |2026-12-27 22:04:00 +07:00 |
 | :--- | --- |
 | Title | C++ Errors |
 | Group | c++ Errors
-| Sorts | 4
-| Terms | Programing
+| Sorts | 122
+| Terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi mengenai kesalahan umum dalam pemrograman C++
 ---
