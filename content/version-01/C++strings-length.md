@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ String Length
 group: Strings
-sorts: 4
+sorts: 38
 terms: programing
 owner: Aisyah Nabilah
 description: Menghitung panjang teks
