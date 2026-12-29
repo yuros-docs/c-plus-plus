@@ -1,11 +1,11 @@
-| Date |   2026-12-28 22:04:00 +07:00|
+| date |   2026-12-28 22:04:00 +07:00|
 | :--- | --- |
-| Title | C++ Problem Solving |
-| Group | C++ Problem Solving
-| Sorts | 126
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi mengenai penyelesaian masalah dalam C++ melalui contoh program konversi suhu Celsius ke Fahrenheit.
+| title | c++ problem solving |
+| group | c++ language
+| sorts | 126
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi mengenai penyelesaian masalah dalam C++ melalui contoh program konversi suhu celsius ke fahrenheit.
 ---
 ## General  
 Setelah mempelajari dasar-dasar C++, seperti variabel, operator, percabangan, perulangan, array, dan fungsi, langkah selanjutnya adalah menerapkan pemahaman tersebut untuk menyelesaikan suatu permasalahan. Dalam proses pemrograman, diperlukan beberapa tahapan agar solusi yang dibuat dapat berjalan dengan baik. Tahapan tersebut dimulai dengan memahami permasalahan, merencanakan solusi, menulis kode program, kemudian menguji program untuk memastikan hasilnya sesuai dengan tujuan yang diharapkan.
@@ -101,8 +101,6 @@ Pemecahan masalah dalam program perlu memperhatikan validasi input agar data yan
 
 ## Technical Summary  
 Problem solving merupakan tahapan penyelesaian masalah dalam pemrograman melalui proses analisis, perencanaan, penulisan kode, pengujian, dan perbaikan program.
-
-## Spesifications  
 
 ## Compability  
 Teknik pemecahan masalah dapat diterapkan pada berbagai compiler dan IDE yang mendukung C++, seperti GCC, Clang, Microsoft Visual C++, Code::Blocks, Dev-C++, dan Visual Studio Code.
