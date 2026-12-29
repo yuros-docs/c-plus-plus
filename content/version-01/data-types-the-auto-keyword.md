@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - The auto Keyword"
-group: C++
-sorts: 9
+date: 2026-12-28T06:35:00+07:00
+title: "c++ data types - the auto keyword"
+group: "c++"
+sorts: 132
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: A guide to using the `auto` keyword in modern C++ (C++11 and later) for automatic data type deduction at compile time.
+owner: ahmad baihaqi
+description: "a guide to using the `auto` keyword in modern c++ (c++11 and later) for automatic data type deduction at compile time."
 ---
 
 ## General
