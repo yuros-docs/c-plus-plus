@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ String Length
 group: Strings
 sorts: 4
@@ -26,6 +26,7 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -36,9 +37,11 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
         cout << negara.length() << endl;    // 9
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -49,9 +52,11 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
         cout << teks.size() << endl;        // 10
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -62,9 +67,11 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
         cout << nihil.length() << endl;     // 0
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -75,9 +82,11 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
         cout << baris.length() << endl;     // 3
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -88,8 +97,28 @@ Spasi, angka, dan tanda baca ikut dihitung. Yang sebenarnya dihitung adalah byte
         if (sandi.length() < 8) cout << "Terlalu pendek" << endl;
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ String Length: menghitung panjang teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [Kelas Terbuka: Operasi pada String](https://hmsi.apps.ukrida.ac.id/lessons/belajar-c-dasar-51-operasi-pada-string/)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- cppreference.com. (n.d.). *std::basic_string<CharT,Traits,Allocator>::size*. https://en.cppreference.com/w/cpp/string/basic_string/size
