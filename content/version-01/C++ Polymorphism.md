@@ -4,7 +4,7 @@ title: "C++ Polymorphism"
 group: "Polymorphism"
 sorts: 11
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "nama method sama dengan perilaku berbeda"
 ---
 
