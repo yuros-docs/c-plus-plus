@@ -1,7 +1,7 @@
 | Date | 2026-12-28 22:04:00 +07:00  |
 | :--- | --- |
 | Title | C++ Projecst  |
-| Group | C++ Projecst
+| Group | C++ 
 | Sorts |129
 | Terms | Programming
 | Owner | Widya Cahyaning Ababil
