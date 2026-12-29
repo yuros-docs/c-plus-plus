@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Multiple Inheritance"
 group: "Inheritance"
-sorts: 9
+sorts: 8
 terms: "programing"
 owner: Perisa Zahra Alpasa
 description: "satu class mewarisi lebih dari satu induk"
@@ -40,7 +40,7 @@ int main() {
 }
 ```
 Output:
-```
+```text
 Pukul 07.00
 500 langkah
 ```
@@ -51,7 +51,7 @@ Daftar induk dipisah koma.
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Dua induk
 ```cpp
 #include <iostream>
@@ -65,7 +65,7 @@ int main(){ C c; c.a(); c.b(); }
 ```
 Output: `AB`
 
-###  code snipet 2
+### code snippet 2
 Menggabungkan atribut
 ```cpp
 #include <iostream>
@@ -79,7 +79,7 @@ int main(){ C c; cout<<c.x+c.y; }
 ```
 Output: `3`
 
-###  code snipet 3
+### code snippet 3
 Nama sama
 ```cpp
 #include <iostream>
@@ -93,7 +93,7 @@ int main(){ C c; c.A::f(); c.B::f(); }
 ```
 Output: `AB`
 
-###  code snipet 4
+### code snippet 4
 Urutan constructor
 ```cpp
 #include <iostream>
@@ -107,7 +107,7 @@ int main(){ C c; }
 ```
 Output: `AB`
 
-###  code snipet 5
+### code snippet 5
 Virtual inheritance
 ```cpp
 #include <iostream>
