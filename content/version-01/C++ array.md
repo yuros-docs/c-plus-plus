@@ -22,58 +22,58 @@ Array dipakai untuk menyimpan banyak nilai bertipe sama dalam satu variabel. Nom
 
 ###  code snipet 1
 Deklarasi array `string`:
-
+```cpp
 string cars[4];
-
+```
 penjelasan: Menyiapkan tempat untuk empat teks.
 
 ###  code snipet 2
 insialisasi array string 
-
+```cpp
 string cars[4] = {"Volvo", "BMW", "Ford", "Mazda"};
-
+```
 penjelasan: Mengisi keempat elemen secara langsung.
 
 ###  code snipet 3
 insialisasi array int
-
+```cpp
 int myNum[3] = {10, 20, 30};
-
+```
 penjelasan: menyimpan bilangan bulat 
 
 ###  code snipet 4
 mengakses elemen pertama 
-
+```cpp
 int myNum[3] = {10, 20, 30};
-
+```
 penjelasan:Menampilkan "Volvo". 
 
 ###  code snipet 5
 mengubah isi elemen 
-
+```cpp
 string cars[4] = {"Volvo", "BMW", "Ford", "Mazda"};
 cars[0] = "Opel";
 cout << cars[0];
-
+```
 penjelasan: Mengganti "Volvo" menjadi "Opel".
 
 ## Security and Privacy
 Pastikan indeks yang diakses selalu di dalam batas ukuran array.
 
 ## Technical Summary
-• Indeks dimulai dari 0.
-• Tanda kurung siku [] dipakai untuk deklarasi, akses, dan pembaruan nilai.
+- Indeks dimulai dari 0.
+- Tanda kurung siku [] dipakai untuk deklarasi, akses, dan pembaruan nilai.
 
 ## Spesifications
-• Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
-• Header: <iostream>, <string>
-• Namespace: std
-• Compiler: GCC (g++), Clang, atau MSVC
+- Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
+- Header: <iostream>, <string>
+- Namespace: std
+- Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-• C++98 / C++03: Mendukung penuh.
-• C++11 ke atas: Mendukung penuh.
-• Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+- C++98 / C++03: Mendukung penuh.
+- C++11 ke atas: Mendukung penuh.
+- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
 
 
 ## Reference
