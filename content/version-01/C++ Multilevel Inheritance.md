@@ -4,7 +4,7 @@ title: "C++ Multilevel Inheritance"
 group: "Inheritance"
 sorts: 8
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "pewarisan bertingkat dari beberapa generasi class"
 ---
 
