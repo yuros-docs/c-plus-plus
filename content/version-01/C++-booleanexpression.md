@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Boolean Expressions
 group: Booleans
-sorts: 2
+sorts: 49
 terms: programing
 owner: Aisyah Nabilah
 description: Membandingkan nilai dan menyimpan hasilnya
