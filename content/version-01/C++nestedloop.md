@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-24T09:00:00+07:00
 title: C++ nested loop
 group: C++
 sorts: 3
@@ -87,11 +87,14 @@ Perhitungkan jumlah iterasi berlapis saat mengolah data besar agar waktu eksekus
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Mendukung penuh perulangan bersarang.
-- C++11 ke atas: Kompatibel tanpa perubahan kode.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh perulangan bersarang |
+| C++11 ke atas | Didukung penuh | Kompatibel tanpa perubahan kode |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
