@@ -1,7 +1,7 @@
 | date |   2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
 | title | c++ debuggig|
-| group | c++ errors
+| group | c++ language
 | sorts | 123
 | terms | programming
 | owner | widya cahyaning ababil
