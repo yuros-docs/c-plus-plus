@@ -2,8 +2,8 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Access Specifiers"
 group: "Classes"
-sorts: 4
-terms: "programing"
+sorts: 18
+terms: "programming"
 owner: Perisa Zahra Alpasa
 description: "pengatur hak akses anggota class"
 ---
@@ -64,7 +64,7 @@ public, private, protected. Default class adalah private, default struct adalah 
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 public
 ```cpp
 #include <iostream>
@@ -76,7 +76,7 @@ int main(){ A a; cout<<a.x; }
 ```
 Output: `1`
 
-###  code snipet 2
+### code snippet 2
 private lewat method
 ```cpp
 #include <iostream>
@@ -88,7 +88,7 @@ int main(){ A a; cout<<a.lihat(); }
 ```
 Output: `2`
 
-###  code snipet 3
+### code snippet 3
 protected di class turunan
 ```cpp
 #include <iostream>
@@ -101,7 +101,7 @@ int main(){ B b; cout<<b.lihat(); }
 ```
 Output: `3`
 
-###  code snipet 4
+### code snippet 4
 struct default public
 ```cpp
 #include <iostream>
@@ -113,7 +113,7 @@ int main(){ S s; cout<<s.x; }
 ```
 Output: `4`
 
-###  code snipet 5
+### code snippet 5
 Method private
 ```cpp
 #include <iostream>
@@ -132,11 +132,11 @@ private mencegah akses tidak sengaja dari kode lain, tetapi bukan enkripsi dan b
 ## Technical Summary
 Pemeriksaan hak akses dilakukan saat kompilasi.
 
-## Spesifications
+## Specifications
 
 Satu penentu akses berlaku sampai penentu akses berikutnya.
 
-## Compability
+## Compatibility
 
 | Teknologi | Kompatibilitas |
 |---|---|
