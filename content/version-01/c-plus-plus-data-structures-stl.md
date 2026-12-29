@@ -1,9 +1,9 @@
-| Date | 2026-12-28 |
+| Date | 2026-12-28 22:04:00 +07:00|
 | :--- | --- |
 | Title | C++ Data Structures |
 | Group | C++ Data Structures
-| Sorts |12
-| Terms |Programing
+| Sorts |130
+| Terms |Programming
 | Owner | Widya Cahyaning Ababil
 |Description | berbagai jenis struktur data dan algoritma dalam C++, termasuk penerapan Standard Template Library (STL) untuk mempermudah proses penyimpanan dan pencarian
 ---
@@ -92,6 +92,7 @@ C++ menyediakan Standard Template Library (STL) yang berisi berbagai struktur da
 
 ## Spesifications  
 menggunakan bahasa pemrograman C++ dengan dukungan library STL. Setiap struktur data memiliki header masing-masing, seperti vector, list, stack, queue, deque, set, dan map. Pemilihan struktur data disesuaikan dengan kebutuhan penyimpanan, akses, dan pencarian
+
 ## Compability  
 Struktur data STL dapat digunakan pada compiler yang mendukung standar C++ dan tersedia pada berbagai IDE, seperti Visual Studio Code, Code::Blocks, dan Dev-C++. Penggunaannya juga kompatibel dengan sistem operasi Windows, Linux, dan macOS selama compiler mendukung library standar C++.
 
