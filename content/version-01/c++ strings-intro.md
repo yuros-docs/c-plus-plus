@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ Strings intro
 group: Strings
 sorts: 1
@@ -26,6 +26,7 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -37,9 +38,11 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
         cout << nama << endl;          // Budi
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -50,9 +53,11 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
         cout << kota << endl;          // Bandung
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -63,9 +68,11 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
         cout << salam << endl;         // Halo, selamat pagi!
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -76,9 +83,11 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
         cout << garis << endl;         // ----------
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -89,9 +98,27 @@ Tipe `string` dipakai untuk teks dan memakai petik dua, sedangkan `char` hanya m
         cout << kosong.empty() << endl; // 1
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Strings: dasar tipe data string untuk menyimpan teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
-
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [filesop: String pada C++](https://www.filesop.com/2020/05/string-pada-c-belajar-c-17.html)
--
+- filesop. (2020). *String pada C++*. https://www.filesop.com/2020/05/string-pada-c-belajar-c-17.html
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
