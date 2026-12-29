@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ User Input Strings
 group: Strings
-sorts: 7
+sorts: 41
 terms: programing
 owner: Aisyah Nabilah
 description: Menerima teks yang diketik pengguna
