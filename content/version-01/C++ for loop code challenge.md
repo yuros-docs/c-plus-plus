@@ -21,7 +21,7 @@ Latihan singkat menyusun `for` loop di dalam `main()` agar mencetak angka `1` sa
 
 ###  code snipet 1
 Nilai awal:
-
+```cpp
 int i = 1;
 
 penjelasan: Menetapkan angka pertama hitungan
@@ -30,26 +30,26 @@ penjelasan: Menetapkan angka pertama hitungan
 Kondisi berhenti 
 
 i <= 5
-
+```
 penjelasan: Loop terus berjalan selama i belum melewati 5.
 
 ###  code snipet 3
 Pembaruan nilai 
-
+```cpp
 i++
-
+```
 penjelasan: Menambah i satu per satu.
 
 ###  code snipet 4
 Perintah cetak 
-
+```cpp
 cout << i << "\n";
-
+```
 penjelasan: Menampilkan i di baris baru.
 
 ###  code snipet 5
 kode lengkap 
-
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -60,26 +60,26 @@ int main() {
 
   return 0;
 }
-
+```
 penjelasan: Menggabungkan semua langkah menjadi program utuh.
 
 ## Security and Privacy
 Periksa kembali syarat berhenti dan kenaikan i
 
 ## Technical Summary
-• Menguji penulisan tiga bagian for loop.
-• Mengembalikan 0 dari main() sebagai tanda program selesai norma
+- Menguji penulisan tiga bagian for loop.
+- Mengembalikan 0 dari main() sebagai tanda program selesai norma
 
 ## Spesifications
-• Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
-• Header: <iostream>
-• Namespace: std
-• Compiler: GCC (g++), Clang, atau MSVC
+- Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
+- Header: <iostream>
+-Namespace: std
+- Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-• C++98 / C++03: Mendukung penuh.
-• C++11 ke atas: Mendukung penuh.
-• Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+- C++98 / C++03: Mendukung penuh.
+-C++11 ke atas: Mendukung penuh.
+- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
 
 ## Reference
 W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
