@@ -1,9 +1,9 @@
-| Date | 2026-12-28 |
+| Date | 2026-12-28 22:04:00 +07:00|
 | :--- | --- |
 | Title |C++ Vector  |
 | Group | c++ Data Structures 
-| Sorts | 13
-| terms | Programer
+| Sorts | 131
+| terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi penggunaan vector dalam C++ untuk membuat, mengakses, mengubah, menambahkan, menghapus, dan menampilkan elemen menggunakan berbagai fungsi bawaan.
 ---
@@ -69,14 +69,8 @@ Hapus elemen vector
       
 Catatan: Elemen biasanya hanya ditambahkan dan dihapus dari ujung vektor. Jika Anda perlu menambahkan atau menghapus elemen dari kedua ujung, seringkali lebih baik menggunakan deque daripada vektor.
 
-## Security and Privacy  
-Penggunaan fungsi at() dapat membantu mencegah akses indeks di luar batas karena fungsi tersebut melakukan pemeriksaan indeks dan menghasilkan pengecualian jika indeks tidak valid. Selain itu, pemeriksaan menggunakan empty() dapat membantu memastikan vektor berisi data sebelum dilakukan pemrosesan.
-
 ## Technical Summary  
 Vektor merupakan bagian dari Standard Template Library (STL) C++ yang memiliki kemampuan mengatur ukuran penyimpanan secara dinamis. Elemen vektor dapat diakses menggunakan indeks yang dimulai dari 0, diubah nilainya, ditambahkan pada bagian akhir, maupun dihapus menggunakan fungsi bawaan yang tersedia.
-
-## Spesifications  
-Vektor menggunakan header <vector> dan dideklarasikan dengan format vector<tipe_data> nama_vektor. Struktur data ini mendukung berbagai tipe data, seperti int, double, dan string. Fungsi yang dapat digunakan meliputi push_back(), pop_back(), size(), empty(), dan at().
 
 ## Compability  
 vektor dapat digunakan pada compiler yang mendukung standar C++ dan library STL, termasuk C++11 atau versi yang lebih baru. Vektor juga dapat dijalankan melalui IDE seperti Visual Studio Code, Code::Blocks, dan Dev-C++ pada sistem operasi Windows, Linux, maupun macOS.
