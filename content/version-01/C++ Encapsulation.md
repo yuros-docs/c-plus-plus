@@ -4,7 +4,7 @@ title: "C++ Encapsulation"
 group: "Classes"
 sorts: 5
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "menyembunyikan data dengan private, getter, dan setter"
 ---
 
