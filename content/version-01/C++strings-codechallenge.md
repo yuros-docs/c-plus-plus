@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ Strings Code Challenge
 group: Strings
 sorts: 11
@@ -26,6 +26,7 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -35,9 +36,11 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
         cout << message;
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -48,9 +51,11 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
         cout << message;
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -60,9 +65,11 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
         cout << message;
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -72,9 +79,11 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
         cout << message;
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -85,7 +94,27 @@ Nilai string bisa diberikan dengan tanda sama dengan, kurung biasa, kurung kuraw
         cout << message;
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Strings Code Challenge: latihan membuat pesan salam.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
