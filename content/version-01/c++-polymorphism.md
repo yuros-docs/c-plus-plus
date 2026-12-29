@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Polymorphism"
 group: "Polymorphism"
-sorts: 11
+sorts: 16
 terms: "programing"
 owner: Perisa Zahra Alpasa
 description: "nama method sama dengan perilaku berbeda"
@@ -47,7 +47,7 @@ int main() {
 }
 ```
 Output:
-```
+```text
 Menggambar bentuk
 Menggambar lingkaran
 Menggambar persegi
@@ -59,7 +59,7 @@ Pewarisan dan method dengan nama yang sama.
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Method sama, hasil beda
 ```cpp
 #include <iostream>
@@ -72,7 +72,7 @@ int main(){ A a; B b; a.s(); b.s(); }
 ```
 Output: `AB`
 
-###  code snipet 2
+### code snippet 2
 Memanggil versi induk
 ```cpp
 #include <iostream>
@@ -85,7 +85,7 @@ int main(){ B b; b.s(); }
 ```
 Output: `induk anak`
 
-###  code snipet 3
+### code snippet 3
 Dua turunan
 ```cpp
 #include <iostream>
@@ -99,7 +99,7 @@ int main(){ K k; J j; k.s(); j.s(); }
 ```
 Output: `meong guk`
 
-###  code snipet 4
+### code snippet 4
 Lewat referensi tanpa virtual
 ```cpp
 #include <iostream>
@@ -112,7 +112,7 @@ int main(){ B b; A& r=b; r.s(); }
 ```
 Output: `A`
 
-###  code snipet 5
+### code snippet 5
 Function overloading
 ```cpp
 #include <iostream>
