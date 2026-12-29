@@ -1,9 +1,9 @@
-| Date |2026-12-27|
+| Date |2026-12-27 22:04:00 +07:00|
 | :--- | --- |
 | Title | "C++ Templates"  |
 | Group |"C++ Language"
 | Sorts | 1
-| terms | "Programing"
+| terms | "Programming"
 | 0wner | Widya Cahyaning Ababil
 |Description | Dokumentasi C++ Templates fungsi dan kelas
 ---
