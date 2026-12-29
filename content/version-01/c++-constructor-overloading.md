@@ -2,8 +2,8 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Constructor Overloading"
 group: "Constructors"
-sorts: 1
-terms: "programing"
+sorts: 19
+terms: "programming"
 owner: Perisa Zahra Alpasa
 description: "cara membuat lebih dari satu constructor dalam satu class"
 ---
@@ -51,7 +51,7 @@ int main() {
 }
 ```
 Output:
-```
+```text
 Belum ada - Belum ada
 Laskar Pelangi - Andrea Hirata
 ```
@@ -62,7 +62,7 @@ Nama constructor sama dengan nama class; tanpa tipe kembalian; dibedakan lewat j
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Tanpa dan dengan satu parameter
 ```cpp
 #include <iostream>
@@ -74,7 +74,7 @@ int main(){ K a; K b(5); }
 ```
 Output: `kosong5`
 
-###  code snipet 2
+### code snippet 2
 Beda tipe parameter
 ```cpp
 #include <iostream>
@@ -86,7 +86,7 @@ int main(){ K a(1); K b(string("x")); }
 ```
 Output: `int string`
 
-###  code snipet 3
+### code snippet 3
 Beda jumlah parameter
 ```cpp
 #include <iostream>
@@ -98,7 +98,7 @@ int main(){ Kotak a(3), b(2,5); cout<<a.luas<<" "<<b.luas; }
 ```
 Output: `9 10`
 
-###  code snipet 4
+### code snippet 4
 Delegating constructor
 ```cpp
 #include <iostream>
@@ -110,7 +110,7 @@ int main(){ User u; cout<<u.nama; }
 ```
 Output: `Tamu`
 
-###  code snipet 5
+### code snippet 5
 Array objek
 ```cpp
 #include <iostream>
@@ -129,11 +129,11 @@ Pastikan setiap constructor mengisi semua atribut, karena atribut yang belum dii
 ## Technical Summary
 Compiler memilih constructor saat kompilasi berdasarkan argumen yang diberikan.
 
-## Spesifications
+## Specifications
 
 Sejak C++11, satu constructor bisa memanggil constructor lain (delegating constructor).
 
-## Compability
+## Compatibility
 
 | Teknologi | Kompatibilitas |
 |---|---|
