@@ -4,7 +4,7 @@ title: "C++ Abstract Classes"
 group: "Polymorphism"
 sorts: 13
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "class dengan pure virtual function sebagai kerangka"
 ---
 
