@@ -4,7 +4,7 @@
 | group |c++ language
 | sorts | 125
 | terms | programming
-| Owner | widya cahyaning ababil
+| owner | widya cahyaning ababil
 |description | dokumentasi mengenai materi input validasi
 ---
 ## General
