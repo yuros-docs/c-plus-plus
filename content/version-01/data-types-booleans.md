@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Booleans"
-group: C++
-sorts: 9
+date: 2026-12-28T06:20:00+07:00
+title: "c++ data types - booleans"
+group: "c++"
+sorts: 129
 terms: "programing"
-owner: AHMAD BAIHAQI
-description:  a guide to using the boolean (bool) data type in the C++ programming language for storing logical values true or false.
+owner: ahmad baihaqi
+description:  "a guide to using the boolean (bool) data type in the C++ programming language for storing logical values true or false."
 ---
 
 ## General
