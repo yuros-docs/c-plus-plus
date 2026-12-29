@@ -1,7 +1,7 @@
 | Date | 2026-12-28 22:04:00 +07:00 |
 | :--- | --- |
 | Title | C++ Test Cases |
-| Group | C++ Problem Solving
+| Group | C++ 
 | Sorts | 128
 | terms | Programming
 | Owner | Widya Cahyaning Ababil
