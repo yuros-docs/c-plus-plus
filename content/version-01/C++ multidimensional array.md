@@ -137,7 +137,7 @@ Validasi input row dan column supaya tetap berada di rentang 0 sampai 3
 
 
 ## Reference
-W3Schools. (n.d)  C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools.(n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
 
