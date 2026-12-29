@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T10:00:00+07:00
 title: C++ Booleans
 group: Booleans
 sorts: 1
@@ -26,6 +26,7 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -36,9 +37,11 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
         cout << lampuNyala << endl;    // 1
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -49,9 +52,11 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
         cout << hujan << endl;         // 0
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -62,9 +67,11 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
         cout << boolalpha << seru << endl;      // true
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -74,9 +81,11 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
         cout << (7 > 3) << endl;                // true
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -87,8 +96,28 @@ Jika ingin yang muncul kata true atau false, gunakan `boolalpha` pada `cout`. Pe
         cout << "Lulus: " << boolalpha << lulus << endl; // Lulus: true
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Booleans: tipe data bool dan boolalpha.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [TLX TOKI: Boolean](https://tlx.toki.id/courses/basic-cpp/chapters/05/problems/B)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- TLX TOKI. (n.d.). *Boolean*. https://tlx.toki.id/courses/basic-cpp/chapters/05/problems/B
