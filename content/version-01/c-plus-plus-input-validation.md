@@ -1,11 +1,11 @@
-| Date | 2026-12-27 22:04:00 +07:00  |
+| date | 2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
-| Title | C++ input Validation  |
-| Group |C++ Errors
-| Sorts | 125
-| terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | 
+| title | c++ input validation  |
+| group |c++ errors
+| sorts | 125
+| terms | programming
+| Owner | widya cahyaning ababil
+|description | dokumentasi mengenai materi input validasi
 ---
 ## General
 Saat menggunakan program, pengguna terkadang memasukkan data yang tidak sesuai dengan yang diharapkan. Oleh karena itu, validasi input diperlukan untuk memeriksa apakah data yang dimasukkan sudah benar sebelum program melanjutkan prosesnya.
