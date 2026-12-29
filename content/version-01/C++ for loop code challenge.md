@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-29T09:00:00+07:00
 title: C++ fot loop code challenges 
 group: C++
 sorts: 6
@@ -23,12 +23,12 @@ Latihan singkat menyusun `for` loop di dalam `main()` agar mencetak angka `1` sa
 Nilai awal:
 ```cpp
 int i = 1;
-
+```
 penjelasan: Menetapkan angka pertama hitungan
 
 ###  code snipet 2
 Kondisi berhenti 
-
+```cpp
 i <= 5
 ```
 penjelasan: Loop terus berjalan selama i belum melewati 5.
@@ -77,10 +77,13 @@ Periksa kembali syarat berhenti dan kenaikan i
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Mendukung penuh.
--C++11 ke atas: Mendukung penuh.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh |
+| C++11 ke atas | Didukung penuh | Mendukung penuh |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools.(n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
