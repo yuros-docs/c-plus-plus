@@ -1,11 +1,11 @@
-| Date |2026-12-27 22:04:00 +07:00 |
+| date |2026-12-27 22:04:00 +07:00 |
 | :--- | --- |
-| Title | C++ Errors |
-| Group | c++ Errors
-| Sorts | 122
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi mengenai kesalahan umum dalam pemrograman C++
+| title | c++ errors |
+| group | c++ language
+| sorts | 122
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi mengenai kesalahan umum dalam pemrograman C++
 ---
 ## General  
 Kesalahan dalam C++ dapat terjadi bahkan pada pengembang berpengalaman. Materi ini membahas berbagai kesalahan umum, seperti kesalahan kompilasi dan kesalahan saat program dijalankan, serta memberikan tips debugging untuk membantu menemukan dan memperbaiki kesalahan pada kode.  
