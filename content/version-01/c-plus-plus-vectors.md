@@ -1,11 +1,11 @@
-| Date | 2026-12-28 22:04:00 +07:00|
+| date | 2026-12-28 22:04:00 +07:00|
 | :--- | --- |
-| Title |C++ Vector  |
-| Group | c++ Data Structures 
-| Sorts | 131
-| terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi penggunaan vector dalam C++ untuk membuat, mengakses, mengubah, menambahkan, menghapus, dan menampilkan elemen menggunakan berbagai fungsi bawaan.
+| title |C++ vector  |
+| group | c++ language
+| sorts | 131
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi penggunaan vector dalam C++ untuk membuat, mengakses, mengubah, menambahkan, menghapus, dan menampilkan elemen menggunakan berbagai fungsi bawaan.
 ---
 ## General  
 Vektor dalam C++ merupakan struktur data yang digunakan untuk menyimpan sekumpulan elemen dengan tipe data yang sama dan memiliki ukuran yang dapat berubah secara dinamis sesuai kebutuhan program. Perbedaan antara array dan vektor adalah Array memiliki ukuran tetap sejak awal deklarasi sehingga elemennya tidak dapat ditambah atau dikurangi, sedangkan vektor memiliki ukuran yang fleksibel dan dapat berubah sesuai kebutuhan program.
