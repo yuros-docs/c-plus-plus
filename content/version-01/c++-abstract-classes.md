@@ -2,10 +2,10 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Abstract Classes"
 group: "Polymorphism"
-sorts: 13
-terms: "programing"
+sorts: 113
+terms: "programming"
 owner: Perisa Zahra Alpasa
-description: "class dengan pure virtual function sebagai kerangka"
+description: "kelas dengan fungsi virtual murni sebagai kerangka"
 ---
 
 ## General
@@ -54,7 +54,7 @@ Pure virtual function ditulis dengan = 0.
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Dasar
 ```cpp
 #include <iostream>
@@ -67,7 +67,7 @@ int main(){ B b; b.f(); }
 ```
 Output: `B`
 
-###  code snipet 2
+### code snippet 2
 Pointer abstract class
 ```cpp
 #include <iostream>
@@ -80,7 +80,7 @@ int main(){ B b; A* p=&b; p->f(); }
 ```
 Output: `B`
 
-###  code snipet 3
+### code snippet 3
 Nilai kembalian
 ```cpp
 #include <iostream>
@@ -93,7 +93,7 @@ int main(){ Persegi p; cout<<p.luas(); }
 ```
 Output: `16`
 
-###  code snipet 4
+### code snippet 4
 Method biasa di abstract class
 ```cpp
 #include <iostream>
@@ -106,7 +106,7 @@ int main(){ B b; b.sapa(); }
 ```
 Output: `Halo Rani`
 
-###  code snipet 5
+### code snippet 5
 Dua pure virtual
 ```cpp
 #include <iostream>
@@ -126,11 +126,11 @@ Gunakan virtual destructor bila objek turunan dihapus lewat pointer induk.
 ## Technical Summary
 Turunan yang belum mengisi semua pure virtual function juga menjadi abstract.
 
-## Spesifications
+## Specifications
 
 Tidak ada spesifikasi khusus.
 
-## Compability
+## Compatibility
 
 | Teknologi | Kompatibilitas |
 |---|---|
