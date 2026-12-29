@@ -1,9 +1,9 @@
-| Date | 2026-12-29 |
+| Date | 2026-12-29 22:04:00 +07:00|
 | :--- | --- |
 | Title | C++ List  |
 | Group |C++ Data Structures
-| Sorts | 14
-| Terms | Programing
+| Sorts | 132
+| Terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi penggunaan list dalam C++ untuk menyimpan, mengakses, mengubah, serta menambahkan elemen pada bagian awal maupun akhir daftar.
 ---
@@ -86,8 +86,6 @@ Untuk menghapus elemen dari sebuah daftar, gunakan `delete` .pop_front() untuk m
 
       // Remove the last element
       cars.pop_back();
-
-## Security and Privacy  
 
 
 ## Technical Summary  
