@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ C-Style Strings
 group: Strings
-sorts: 9
+sorts: 43
 terms: programing
 owner: Aisyah nabilah
 description: Teks berbentuk array char warisan bahasa C
