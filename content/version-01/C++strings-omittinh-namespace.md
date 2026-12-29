@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ String Namespace
 group: Strings
 sorts: 8
 terms: programing
-owner: Aisyah nabilah
-description: Memakai namespace std atau awalan std::
+owner: Aisyah nabilah 
+description: Memakai namespace std atau awalan std
 ---
 
 ## General
@@ -26,6 +26,7 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     // Contoh 1: awalan std::
@@ -33,9 +34,11 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
         std::string a = "Halo";
         std::cout << a << std::endl;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     // Contoh 2: seluruh file
@@ -44,9 +47,11 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
         string b = "Halo";
         cout << b << endl;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     // Contoh 3: nama tertentu saja
@@ -56,9 +61,11 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
         string c = "Halo";
         cout << c << '\n';
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     // Contoh 4: di dalam fungsi saja
@@ -67,9 +74,11 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
         string d = "Halo";
         cout << d << endl;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     // Contoh 5: std:: pada input
@@ -78,8 +87,28 @@ Tanpa baris tersebut, tulis `std::string` dan `std::cout`. Cara ini lebih jelas 
         std::getline(std::cin, e);
         std::cout << e;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ String Namespace: memakai namespace std atau awalan std::.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [Petani Kode: Sintaks Dasar C++](https://www.petanikode.com/cpp-sintaks/)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- Petani Kode. (n.d.). *Sintaks Dasar C++*. https://www.petanikode.com/cpp-sintaks/
