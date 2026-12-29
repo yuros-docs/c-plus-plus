@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Strings"
-group: C++
-sorts: 9
+date: 2026-12-28T06:31:00+07:00
+title: "c++ data types - strings"
+group: "c++"
+sorts: 131
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide to using the string data type in the C++ programming language for storing and processing text, utilizing the standard <string> library.
+owner: ahmad baihaqi
+description: "a guide to using the string data type in the C++ programming language for storing and processing text, utilizing the standard <string> library."
 ---
 
 ## General
