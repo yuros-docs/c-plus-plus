@@ -1,11 +1,11 @@
-| Date |  2026-12-27 22:04:00 +07:00 |
+| date |  2026-12-27 22:04:00 +07:00 |
 | :--- | --- |
-| Title |  C++ Exceptions|
-| Group |C++ Errors
-| Sorts | 124
-| terms | Programming
-| owner | Widya Cahyaning Ababil
-|Description | Dokumentasi mengenai penanganan kesalahan dalam program C++ menggunakan Pengecualian
+| title |  c++ exceptions|
+| group |c++ language
+| sorts | 124
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi mengenai penanganan kesalahan dalam program C++ menggunakan Pengecualian
 ---
 ## General  
 Dalam menjalankan sebuah program, terdapat berbagai kemungkinan kesalahan yang dapat muncul, seperti kesalahan dalam penulisan kode, masukan data yang tidak sesuai, maupun kondisi lain yang tidak diperkirakan sebelumnya.
