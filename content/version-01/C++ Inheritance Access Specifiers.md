@@ -4,7 +4,7 @@ title: "C++ Inheritance Access Specifiers"
 group: "Inheritance"
 sorts: 10
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "hak akses anggota induk di class turunan"
 ---
 
