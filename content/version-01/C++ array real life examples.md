@@ -86,7 +86,7 @@ cout << "The highest age is: " << highestAge << "\n";
 penjelasan: Variasi pencarian nilai maksimum
 
 
-## Security and privacy
+## Security and Privacy
 
 Pastikan array tidak kosong sebelum mengakses ages[0].
 
@@ -109,5 +109,5 @@ Pastikan array tidak kosong sebelum mengakses ages[0].
 
 
 ## Reference
-W3Schools. (n.d). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
