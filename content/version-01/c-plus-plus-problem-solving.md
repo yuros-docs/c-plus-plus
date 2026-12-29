@@ -1,9 +1,9 @@
-| Date |   2026-12-28  |
+| Date |   2026-12-28 22:04:00 +07:00|
 | :--- | --- |
 | Title | C++ Problem Solving |
-| Group | C++ Language
-| Sorts | 8
-| Terms | Programing
+| Group | C++ Problem Solving
+| Sorts | 126
+| Terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi mengenai penyelesaian masalah dalam C++ melalui contoh program konversi suhu Celsius ke Fahrenheit.
 ---
