@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Code Challenge"
-group: C++
-sorts: 9
+date: 2026-12-28T06:44:00+07:00
+title: "c++ data types - code challenge"
+group: "c++"
+sorts: 134
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: C++ programming exercises and challenges designed to test your understanding of selecting basic data types (int, double, char, bool, string), decimal precision, and type deduction using 'auto'.
+owner: ahmad baihaqi
+description: "c++ programming exercises and challenges designed to test your understanding of selecting basic data types (int, double, char, bool, string), decimal precision, and type deduction using 'auto'."
 ---
 
 ## General
