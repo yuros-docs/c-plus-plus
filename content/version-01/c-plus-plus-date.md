@@ -1,11 +1,11 @@
-| Date | 2026-12-27 22:04:00 +07:00  |
+| date | 2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
-| Title |C++ Date|
-| Group |C++ Date
-| Sorts |121
-| Terms |Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi penggunaan Pustaka ctime pada C++ untuk mengelola tanggal dan waktu
+| title |c++ date|
+| group |c++ language
+| sorts |121
+| terms |programming
+| owner | widya cahyaning ababil
+|description | dokumentasi penggunaan pustaka ctime pada C++ untuk mengelola tanggal dan waktu
 ---
 ## General  
 Pustaka ctime pada C++ digunakan untuk mengelola informasi tanggal dan waktu. Pustaka ini menyediakan berbagai fungsi untuk mendapatkan, mengukur, dan menampilkan waktu saat ini. Salah satu fungsi yang digunakan adalah time() untuk mendapatkan timestamp dan ctime() untuk mengubah timestamp menjadi tampilan tanggal dan waktu yang mudah dibaca.  
@@ -91,10 +91,6 @@ Mengukur Waktu
       int diff = difftime(nextyear, now);
 
       cout << diff << " seconds until next year";
-
-
-## Security and Privacy  
-
 
 ## Technical Summary  
 Pustaka <ctime> menyediakan fungsi untuk mengambil, mengolah, dan menampilkan informasi tanggal serta waktu dalam program C++.
