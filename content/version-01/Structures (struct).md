@@ -1,6 +1,6 @@
 ---
-date: 2026-12-27 
-title: C++ Structures (struct) 
+date: 2026-12-28
+title: Structures (struct) 
 group: Structures
 sorts: 2
 terms: programing 
@@ -38,6 +38,7 @@ Kode program:
   }   myStruct1, myStruct2, myStruct3;
 
 Contoh:
+```
     struct {
             string brand;
             string model;
@@ -54,7 +55,7 @@ Contoh:
 
         cout << myCar1.brand << " " << myCar1.model << myCar1.year << "\n";
         cout << myCar2.brand << " " << myCar2.model << myCar2.year << "\n";
-
+```
     Output:
     BMW X5 1969
     Ford Mustang 1969
@@ -63,6 +64,7 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
 ## Example 
 5 Contoh program:
+```
 1. Data karyawan
 #include <iostream>
     using namespace std;
@@ -86,13 +88,14 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }
-
+```
    Output:
    Ripak
    HRD
    30
 
 2. Data barang
+```
 #include <iostream>
     using namespace std;
 
@@ -116,12 +119,13 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }
-
+ ```
     Output:
     Sepatu 50000
     Hijab 35000
 
 3. Data buku
+```
 #include <iostream>
     using namespace std;
 
@@ -149,8 +153,9 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
     Seposi mie ayam sebelum mati
     Brian Khrisna
     2025
-
+```
 4. Data mahasiswa
+```
 #include <iostream>
     using namespace std;
 
@@ -170,12 +175,13 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }    
-
+```
     Output:
     Alo
     18
 
 5. Data perpustakaan
+```
 #include <iostream>
     using namespace std;
 
@@ -195,7 +201,22 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
 
     return 0:
    }    
-
+```
     Output:
     Perpustakaan Depok
     5000
+## Security and privacy
+Struct menyimpan beberapa data dalam satu kelompok, termasuk data pribadi seperti nama dan umur pada contoh data karyawan dan mahasiswa. Setiap member diakses dengan tanda titik (.), jadi tampilkan hanya data yang diperlukan.
+
+## Techinical summary
+Pembahasan ini menjelaskan *struct* untuk mengelompokkan beberapa data berbeda tipe, meliputi pembuatan structure, akses member, dan penggunaan satu structure untuk banyak variabel.
+
+## Spesification
+Kata kunci: `struct`
+Tipe data member: `int`, `string`, `bool`
+
+## Compability
+Struct dapat digunakan bersama array, fungsi, dan pointer.
+
+## Reference
+W3Schools. (n.d.). C++ structures (struct).
