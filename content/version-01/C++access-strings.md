@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ Access Strings
 group: Strings
 sorts: 5
@@ -26,6 +26,7 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -36,9 +37,11 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
         cout << ibukota[0] << endl;                    // J
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -49,9 +52,11 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
         cout << ibukota[ibukota.length() - 1] << endl; // a
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -63,9 +68,11 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
         cout << benda << endl;                         // Suku
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -76,9 +83,11 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
         cout << buah.at(2) << endl;                    // e
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -89,8 +98,28 @@ Karakter bisa diganti dengan cara `nama[0] = 'S';` menggunakan petik satu. Fungs
         for (char huruf : buah) cout << huruf << " ";  // A p e l
         return 0;
     }
+```
+
+## Security and Privacy
+
+Indeks di luar batas pada `[]` menyebabkan perilaku tidak terduga. Gunakan `at()` atau cek panjang teks dulu.
+
+## Technical Summary
+
+Materi C++ Access Strings: mengambil dan mengubah karakter dalam teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [DosenIT: Akses String](https://dosenit.com/c-3/string-di-c-aksesaccessing-string)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- DosenIT. (n.d.). *Akses String*. https://dosenit.com/c-3/string-di-c-aksesaccessing-string
