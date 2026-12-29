@@ -1,9 +1,9 @@
 | Date |2026-12-27 22:04:00 +07:00|
 | :--- | --- |
-| Title | "C++ Templates"  |
-| Group |"C++ Clases"
+| Title | C++ Templates  |
+| Group | C++ Clases
 | Sorts | 119
-| terms | "Programming"
+| terms | Programming
 | 0wner | Widya Cahyaning Ababil
 |Description | Dokumentasi C++ Templates fungsi dan kelas
 ---
@@ -120,14 +120,10 @@ Templat Kelas C++
       return 0;
     }
   
-## Security and Privacy  
-
 
 ## Technical Summary  
 Template merupakan fitur dalam pemrograman yang memudahkan programmer membuat fungsi atau kelas untuk berbagai jenis data. Penggunaan template dapat mengurangi pengulangan kode, membuat program lebih sederhana, serta meningkatkan fleksibilitas dan efisiensi dalam penulisan program.
 
-## Spesifications  
-standar bahasa/fitur spesifik halaman (C++98 hingga C++20 Concepts).
 
 ## Compability  
 Kompatibilitas kompiler (GCC, Clang, MSVC), STL, dan batas interoperabilitas dengan C murni (extern "C").
