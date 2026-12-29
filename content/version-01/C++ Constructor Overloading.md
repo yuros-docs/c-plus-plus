@@ -4,7 +4,7 @@ title: "C++ Constructor Overloading"
 group: "Constructors"
 sorts: 1
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "cara membuat lebih dari satu constructor dalam satu class"
 ---
 
