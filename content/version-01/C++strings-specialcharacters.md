@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T10:00:00+07:00 
 title: C++ Special Characters
 group: Strings
 sorts: 6
@@ -26,6 +26,7 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -35,9 +36,11 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
         cout << "Ibu berkata, \"Makan dulu.\"\n";
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -47,9 +50,11 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
         cout << "Hari Jum\'at\n";
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -59,9 +64,11 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
         cout << "C:\\Data\\tugas\n";
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -71,9 +78,11 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
         cout << "Satu\nDua\nTiga\n";
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -83,8 +92,28 @@ Kode `\n` dipakai untuk pindah baris, sedangkan `\t` memberi jarak seperti tombo
         cout << "Nama\tNilai\nAni\t90\n";
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Special Characters: menulis karakter khusus dalam teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [Microsoft Learn: Literal string](https://learn.microsoft.com/id-id/cpp/cpp/string-and-character-literals-cpp?view=msvc-170)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- Microsoft Learn. (n.d.). *Literal string*. https://learn.microsoft.com/id-id/cpp/cpp/string-and-character-literals-cpp?view=msvc-170
