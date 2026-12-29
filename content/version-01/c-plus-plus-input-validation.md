@@ -1,9 +1,9 @@
-| Date | 2026-12-27    |
+| Date | 2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
 | Title | C++ input Validation  |
-| Group |C++ Languange
-| Sorts | 7
-| terms | Programing
+| Group |C++ Errors
+| Sorts | 125
+| terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | 
 ---
