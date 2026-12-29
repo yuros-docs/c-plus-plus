@@ -1,11 +1,11 @@
-| Date | 2026-12-28 22:04:00 +07:00|
+| date | 2026-12-28 22:04:00 +07:00|
 | :--- | --- |
-| Title | C++ Data Structures |
-| Group | C++ Data Structures
-| Sorts |130
-| Terms |Programming
-| Owner | Widya Cahyaning Ababil
-|Description | berbagai jenis struktur data dan algoritma dalam C++, termasuk penerapan Standard Template Library (STL) untuk mempermudah proses penyimpanan dan pencarian
+| title | C++ data structures |
+| group | C++ language
+| sorts |130
+| terms |programming
+| owner | widya cahyaning ababil
+|description | dokumentasi berbagai jenis struktur data dan algoritma dalam C++, termasuk penerapan Standard Template Library (STL) untuk mempermudah proses penyimpanan dan pencarian
 ---
 ## General  
 Materi ini membahas struktur data dalam C++ yang digunakan untuk menyimpan, mengatur, dan mengelola data agar program dapat bekerja secara lebih efektif dan efisien.
