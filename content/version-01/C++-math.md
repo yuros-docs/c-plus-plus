@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Math
 group: Math
-sorts: 1
+sorts: 46
 terms: programing
 owner: Aisyah Nabilah
 description: Fungsi matematika max, min, sqrt, round, dan log
