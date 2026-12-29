@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ User Input"
-group: C++
-sorts: 8
+date: 2026-12-28T05:48:00+07:00
+title: "c++ user input"
+group: "c++"
+sorts: 125
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide to receiving user input in the C++ programming language using the `cin` object, along with the extraction operator (>>) and `getline()`."
+owner: ahmad baihaqi
+description: "a guide to receiving user input in the C++ programming language using the `cin` object, along with the extraction operator (>>) and `getline()`."
 ---
 
 ## General
