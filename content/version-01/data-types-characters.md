@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Characters"
-group: C++
-sorts: 9
+date: 2026-12-28T06:26:00+07:00
+title: "c++ data types - characters"
+group: "c++"
+sorts: 130
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide on using the character (char) data type in the C++ programming language to store a single character and its corresponding ASCII code.
+owner: ahmad baihaqi
+description: "a guide on using the character (char) data type in the C++ programming language to store a single character and its corresponding ASCII code."
 ---
 
 ## General
