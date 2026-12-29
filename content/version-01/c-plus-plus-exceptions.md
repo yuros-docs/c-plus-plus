@@ -1,9 +1,9 @@
-| Date |  2026-12-27   |
+| Date |  2026-12-27 22:04:00 +07:00 |
 | :--- | --- |
 | Title |  C++ Exceptions|
-| Group |C++ Language
-| Sorts | 6
-| terms | Programing
+| Group |C++ Errors
+| Sorts | 124
+| terms | Programming
 | owner | Widya Cahyaning Ababil
 |Description | Dokumentasi mengenai penanganan kesalahan dalam program C++ menggunakan Pengecualian
 ---
