@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Basic Data Types"
-group: C++
-sorts: 9
+date: 2026-12-28T05:59:00+07:00
+title: "c++ data types - basic data types"
+group: "c++"
+sorts: 126
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: an introduction to basic data types in the C++ programming language—such as int, float, double, char, bool, and string—including their memory size and usage.
+owner: ahmad baihaqi
+description: "an introduction to basic data types in the C++ programming language—such as int, float, double, char, bool, and string—including their memory size and usage."
 ---
 
 ## General
