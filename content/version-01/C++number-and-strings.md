@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 
+date: 2026-12-28T10:00:00+07:00
 title: C++ Numbers and Strings
 group: Strings
 sorts: 3
@@ -26,6 +26,7 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -36,9 +37,11 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
         cout << a + b << endl;              // 20
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -49,9 +52,11 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
         cout << c + d << endl;              // 155
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -62,9 +67,11 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
         cout << e + f << endl;              // 3.75
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -75,9 +82,11 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
         cout << g + h << endl;              // Kelas 12
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -89,8 +98,28 @@ Angka tidak bisa langsung disambung ke `string` dengan `+` untuk membentuk strin
         cout << i + to_string(umur) << endl; // Umur: 17
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Numbers and Strings: perbedaan penjumlahan angka dan penyambungan teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [Microsoft Learn: string](https://learn.microsoft.com/id-id/cpp/standard-library/string?view=msvc-170)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- Microsoft Learn. (n.d.). *string*. https://learn.microsoft.com/id-id/cpp/standard-library/string?view=msvc-170 
