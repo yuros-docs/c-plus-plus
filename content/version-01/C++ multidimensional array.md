@@ -1,5 +1,5 @@
 ---
-date: 28 Desember 2026
+date: 2026-12-29T09:00:00+07:00
 title: C++ multidimensional array
 group: C++ 
 sorts: 14
@@ -129,12 +129,15 @@ Validasi input row dan column supaya tetap berada di rentang 0 sampai 3
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Mendukung penuh.
-- C++11 ke atas: Mendukung penuh.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh |
+| C++11 ke atas | Didukung penuh | Mendukung penuh |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d)  C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
 
