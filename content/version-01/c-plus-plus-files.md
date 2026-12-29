@@ -1,11 +1,11 @@
-| Date | 2026-12-27 22:04:00 +07:00  |
+| date | 2026-12-27 22:04:00 +07:00  |
 | ---    |---- |
-| Title | C++ Files |
-| Group | C++ Files
-| Sorts | 120
-| Terms | Programming 
-| Owner | Widya Cahyaning Ababil
-|Description | Cara menulis, membuat dan membaca file C++
+| title | C++ files |
+| group | c++ language
+| sorts | 120
+| terms | programming 
+| owner | widya cahyaning ababil
+|description | dokumentasi cara menulis, membuat dan membaca file C++
 ---
 ## General  
 
@@ -99,8 +99,6 @@ Untuk membaca dari sebuah file gunakan kelas 'read' atau ifstream' fstream read'
       return 0;
     }
 
-
-## Security and Privacy  
 
 ## Technical Summary  
 fstream merupakan pustaka standar C++ yang mendukung operasi file, seperti membaca, menulis, dan menambahkan data melalui mekanisme input dan output stream.
