@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Booleans
 group: Booleans
-sorts: 1
+sorts: 47
 terms: programing
 owner: Aisyah Nabilah
 description: Tipe data bool dan boolalpha
