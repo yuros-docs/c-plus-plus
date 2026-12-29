@@ -12,6 +12,7 @@ description: untuk menyimpan dan mengakses beberapa tipe data yang sama dalam sa
 Array merupakan kumpulan data yang disimpan dalam satu variabel dengan tipe data yang sama. Setiap elemen di dalam aray memiliki nomor indeks yang digunakan untuk mengakses datanya. Indeks array dimulai dari angka 0, jika array memiliki lima elemen, indeks terakhir adalah 4.
 
 ## Attribute
+```
 kode program:
   #include <iostream>
   using namespace std ;
@@ -27,11 +28,13 @@ kode program:
 
            return 0;
         }  
+```
 Pada kode program tersebut array numbers dibuat untuk menampung lima elemen bertipe data int. Kemudian nilai 10 dimasukkan ke elemen pertama (numbers[0]) dan nilai 50 ke elemen terakhir (numbers[4]). Setelah itu, keddua nilai ditampilkan menggunakan cout.
 
 ## Example
 5 Contoh program:
 1. Catat tinggi badan
+```
 #include <iostream>
 using namespace std ;
 
@@ -46,12 +49,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 160
 180
 
 2. Catat harga
+```
 #include <iostream>
 using namespace std ;
 
@@ -66,12 +70,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 3000
 43000
 
 3. Catat berat badan
+```
 #include <iostream>
 using namespace std ;
 
@@ -86,12 +91,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 56
 78
 
 4. Catat jumlah barang
+```
 #include <iostream>
 using namespace std ;
 
@@ -106,12 +112,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 31
 87
 
 5. Catat jumlah buku
+```
 #include <iostream>
 using namespace std ;
 
@@ -126,7 +133,7 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 88
 101
@@ -146,5 +153,5 @@ Indeks valid: 0 sampai jumlah - 1
 Array merupakan bagian dasar C++ dan dapat digunakan pada compiler umum seperti GCC, Clang, dan MSVC. *Array* dapat digunakan bersama perulangan, fungsi, dan struct.
 
 ## References
-W3Schools - C++ Arrays. https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
+W3Schools. (n.d.). *C++ arrays challenge*. [https://www.w3schools.com/cpp/cpp_challenges_arrays.asp](https://www.w3schools.com/cpp/cpp_challenges_arrays.asp) 
 
