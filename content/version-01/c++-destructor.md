@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "C++ Destructor"
 group: "Constructors"
 sorts: 2
-terms: "programing"
+terms: "programming"
 owner: Perisa Zahra Alpasa
 description: "method yang berjalan otomatis saat objek dihancurkan"
 ---
@@ -93,7 +93,7 @@ Diawali tanda ~; tanpa parameter dan tipe kembalian; hanya satu per class.
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Destructor dasar
 ```cpp
 #include <iostream>
@@ -105,7 +105,7 @@ int main(){ A a; }
 ```
 Output: `hancur`
 
-###  code snipet 2
+### code snippet 2
 Urutan penghancuran
 ```cpp
 #include <iostream>
@@ -117,7 +117,7 @@ int main(){ A a{1}; A b{2}; }
 ```
 Output: `21`
 
-###  code snipet 3
+### code snippet 3
 Keluar dari blok
 ```cpp
 #include <iostream>
@@ -129,7 +129,7 @@ int main(){ { A a; } cout<<"lanjut"; }
 ```
 Output: `selesai blok, lanjut`
 
-###  code snipet 4
+### code snippet 4
 new dan delete
 ```cpp
 #include <iostream>
@@ -141,7 +141,7 @@ int main(){ A* p=new A; delete p; }
 ```
 Output: `dihapus`
 
-###  code snipet 5
+### code snippet 5
 Membebaskan array
 ```cpp
 #include <iostream>
@@ -160,11 +160,11 @@ Memori yang tidak dibebaskan menyebabkan memory leak. Data sensitif tidak otomat
 ## Technical Summary
 Objek lokal dihancurkan dengan urutan terbalik dari urutan pembuatannya.
 
-## Spesifications
+## Specifications
 
 Class yang mengelola memori sendiri juga perlu memperhatikan copy constructor dan copy assignment (Rule of Three).
 
-## Compability
+## Compatibility
 
 | Teknologi | Kompatibilitas |
 |---|---|
