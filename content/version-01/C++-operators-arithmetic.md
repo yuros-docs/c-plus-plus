@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Operators - Arithmetic"
-group: C++
-sorts: 10
+date: 2026-12-28T06:51:00+07:00
+title: "c++ operators - arithmetic"
+group: "c++"
+sorts: 136
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: A guide to using arithmetic operators in the C++ programming language (+, -, *, /, %, ++, --) for performing basic mathematical calculations.
+owner: ahmad baihaqi
+description: "a guide to using arithmetic operators in the c++ programming language (+, -, *, /, %, ++, --) for performing basic mathematical calculations."
 ---
 
 ## General
