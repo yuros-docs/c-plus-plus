@@ -65,8 +65,9 @@ for (int num : myNumbers) {
 }
 ```
 penjelasan: tidak perlu menghitung panjang array secara manual.
-## Security and Privacy
 
+## Security and Privacy
+Rumus sizeof() tidak berlaku pada pointer.
 
 ## Technical Summary
 Rumus sizeof() tidak bekerja pada pointer hasil konversi array.
@@ -86,6 +87,6 @@ Rumus sizeof() tidak bekerja pada pointer hasil konversi array.
 
 
 ## Reference
-W3Schools. (n.d). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools.(n.d.). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
