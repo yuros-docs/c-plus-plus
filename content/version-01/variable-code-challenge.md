@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Variables - Code Challenge"
-group: C++
-sorts: 7
+date: 2026-12-28T20:14:00+07:00
+title: "c++ variables - code challenge"
+group: "c++"
+sorts: 124
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: C++ programming exercises and challenges to test your understanding of variable declarations, value concatenation, the use of constants, and data output.
+owner: ahmad baihaqi
+description: "C++ programming exercises and challenges to test your understanding of variable declarations, value concatenation, the use of constants, and data output."
 ---
 
 ## General
