@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-24T09:00:00+07:00
 title: C++ for loop examples 
 group: C++
 sorts: 5
@@ -45,7 +45,17 @@ for (int i = 1; i <= 10; i = i + 2) {
   cout << i << "\n";
 }
 ```
-output: Menghasilkan 1, 3, 5, 7, 9.###  code snipet 4
+output: Menghasilkan 1, 3, 5, 7, 9.###  
+
+### code snipet 4
+Deret pangkat dua sampai 512:
+```cpp
+for (int i = 2; i <= 512; i *= 2) {
+  cout << i << "\n";
+}
+```
+penjelasan: Mengganti operator penjumlahan pada cuplikan 1–3 menjadi perkalian (*= 2).
+```
 
 ###  code snipet 5
 Tabel perkalian angka 2
@@ -74,12 +84,13 @@ Pastikan operator pembaruan sesuai dengan batas akhir agar tidak terjadi infinit
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Mendukung penuh seluruh contoh.
-- C++11 ke atas: Kompatibel tanpa perubahan kode.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh seluruh contoh |
+| C++11 ke atas | Didukung penuh | Kompatibel tanpa perubahan kode |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-W3Schools.C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
