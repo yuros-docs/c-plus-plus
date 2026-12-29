@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "C++ Friend Functions"
 group: "Classes"
 sorts: 15
-terms: "programing"
+terms: "programming"
 owner: Perisa Zahra Alpasa
 description: "fungsi luar class yang boleh mengakses data private"
 ---
