@@ -84,9 +84,6 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
         cout << city << "\n";
       }
       
-## Security and Privacy  
-
-
 ## Technical Summary  
 C++ menyediakan Standard Template Library (STL) yang berisi berbagai struktur data dan algoritma siap pakai. Setiap struktur data memiliki karakteristik berbeda, seperti vector yang ukurannya dapat berubah secara dinamis, stack dengan konsep LIFO, queue dengan konsep FIFO, serta set yang menyimpan elemen unik. Struktur data tersebut dapat diolah menggunakan iterator dan algoritma seperti sort() dan find().
 
