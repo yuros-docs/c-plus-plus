@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-29T09:00:00+07:00
 title: C++ array real life examples 
 group: C++
 sorts: 13
@@ -85,7 +85,9 @@ cout << "The highest age is: " << highestAge << "\n";
 ```
 penjelasan: Variasi pencarian nilai maksimum
 
-## Security and rivacy
+
+## Security and privacy
+
 Pastikan array tidak kosong sebelum mengakses ages[0].
 
 ## Technical Summary
@@ -99,10 +101,13 @@ Pastikan array tidak kosong sebelum mengakses ages[0].
 - Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Ganti foreach dengan for klasik.
-- C++11 ke atas: Mendukung penuh seluruh contoh.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Bersyarat | Ganti `foreach` dengan `for` klasik |
+| C++11 ke atas | Didukung penuh | Mendukung penuh seluruh contoh |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d). C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
