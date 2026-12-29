@@ -2,7 +2,7 @@
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Friend Functions"
 group: "Classes"
-sorts: 6
+sorts: 15
 terms: "programing"
 owner: Perisa Zahra Alpasa
 description: "fungsi luar class yang boleh mengakses data private"
@@ -50,7 +50,7 @@ Kata kunci friend, ditulis di dalam class yang memberi izin.
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 Membaca data private
 ```cpp
 #include <iostream>
@@ -63,7 +63,7 @@ int main(){ f(A()); }
 ```
 Output: `1`
 
-###  code snipet 2
+### code snippet 2
 Mengubah lewat referensi
 ```cpp
 #include <iostream>
@@ -76,7 +76,7 @@ int main(){ A a; isi(a); cout<<a.get(); }
 ```
 Output: `9`
 
-###  code snipet 3
+### code snippet 3
 Menggabungkan dua objek
 ```cpp
 #include <iostream>
@@ -89,7 +89,7 @@ int main(){ cout<<jumlah(A(2),A(3)); }
 ```
 Output: `5`
 
-###  code snipet 4
+### code snippet 4
 Friend class
 ```cpp
 #include <iostream>
@@ -102,7 +102,7 @@ int main(){ B b; cout<<b.intip(A()); }
 ```
 Output: `7`
 
-###  code snipet 5
+### code snippet 5
 Friend untuk operator <<
 ```cpp
 #include <iostream>
