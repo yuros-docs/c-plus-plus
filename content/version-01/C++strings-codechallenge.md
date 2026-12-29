@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Strings Code Challenge
 group: Strings
-sorts: 11
+sorts: 45
 terms: programing
 owner: Aisyah Nabilah
 description: Latihan membuat pesan salam
