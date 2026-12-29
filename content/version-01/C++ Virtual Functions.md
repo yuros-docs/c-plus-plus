@@ -4,7 +4,7 @@ title: "C++ Virtual Functions"
 group: "Polymorphism"
 sorts: 12
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "method induk yang bisa ditimpa oleh class anak"
 ---
 
