@@ -4,7 +4,7 @@ title: "C++ The this Pointer"
 group: "Classes"
 sorts: 3
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "pointer yang menunjuk ke objek yang sedang dipakai"
 ---
 
