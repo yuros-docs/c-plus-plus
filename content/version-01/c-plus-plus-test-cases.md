@@ -1,9 +1,9 @@
-| Date | 2026-12-28   |
+| Date | 2026-12-28 22:04:00 +07:00 |
 | :--- | --- |
 | Title | C++ Test Cases |
-| Group | C++ Language
-| Sorts | 10
-| terms | Progremer
+| Group | C++ Problem Solving
+| Sorts | 128
+| terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi konsep kasus uji untuk memastikan program C++ menghasilkan output yang sesuai melalui pengujian berbagai jenis input dan kondisi khusus.
 ---
@@ -106,18 +106,17 @@ Jalankan Tesnya
       }
 
 kasus uji 
-Input	Expected	Output	Result
-    7	Odd   	    Odd	    Passed
-    4	Even	    Even	Passed
-    0	Even	    Even	Passed
-    13	Odd	        Odd	    Passed
-   -7	Odd	        Odd	    Passed
+Input	Expected	Output	    Result
+    7	Odd   	 Odd	         Passed
+    4	Even	      Even	    Passed
+    0	Even	      Even	    Passed
+    13	Odd	      Odd	         Passed
+   -7	Odd	      Odd	         Passed
 
 
 
 
 ## Security and Privacy  
-Data yang digunakan tidak mengandung informasi pribadi atau sensitif sehingga tidak menimbulkan risiko terhadap privasi pengguna.
 
 ## Technical Summary
 Materi ini menjelaskan konsep kasus uji (test case), yaitu proses pengujian program dengan memberikan input dan membandingkan hasilnya dengan output yang diharapkan. Pengujian dilakukan untuk memastikan program berjalan sesuai instruksi, termasuk memeriksa bilangan genap dan ganjil menggunakan operator modulus (%). Materi ini juga membahas kasus batas (edge cases), seperti angka nol, bilangan negatif, dan angka dalam jumlah besar untuk menemukan kemungkinan kesalahan pada program.
