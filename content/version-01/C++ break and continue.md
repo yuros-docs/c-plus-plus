@@ -1,5 +1,5 @@
 ---
-date: 28, Desember, 2026
+date: 2026-12-29T09:00:00+07:00
 title: C++ brak and continue 
 group: C++
 sorts: 7
@@ -101,9 +101,12 @@ Pada while loop, pastikan variabel kontrol tetap diperbarui sebelum continue.
 
 
 ## Compability
-- C++98 / C++03: Mendukung penuh.
-- C++11 ke atas: Mendukung penuh.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh |
+| C++11 ke atas | Didukung penuh | Mendukung penuh |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
 
-## References
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+
+## Reference
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
