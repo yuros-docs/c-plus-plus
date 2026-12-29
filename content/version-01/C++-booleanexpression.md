@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ Boolean Expressions
 group: Booleans
 sorts: 2
@@ -26,6 +26,7 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -35,9 +36,11 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
         cout << (10 > 9) << endl;       // 1
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -47,9 +50,11 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
         cout << (10 == 15) << endl;     // 0
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -60,9 +65,11 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
         cout << (umurSiswa >= 17) << endl;   // 0
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -74,9 +81,11 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
         cout << isGreater << endl;      // 1
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -88,8 +97,28 @@ Hasilnya bisa disimpan ke variabel `bool`, contohnya `bool isLulus = nilai >= 75
         if (isPanas) cout << "Panas" << endl; // Panas
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Boolean Expressions: membandingkan nilai dan menyimpan hasilnya.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [TLX TOKI: Boolean](https://tlx.toki.id/courses/basic-cpp/chapters/05/problems/B)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- TLX TOKI. (n.d.). *Boolean*. https://tlx.toki.id/courses/basic-cpp/chapters/05/problems/B
