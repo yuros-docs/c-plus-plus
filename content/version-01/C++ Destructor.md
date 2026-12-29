@@ -4,7 +4,7 @@ title: "C++ Destructor"
 group: "Constructors"
 sorts: 2
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "method yang berjalan otomatis saat objek dihancurkan"
 ---
 
