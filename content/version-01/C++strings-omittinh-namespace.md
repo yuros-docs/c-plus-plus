@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ String Namespace
 group: Strings
-sorts: 8
+sorts: 42
 terms: programing
 owner: Aisyah nabilah 
 description: Memakai namespace std atau awalan std
