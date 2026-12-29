@@ -4,7 +4,7 @@ title: "C++ Multiple Inheritance"
 group: "Inheritance"
 sorts: 9
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "satu class mewarisi lebih dari satu induk"
 ---
 
