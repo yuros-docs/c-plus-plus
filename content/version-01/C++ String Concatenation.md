@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28 
+date: 2026-12-2824T10:00:00+07:00
 title: C++ String Concatenation
 group: Strings
 sorts: 2
@@ -26,6 +26,7 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -36,9 +37,11 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
         cout << depan + " " + belakang << endl;   // Siti Aminah
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -50,9 +53,11 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
         cout << kalimat << endl;                  // Saya belajar C++
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -64,9 +69,11 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
         cout << web << endl;                      // kode.id
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -78,9 +85,11 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
         cout << tanya << endl;                    // Apa?
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -92,8 +101,30 @@ Fungsi `append()` juga menambahkan teks ke ujung string, contohnya `web.append("
         cout << seru << endl;                     // Hore!!!
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ String Concatenation: cara menyambung teks.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [Duniailkom: Cara Menyambung String](https://www.duniailkom.com/tutorial-belajar-cpp-cara-menyambung-string/)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- Duniailkom. (n.d.). *Cara Menyambung String*. https://www.duniailkom.com/tutorial-belajar-cpp-cara-menyambung-string/
+
+ 
