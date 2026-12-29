@@ -5,8 +5,8 @@
 | Sorts | 123
 | Terms | Programming
 | Owner | Widya Cahyaning Ababil
-|Description | 
----
+|Description | Dokumentasi Debuggig dan cara memperbaikinya
+
 ## General  
 Debugging merupakan proses untuk mencari dan memperbaiki kesalahan (bug) pada program yang dapat menyebabkan program tidak berjalan dengan baik atau menghasilkan keluaran yang tidak sesuai. Sebelum melakukan debugging, penting untuk memastikan kode tersusun dengan rapi, menggunakan indentasi yang tepat, serta memilih nama variabel yang jelas dan mudah dipahami agar program lebih mudah dibaca dan diperbaiki.  
 
