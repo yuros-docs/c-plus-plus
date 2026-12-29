@@ -1,11 +1,11 @@
 ---
-date: 28, Desember, 2026
+date: 28 Desember 2026
 title: C++While loop real life examples 
 group: C++
 sorts: 1
 terms: "programing"
 owner: Adya Adzra Aisyah 
-description:Dokumentasi contoh penerapan while loop pada kehidupan nyata (countdown, bilangan genap, pembalik angka, Yatzy) serta tantangan kode menghitung 1 sampai 5 di C++ berdasarkan materi W3Schools.
+description: Dokumentasi contoh penerapan while loop pada kehidupan nyata (countdown, bilangan genap, pembalik angka, Yatzy) serta tantangan kode menghitung 1 sampai 5 di C++ berdasarkan materi W3Schools.
 ---
 
 ## General
