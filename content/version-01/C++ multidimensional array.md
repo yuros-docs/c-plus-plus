@@ -20,8 +20,10 @@ Multi-dimensional array adalah array di dalam array. Struktur ini biasa dipakai 
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
+
 Mengubah elemen array 2D:
+
 ```cpp
 string letters[2][4] = {
   { "A", "B", "C", "D" },
@@ -29,12 +31,19 @@ string letters[2][4] = {
 };
 letters[0][0] = "Z";
 cout << letters[0][0];
+```
+
+
+
+
+
 
 penjelasan: Mengganti elemen baris 0, kolom 0 menjadi "Z".
 
+
 ###  code snipet 2
 iterasi array 2D
-
+```cpp
 string letters[2][4] = {
   { "A", "B", "C", "D" },
   { "E", "F", "G", "H" }
@@ -44,12 +53,14 @@ for (int i = 0; i < 2; i++) {
     cout << letters[i][j] << "\n";
   }
 }
+```
+
 
 penjelasan: Dua lapis perulangan untuk baris dan kolom.
 
 ###  code snipet 3
 Iterasi array 3D
-
+```cpp
 string letters[2][2][2] = {
   { { "A", "B" }, { "C", "D" } },
   { { "E", "F" }, { "G", "H" } }
@@ -62,11 +73,12 @@ for (int i = 0; i < 2; i++) {
   }
 }
 
+```
 penjelasan: Menambah satu lapis perulangan (k) untuk dimensi ketiga.
 
 ###  code snipet 4
 papan battleship 4x4
-
+```cpp
 battle ships[4][4] = {
   { 0, 1, 1, 0 },
   { 0, 0, 0, 0 },
@@ -74,11 +86,12 @@ battle ships[4][4] = {
   { 0, 0, 1, 0 }
 };
 
+```
 penjelasan: 1 menandai posisi kapal, 0 menandai petak kosong.
 
 ###  code snipet 5
 Logika tebak koordinat Battleship
-
+```cpp
 int hits = 0;
 int numberOfTurns = 0;
 while (hits < 4) {
@@ -99,26 +112,26 @@ while (hits < 4) {
 }
 cout << "Victory!\n";
 cout << "You won in " << numberOfTurns << " turns";
-
+```
 penjelasan: Berjalan hingga keempat kapal berhasil ditebak.
 
 ## Security and Privacy
 Validasi input row dan column supaya tetap berada di rentang 0 sampai 3
 
 ## Technical Summary
-• Jumlah lapis perulangan mengikuti jumlah dimensi array.
-• Efektif untuk struktur grid dan koordinat.
+- Jumlah lapis perulangan mengikuti jumlah dimensi array.
+- Efektif untuk struktur grid dan koordinat.
 
 ## Spesifications
-• Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
-• Header: <iostream>, <string>
-• Namespace: std
-• Compiler: GCC (g++), Clang, atau MSVC
+-  Standar: C++98 ke atas (disarankan C++11 atau lebih baru)
+- Header: <iostream>, <string>
+- Namespace: std
+- Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-• C++98 / C++03: Mendukung penuh.
-• C++11 ke atas: Mendukung penuh.
-• Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+- C++98 / C++03: Mendukung penuh.
+- C++11 ke atas: Mendukung penuh.
+- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
 
 ## Reference
 W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
