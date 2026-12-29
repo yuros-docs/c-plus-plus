@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Variables - Real-Life Examples"
-group: c++
-sorts: 7
+date: 2026-12-28T19:21:00+07:00
+title: "c++ variables - real-life examples"
+group: "c++"
+sorts: 123
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: The application of variables and data types in real-world scenarios using the C++ programming language, such as managing student data, processing shopping transactions, and performing simple calculations.
+owner: ahmad baihaqi
+description: "the application of variables and data types in real-world scenarios using the C++ programming language, such as managing student data, processing shopping transactions, and performing simple calculations."
 ---
 
 ## General
