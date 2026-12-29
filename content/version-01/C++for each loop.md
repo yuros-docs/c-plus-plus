@@ -17,7 +17,7 @@ Bahasa: C++
 - Format: Markdown (`.md`) sesuai `sample.md`
 - Sumber: W3Schools C++
 
-### Example
+## Example
 
 ###  code snipet 1
 Sintaks dasar
