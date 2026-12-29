@@ -4,7 +4,7 @@ title: "C++ Friend Functions"
 group: "Classes"
 sorts: 6
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "fungsi luar class yang boleh mengakses data private"
 ---
 
