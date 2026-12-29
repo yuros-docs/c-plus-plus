@@ -4,7 +4,7 @@ title: "C++ Access Specifiers"
 group: "Classes"
 sorts: 4
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "pengatur hak akses anggota class"
 ---
 
