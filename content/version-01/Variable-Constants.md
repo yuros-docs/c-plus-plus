@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Variables - Constants"
-group: c++
-sorts: 7
+date: 2026-12-28t18:45:00+07:00
+title: "c++ Variables - Constants"
+group: "c++"
+sorts: 123
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide to using the `const` keyword in C++ to create read-only variables (variables whose values ​​cannot be changed)
+owner: ahmad baihaqi
+description: "a guide to using the `const` keyword in C++ to create read-only variables (variables whose values ​​cannot be changed)"
 ---
 
 ## General
