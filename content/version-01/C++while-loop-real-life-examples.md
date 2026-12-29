@@ -1,5 +1,5 @@
 ---
-date: 28 Desember 2026
+date: 2026-12-24T09:00:00+07:00
 title: C++While loop real life examples 
 group: C++
 sorts: 1
@@ -20,6 +20,7 @@ Bahasa: C++
 
 ###  code snipet 1
 Hitung mundur sederhana menggunakan `while` loop:
+```cpp
 
 int countdown = 3;
 while (countdown > 0) {
@@ -27,12 +28,12 @@ while (countdown > 0) {
   countdown--;
 }
 cout << "Happy New Year!!\n";
-
+```
 Penjelasan: Nilai countdown dikurangi satu pada setiap iterasi hingga mencapai 0, lalu mencetak pesan akhir. 
 
 ###  code snipet 2
 Membalik urutan angka menggunakan while loop
-
+```cpp
 int numbers = 12345;
 int revNumbers = 0;
 
@@ -40,12 +41,12 @@ while (numbers) {
   revNumbers = revNumbers * 10 + numbers % 10;
   numbers /= 10;
 }
-
+```
 Penjelasan: Mengambil digit terakhir dengan % 10 untuk disusun ke revNumbers, lalu menghapus digit tersebut lewat /= 10.  
 
 ###  code snipet 3
 Simulasi permainan Yatzy dengan while loop dan percabangan if-else:
-
+```cpp
 int dice = 1;
 while (dice <= 6) {
   if (dice < 6) {
@@ -55,20 +56,20 @@ while (dice <= 6) {
   }
   dice = dice + 1;
 }
-
+```
 Penjelasan: Mencetak No Yatzy untuk nilai 1 hingga 5, dan Yatzy! saat dice bernilai 6.
 ###  code snipet 4
-
+```cpp
 Deret pangkat dua hingga 512 menggunakan for loop
 
 for (int i = 2; i <= 512; i *= 2) {
   cout << i << "\n";
 }
-
+```
 Penjelasan: Nilai i dikalikan 2 pada setiap putaran selama masih memenuhi batas i <= 512.
 ###  code snipet 5
 Tabel perkalian untuk angka tertentu menggunakan for loop:
-
+```cpp
 int number = 2;
 int i;
 
@@ -76,7 +77,7 @@ int i;
 for (i = 1; i <= 10; i++) {
   cout << number << " x " << i << " = " << number * i << "\n";
 }
-
+```
 Penjelasan: Mengulang i dari 1 sampai 10 untuk menampilkan hasil perkalian number dengan tiap pengali
 
 ## Security and Privacy
@@ -93,15 +94,17 @@ Tidak ada data sensitif pada contoh-contoh ini. Pastikan kondisi berhenti serta 
 • Header: <iostream>
 • Namespace: std
 • Compiler: GCC (g++), Clang, atau MSVC
-## Compability
 
-- C++98 / C++03: Mendukung penuh contoh dasar dan perulangan standar.
-- C++11 / C++14 / C++17: Mendukung penuh seluruh contoh, termasuk fitur modern.
-- Compiler: GCC (`g++`), Clang, dan MSVC dapat mengompilasi tanpa konfigurasi khusus.
+## Compability
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh contoh dasar dan perulangan standar |
+| C++11 / C++14 / C++17 | Didukung penuh | Mendukung penuh seluruh contoh, termasuk fitur modern |
+| Compiler | Didukung | GCC (`g++`), Clang, dan MSVC dapat mengompilasi tanpa konfigurasi khusus |
+
+
 
 ## Reference
-
-list of reference for documentation compilation, Use APA Style of citation
-W3Schools.C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
