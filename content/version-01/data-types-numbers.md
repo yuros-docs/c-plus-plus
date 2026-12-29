@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Numbers"
-group: C++
-sorts: 9
+date: 2026-12-28T06:04:00+07:00
+title: "c++ data types - numbers"
+group: "c++"
+sorts: 127
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide to using numeric data types in the C++ programming language, covering `int`, `float`, and `double`, as well as the representation of scientific notation.
+owner: ahmad baihaqi
+description: "a guide to using numeric data types in the C++ programming language, covering `int`, `float`, and `double`, as well as the representation of scientific notation."
 ---
 
 ## General
