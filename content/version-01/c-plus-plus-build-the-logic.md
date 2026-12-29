@@ -1,11 +1,11 @@
-| Date | 2026-12-27 22:04:00 +07:00   |
+| date | 2026-12-27 22:04:00 +07:00   |
 | :--- | --- |
-| Title | C++ Build and Logic |
-| Group | C++ Problem Solving
-| Sorts | 127
-| terms | Programming
-| owner | Widya Cahyaning Ababil
-|Description | Dokumentasi mengenai dasar logika pemrograman C++ melalui penggunaan blok kode untuk menghitung, menjumlahkan, membandingkan, dan mencari data.
+| title | C++ build and logic |
+| group | C++ language
+| sorts | 127
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi mengenai dasar logika pemrograman C++ melalui penggunaan blok kode untuk menghitung, menjumlahkan, membandingkan, dan mencari data.
 ---
 ## General  
 Logika dalam pemrograman C++ merupakan urutan langkah dan keputusan yang digunakan untuk mengolah input menjadi output. Logika dibangun melalui beberapa elemen dasar, seperti menghitung (count), menjumlahkan (sum), mencari nilai tertinggi atau terendah (max/min), dan mencari data tertentu (search).
@@ -81,8 +81,6 @@ Mencari : Apakah ada pemain yang memperoleh tepat 100 poin?
       for (int p : points) {
         if (p == 100) { found = true; }
       }
-
-## Security and Privacy  
 
 ## Technical Summary  
 ogika pemrograman merupakan urutan langkah dan keputusan yang digunakan untuk mengubah input menjadi output. Terdapat empat blok dasar dalam membangun logika program, yaitu:
