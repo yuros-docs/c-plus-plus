@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ Math
 group: Math
 sorts: 1
@@ -26,6 +26,7 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     #include <algorithm>
@@ -38,9 +39,11 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
         cout << max(nilaiAni, nilaiBudi) << endl; // 92
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     #include <algorithm>
@@ -53,9 +56,11 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
         cout << min(tokoA, tokoB) << endl;   // 12500
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     #include <algorithm>
@@ -68,9 +73,11 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
         cout << sqrt(alas*alas + tinggi*tinggi) << endl; // 5
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     #include <algorithm>
@@ -82,9 +89,11 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
         cout << round(3.14159 * 100) / 100 << endl;    // 3.14
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     #include <algorithm>
@@ -96,8 +105,28 @@ Fungsi `max(x, y)` mengembalikan nilai yang paling besar, sedangkan `min(x, y)` 
         cout << log(8) / log(2) << endl;     // 3
         return 0;
     }
+```
+
+## Security and Privacy
+
+Tidak ada dampak khusus terhadap keamanan dan privasi.
+
+## Technical Summary
+
+Materi C++ Math: fungsi matematika max, min, sqrt, round, dan log.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [filesop: Fungsi Matematika](https://www.filesop.com/2020/06/fungsi-matematika-pada-c-belajar-c-18.html)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- filesop. (2020). *Fungsi Matematika*. https://www.filesop.com/2020/06/fungsi-matematika-pada-c-belajar-c-18.html
