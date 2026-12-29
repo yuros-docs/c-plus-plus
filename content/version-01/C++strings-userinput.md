@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T10:00:00+07:00
 title: C++ User Input Strings
 group: Strings
 sorts: 7
@@ -22,10 +22,11 @@ Perintah `cin >> nama;` hanya membaca sampai spasi pertama. Jika pengguna menget
 
 Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipakai setelah `cin >>`, tulis `getline(cin >> ws, nama)` agar tombol Enter yang tersisa tidak ikut terbaca.
 
-## Example
+## Example 
 
 ### 1
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -38,9 +39,11 @@ Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipaka
         cout << panggilan << endl;
         return 0;
     }
+```
 
 ### 2
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -53,9 +56,11 @@ Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipaka
         cout << lengkap << endl;
         return 0;
     }
+```
 
 ### 3
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -68,9 +73,11 @@ Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipaka
         cout << kata1 << " " << kata2 << endl;
         return 0;
     }
+```
 
 ### 4
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -86,9 +93,11 @@ Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipaka
         cout << usia << " " << alamat << endl;
         return 0;
     }
+```
 
 ### 5
 
+```cpp
     #include <iostream>
     #include <string>
     using namespace std;
@@ -101,8 +110,28 @@ Fungsi `getline(cin, nama)` membaca satu baris penuh termasuk spasi. Jika dipaka
         cout << kotaAsal << endl;
         return 0;
     }
+```
+
+## Security and Privacy
+
+Input pengguna harus diperiksa (kosong atau terlalu panjang). Jangan menampilkan atau menyimpan data pribadi tanpa perlu.
+
+## Technical Summary
+
+Materi C++ User Input Strings: menerima teks yang diketik pengguna.
+
+## Spesifications
+
+Tidak ada spesifikasi teknis khusus.
+
+## Compability
+
+| Teknologi | Keterangan |
+| --- | --- |
+| C++11 atau lebih baru | Didukung |
+| GCC, Clang, MSVC | Fungsi standar C++ |
 
 ## Reference
 
-- [W3Schools C++ Tutorial](https://www.w3schools.com/cpp/)
-- [filesop: String pada C++](https://www.filesop.com/2020/05/string-pada-c-belajar-c-17.html)
+- W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/
+- filesop. (2020). *String pada C++*. https://www.filesop.com/2020/05/string-pada-c-belajar-c-17.html
