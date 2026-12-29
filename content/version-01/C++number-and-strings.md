@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Numbers and Strings
 group: Strings
-sorts: 3
+sorts: 37
 terms: programing
 owner: Aisyah Nabilah
 description: Perbedaan penjumlahan angka dan penyambungan teks
