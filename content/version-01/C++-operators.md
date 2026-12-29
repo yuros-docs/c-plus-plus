@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Operators"
-group: C++
-sorts: 10
+date: 2026-12-28T06:48:00+07:00
+title: "c++ operators"
+group: "c++"
+sorts: 135
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: Introduction to and categorization of operators in the C++ programming language for performing arithmetic, assignment, comparison, and logical operations.
+owner: ahmad baihaqi
+description: "introduction to and categorization of operators in the c++ programming language for performing arithmetic, assignment, comparison, and logical operations."
 ---
 
 ## General
