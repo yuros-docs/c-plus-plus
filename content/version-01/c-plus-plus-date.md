@@ -1,9 +1,9 @@
-| Date | 2026-12-27   |
+| Date | 2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
 | Title |C++ Date|
-| Group |C++ Language
-| Sorts |3
-| Terms |Programing
+| Group |C++ Date
+| Sorts |121
+| Terms |Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi penggunaan Pustaka ctime pada C++ untuk mengelola tanggal dan waktu
 ---
@@ -94,7 +94,7 @@ Mengukur Waktu
 
 
 ## Security and Privacy  
-Penggunaan <ctime> perlu memperhatikan pengelolaan informasi waktu, terutama jika digunakan untuk mencatat aktivitas atau data pengguna yang bersifat pribadi.
+
 
 ## Technical Summary  
 Pustaka <ctime> menyediakan fungsi untuk mengambil, mengolah, dan menampilkan informasi tanggal serta waktu dalam program C++.
