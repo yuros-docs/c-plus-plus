@@ -2,7 +2,7 @@
 date: 2026-12-28T10:00:00+07:00
 title: C++ Access Strings
 group: Strings
-sorts: 5
+sorts: 39
 terms: programing
 owner: Aisyah Nabilah
 description: Mengambil dan mengubah karakter dalam teks
