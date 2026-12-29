@@ -1,9 +1,9 @@
-| Date | 2026-12-28    |
+| Date | 2026-12-28 22:04:00 +07:00  |
 | :--- | --- |
 | Title | C++ Projecst  |
 | Group | C++ Projecst
-| Sorts |11
-| Terms | Programing
+| Sorts |129
+| Terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | Dokumentasi Proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana.
 ---
