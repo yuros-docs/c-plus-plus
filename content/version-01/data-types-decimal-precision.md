@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28
-title: "C++ Data Types - Decimal Precision"
-group: C++
-sorts: 9
+date: 2026-12-28T06:12:00+07:00
+title: "c++ data types - decimal precision"
+group: "c++"
+sorts: 128
 terms: "programing"
-owner: AHMAD BAIHAQI
-description: a guide on how to set the precision of floating-point numbers in C++ output using the `fixed` and `setprecision()` manipulators from the `<iomanip>` header.
+owner: ahmad baihaqi
+description: "a guide on how to set the precision of floating-point numbers in C++ output using the `fixed` and `setprecision()` manipulators from the `<iomanip>` header."
 ---
 
 ## General
