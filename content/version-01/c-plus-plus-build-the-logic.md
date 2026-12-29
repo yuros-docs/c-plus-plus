@@ -1,9 +1,9 @@
-| Date | 2026-12-27    |
+| Date | 2026-12-27 22:04:00 +07:00   |
 | :--- | --- |
 | Title | C++ Build and Logic |
 | Group | C++ Problem Solving
-| Sorts | 9
-| terms | Programing
+| Sorts | 127
+| terms | Programming
 | owner | Widya Cahyaning Ababil
 |Description | Dokumentasi mengenai dasar logika pemrograman C++ melalui penggunaan blok kode untuk menghitung, menjumlahkan, membandingkan, dan mencari data.
 ---
@@ -83,7 +83,6 @@ Mencari : Apakah ada pemain yang memperoleh tepat 100 poin?
       }
 
 ## Security and Privacy  
-Materi ini menggunakan data berupa angka yang diolah melalui program C++. Program tidak memerlukan informasi pribadi maupun data sensitif pengguna sehingga keamanan dan privasi data tetap terjaga.
 
 ## Technical Summary  
 ogika pemrograman merupakan urutan langkah dan keputusan yang digunakan untuk mengubah input menjadi output. Terdapat empat blok dasar dalam membangun logika program, yaitu:
