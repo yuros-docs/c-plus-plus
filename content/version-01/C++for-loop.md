@@ -1,5 +1,5 @@
 ---
-date: 28, Desember,2026
+date: 2026-12-24T09:00:00+07:00
 title: C++ for loop
 group: c++
 sorts: 2
@@ -86,11 +86,14 @@ Pastikan arah perubahan variabel penghitung sesuai dengan kondisi berhenti agar 
 
 
 ## Compability
-- C++98 / C++03: Mendukung penuh sintaks for loop standar.
-- C++11 ke atas: Kompatibel tanpa perubahan kode.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Didukung penuh | Mendukung penuh sintaks `for` loop standar |
+| C++11 ke atas | Didukung penuh | Kompatibel tanpa perubahan kode |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
