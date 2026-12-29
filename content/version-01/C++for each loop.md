@@ -1,5 +1,5 @@
 ---
-date: 27, Desember, 2026
+date: 2026-12-24T09:00:00+07:00
 title: C++ the for each loop
 group: C++
 sorts: 4
@@ -17,7 +17,7 @@ Bahasa: C++
 - Format: Markdown (`.md`) sesuai `sample.md`
 - Sumber: W3Schools C++
 
-### Examples 
+### Example
 
 ###  code snipet 1
 Sintaks dasar
@@ -83,11 +83,14 @@ Pertimbangkan pemakaian referensi (& atau const&) ketika bekerja dengan elemen b
 Compiler: GCC (g++), Clang, atau MSVC
 
 ## Compability
-- C++98 / C++03: Tidak didukung; gunakan for loop berbasis indeks.
-- C++11 ke atas: Mendukung penuh range-based for loop.
-- Compiler: Berjalan baik di GCC (g++), Clang, dan MSVC dengan standar C++11 atau lebih baru.
+| Komponen / Standar | Status | Keterangan |
+| :--- | :--- | :--- |
+| C++98 / C++03 | Tidak didukung | Gunakan `for` loop berbasis indeks |
+| C++11 ke atas | Didukung penuh | Mendukung penuh *range-based for loop* |
+| Compiler | Didukung | Berjalan baik di GCC (`g++`), Clang, dan MSVC dengan standar C++11 atau lebih baru |
+
 
 ## Reference
-W3Schools. C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
+W3Schools. (n.d.) C++ tutorial. Diakses 28 Desember 2026, dari https://www.w3schools.com/cpp/default.asp
 
 
