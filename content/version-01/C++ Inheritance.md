@@ -4,7 +4,7 @@ title: "C++ Inheritance"
 group: "Inheritance"
 sorts: 7
 terms: "programing"
-owner: your name
+owner: Perisa Zahra Alpasa
 description: "class anak memakai ulang anggota class induk"
 ---
 
