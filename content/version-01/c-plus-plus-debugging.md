@@ -1,9 +1,9 @@
-| Date |   2026=12=27  |
+| Date |   2026-12-27 22:04:00 +07:00  |
 | :--- | --- |
 | Title | C++ Debuggig|
-| Group | C++ Language
-| Sorts |5
-| Terms | Programing
+| Group | C++ Errors
+| Sorts | 123
+| Terms | Programming
 | Owner | Widya Cahyaning Ababil
 |Description | 
 ---
