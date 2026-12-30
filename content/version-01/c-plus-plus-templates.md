@@ -1,11 +1,11 @@
-| Date |2026-12-27 22:04:00 +07:00|
+| date |2026-12-27 22:04:00 +07:00|
 | :--- | --- |
-| Title | C++ Templates  |
-| Group | C++ Clases
-| Sorts | 119
-| terms | Programming
-| 0wner | Widya Cahyaning Ababil
-|Description | Dokumentasi C++ Templates fungsi dan kelas
+| title | c++ templates  |
+| group | C++ language
+| sorts | 119
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi C++ templates fungsi dan kelas
 ---
 ## General  
 Template memungkinkan programmer membuat fungsi atau kelas yang dapat digunakan untuk mengolah berbagai jenis tipe data dan penggunaan template dapat mengurangi penulisan kode yang berulang serta meningkatkan fleksibilitas program.
