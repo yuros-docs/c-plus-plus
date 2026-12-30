@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Strings intro
-group: Strings
+title: "C++ Strings intro"
+group: "c++"
 sorts: 35
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Dasar tipe data string untuk menyimpan teks
+description: "Dasar tipe data string untuk menyimpan teks"
 ---
 
 ## General
