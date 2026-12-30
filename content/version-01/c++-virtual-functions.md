@@ -151,11 +151,11 @@ Menghapus objek turunan lewat pointer induk tanpa virtual destructor adalah peri
 ## Technical Summary
 Pemanggilan ditentukan saat program berjalan, umumnya lewat tabel virtual, dengan sedikit biaya tambahan.
  
-## Specifications
+## Spesifications
  
 override tersedia sejak C++11.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
