@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ If...Else  |
-| group | C++ If...Else – Real-Life Examples |
-| sorts | 9 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini membahas penerapan pernyataan if, else, dan else if dalam contoh kehidupan sehari-hari menggunakan bahasa pemrograman C++. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else –  Real-Life Examples"
+sorts: 58
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini membahas penerapan pernyataan if, else, dan else if dalam contoh kehidupan sehari-hari menggunakan bahasa pemrograman C++"
+---
 
 ## General
 
@@ -161,17 +163,17 @@ Output:
 5 is odd.
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 Pernyataan kondisi dalam C++ dapat diterapkan untuk menyelesaikan berbagai permasalahan sederhana. Penggunaan if, else, dan else if memungkinkan program menentukan tindakan berdasarkan kondisi yang terpenuhi. Nested if juga dapat digunakan ketika suatu keputusan membutuhkan pemeriksaan kondisi tambahan.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ if else examples. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions_reallife.asp
