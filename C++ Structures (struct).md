@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 
+date: 2026-12-28T09:00:00+07:00 
 title: C++ Structures (struct) 
 group: Structures
 sorts: 2
