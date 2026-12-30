@@ -1,10 +1,10 @@
 ---
-date: 2026-12-28
-tittle: "C++ operators"
+date: 2026-12-30T15:14:00+07:00
+title: "C++ operators"
 group: "Operators"
-sorts: 7
+sorts: 112
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "membuat suatu variable dalam operasi tertentu"
 ---
 
@@ -27,27 +27,37 @@ int main() {
     cout << sum1 << ", " << sum2 << ", " << sum3 << endl;
     return 0;
 }
+```
 
 ## Example
-
+```python
 ###  1.Operator pada dua nilai konstan
 int x = 40 + 50; // Output: 90
+```
 
+```python
 ###  2.Operator antara variabel dan nilai
 int sum1 = 40 + 50;
 int sum2 = sum1 + 110; // Output: 300
+```
 
+```python
 ###  3.Operator antar variabel
 int sum1 = 100, sum2 = 200;
 int sum3 = sum1 + sum2; // Output: 300
+```
 
+```python
 ###  4.Operator Unary (- untuk membalik tanda)
 int a = 10;
 int b = -a; // Output: -10
+```
 
+```python
 ###  5.Operator Ternary (? : sebagai if-else singkat)
 int c = 10, d = 20;
 int e = (c > d) ? c : d; // Output: 20  
+```
 
 ## Security and Privacy
 **Integer Overflow & Underflow:** Operasi aritmatika pada tipe `int` yang melebihi batas maksimum/minimumnya menyebabkan *signed integer overflow*, yang merupakan **Undefined Behavior (UB)** di C++. Ini dapat memicu celah keamanan (seperti melewati pengecekan batas memori/autentikasi).
@@ -74,10 +84,11 @@ Kiri-ke-Kanan (*Left-to-Right*): `*`, `/`, `%`, `+`, `-`, `<`, `<=`, `>`, `>=`, 
 Kanan-ke-Kiri (*Right-to-Left*): `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `!`, `++`/`--` (prefix).
 
 ## Compability
-### Standar Bahasa C++
-- **Operators (Arithmetic, Assignment, Comparison, Logical, Precedence):** Didukung secara penuh di **semua standar C++** (C++98, C++03, C++11, C++14, C++17, C++20, C++23).
-- **C++20 Addition (Comparison):** Memperkenalkan *Three-way comparison operator* (`<=>` / *spaceship operator*) untuk menyederhanakan perbandingan antar objek.
-- **Type Conversion (`static_cast`, dll.):** Didukung di **semua standar C++** sejak C++98. Fitur *brace initialization* (`int x{3.5};`) yang mencegah *narrowing conversion* (kehilangan data otomatis) diperkenalkan sejak **C++11**.
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Operators (Arithmetic, Assignment, Comparison, Logical, Precedence):**| Didukung secara penuh di **semua standar C++** (C++98, C++03, C++11, C++14, C++17, C++20, C++23)|
+|**C++20 Addition (Comparison):**| Memperkenalkan *Three-way comparison operator* (`<=>` / *spaceship operator*) untuk menyederhanakan perbandingan antar objek|
+|**Type Conversion (`static_cast`, dll.):**| Didukung di **semua standar C++** sejak C++98. Fitur *brace initialization* (`int x{3.5};`) yang mencegah *narrowing conversion* (kehilangan data otomatis) diperkenalkan sejak **C++11**|
 
 ## Reference
 - W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
