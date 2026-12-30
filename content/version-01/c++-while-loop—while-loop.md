@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ While Loop |
-| group | C++ While Loop — While Loop |
-| sorts | 13 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini membahas penggunaan while loop dalam C++ untuk menjalankan blok kode secara berulang selama kondisi yang ditentukan bernilai true. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ While Loop"
+group: "C++ While Loop – While Loop"
+sorts: 62
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini membahas penggunaan while loop dalam C++ untuk menjalankan blok kode secara berulang selama kondisi yang ditentukan bernilai true"
+---
 
 ## General
 
@@ -26,7 +28,7 @@ Contohnya, variabel `i` dimulai dari 0 dan program akan terus mencetak nilainya 
 
 Jika variabel yang digunakan dalam kondisi tidak mengalami perubahan, perulangan dapat berjalan terus-menerus atau disebut infinite loop.
 
-### Attribute
+## Attribute
 
 `while` : Keyword untuk memulai perulangan selama kondisi bernilai true.
 `condition` : Kondisi yang diperiksa sebelum blok kode dijalankan.
@@ -43,7 +45,7 @@ Jika variabel yang digunakan dalam kondisi tidak mengalami perubahan, perulangan
 `\n` : Karakter untuk membuat baris baru pada output.
 `{ }` : Kurung kurawal untuk membatasi blok kode perulangan.
 
-### Example
+## Example
 
 Contoh berikut menunjukkan penggunaan while loop untuk mencetak angka secara berurutan, menghitung mundur, dan menjalankan perulangan berdasarkan kondisi tertentu.
 
@@ -183,17 +185,17 @@ No Yatzy
 Yatzy!
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 While loop digunakan untuk menjalankan perintah secara berulang selama kondisi bernilai true. Perulangan dapat dikontrol menggunakan variabel penghitung, operator increment, decrement, atau perubahan nilai lainnya. Jika kondisi menjadi false, perulangan akan berhenti. Perubahan nilai variabel harus diperhatikan agar program tidak mengalami infinite loop.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ do while loop. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_do_while_loop.asp
