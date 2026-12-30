@@ -32,6 +32,7 @@ int main() {
     cout << "Nilai akhir x: " << x << endl; // Output: 24
     return 0;
 }
+```
 
 ## Example
 ```python
