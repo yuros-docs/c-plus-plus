@@ -45,7 +45,7 @@ Tuliskan langkah-langkahnya dengan kata-kata sederhana, sebelum Anda menulis kod
 ### code snipet 3  
 Tulis kode  
 
-   ``` `  
+   ```  
       #include <iostream>
       #include <iomanip>
       using namespace std;
@@ -117,7 +117,7 @@ Perbaiki dan Uji lagi
         convert(-40);
         convert(37);
      ```
-
+        
 ## Security and Privacy  
 Pemecahan masalah dalam program perlu memperhatikan validasi input agar data yang dimasukkan sesuai dengan kebutuhan dan tidak menyebabkan kesalahan perhitungan.
 
