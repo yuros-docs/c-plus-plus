@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:25+07:00
 title: Modify Pointers
-group: Pointers
+group: c++
 sorts: 8
 terms: programing 
 owner: Nayla Nurhafizah 
@@ -142,4 +142,4 @@ Mengubah nilai: `*ptr = nilaiBaru;
 Perubahan nilai melalui pointer dapat digunakan bersama variabel, fungsi, dan array.
 
 ## Reverances
-W3Schools - C++ Modify Pointers. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
+W3Schools. (n.d.). C++ modify pointers. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
