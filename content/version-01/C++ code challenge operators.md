@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
-tittle: "C++ code challenge operators"
+date: 2026-12-30T14:18:00+07:00
+title: "C++ code challenge operators"
 group: "Operators"
-sorts: 13
+sorts: 118
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "pemahaman fungsi operator"
 ---
 
@@ -32,34 +32,42 @@ int main() {
 }
 
 ## Example
-
+```python
 ###  1.Tantangan 1 (Menukar nilai tanpa variabel ketiga menggunakan aritmatika)
 int a = 5, b = 10;
 a = a + b; // a = 15
 b = a - b; // b = 5
 a = a - b; // a = 10
+```
 
+```python
 ###  2.Tantangan 2 (Mengecek kelipatan 3 dan 5)
 int angka = 15;
 bool kelipatan3 = (angka % 3 == 0);
 bool kelipatan5 = (angka % 5 == 0);
 cout << kelipatan3 << " " << kelipatan5; // Output: 1 1
+```
 
+```python
 ###  3.Tantangan 3 (Mengambil digit terakhir suatu bilangan)
 int bilangan = 12345;
 int digitTerakhir = bilangan % 10; // Output: 5
+```
 
+```python
 ###  4.Tantangan 4 (Menghitung diskon menggunakan assignment operator)
 float hargaAwal = 200.0;
 float diskon = 0.15; // 15%
 float hargaAkhir = hargaAwal;
 hargaAkhir -= hargaAwal * diskon; // Output: 170.0
+```
 
+```python
 ###  5.Tantangan 5 (Cek tahun kabisat sederhana)
 int tahun = 2024;
 bool kabisat = (tahun % 4 == 0 && tahun % 100 != 0) || (tahun % 400 == 0);
 cout << kabisat; // Output: 1
-  
+```
 
 ## Security and Privacy
 - **Validasi Input:** Dalam skenario tantangan nyata (misal menghitung total belanja + pajak), pastikan input harga dan jumlah barang tidak bernilai negatif agar total tidak bisa dimanipulasi.
@@ -74,8 +82,10 @@ cout << kabisat; // Output: 1
 - **Kompleksitas Waktu:** $O(1)$ (eksekusi konstan).
 
 ## Compability
-- **Standar C++:** Kode tantangan dapat dikompilasi dan dijalankan di semua standar C++ (C++98 hingga C++23).
-- **Platform:** Lintas platform (Windows, Linux, macOS) pada GCC, Clang, dan MSVC.
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Standar C++:**| Kode tantangan dapat dikompilasi dan dijalankan di semua standar C++ (C++98 hingga C++23)|
+|**Platform:**| Lintas platform (Windows, Linux, macOS) pada GCC, Clang, dan MSVC|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
