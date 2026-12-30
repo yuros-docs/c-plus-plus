@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
-tittle: "C++ precedence operators"
+date: 2026-12-30T14:14:00+07:00
+title: "C++ precedence operators"
 group: "Operators"
-sorts: 12
+sorts: 117
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "menentukan urutan matematika"
 ---
 
@@ -36,25 +36,33 @@ int main() {
 }
 
 ## Example
-
+```python
 ###  1.Perkalian lebih dulu dari penjumlahan
 int hasil = 2 + 3 * 4; // 3*4 dikerjakan dulu -> Output: 14
+```
 
+```python
 ###  2.Tanda kurung () memiliki prioritas tertinggi
 int hasil2 = (2 + 3) * 4; // 2+3 dikerjakan dulu -> Output: 20
+```
 
+```python
 ###  3.Aritmatika sebelum Perbandingan
 int a = 10, b = 5;
 bool hasil3 = (a + 5) > (b * 2); // Output: true (1)
+```
 
+```python
 ###  4.Perbandingan sebelum Logika (&&)
 bool x = true, y = false;
 bool hasil4 = (x && y) || !y; // Output: true (1)
+```
 
+```python
 ###  5.Prioritas && lebih tinggi dari ||
 bool p = true, q = false, r = true;
 bool hasil5 = p || q && r; // q&&r dikerjakan dulu -> Output: true (1)
-  
+```
 
 ## Security and Privacy
 - **Ambiguitas Logika:** Mengandalkan ingatan prioritas operator pada ekspresi rumit dapat menyebabkan bug kritis pada validasi akses atau kalkulasi finansial (contoh: `a || b && c` dievaluasi sebagai `a || (b && c)`, bukan `(a || b) && c`).
@@ -77,7 +85,9 @@ bool hasil5 = p || q && r; // q&&r dikerjakan dulu -> Output: true (1)
   9. `=`, `+=`, `-=`, `*=`, `/=`, `%=` (Assignment)
 
 ## Compability
-- **Standar C++:** Aturan *precedence* inti konsisten di semua versi standar C++ (C++98 hingga C++23).
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Standar C++:**| Aturan *precedence* inti konsisten di semua versi standar C++ (C++98 hingga C++23)|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
