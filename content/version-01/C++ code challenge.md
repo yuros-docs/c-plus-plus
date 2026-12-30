@@ -73,21 +73,20 @@ auto luas = pi * r * r;
 cout << luas; // Output: 153.86
 ```
 ## Security and Privacy
-- Variabel bool yang tidak diinisialisasi menyimpan nilai sampah (garbage value) yang memicu Undefined Behavior (UB) saat dievaluasi dalam percabangan.
-- Dalam manajemen memori tingkat rendah, nilai non-nol selain 1 yang dipaksa masuk ke bool melalui type-punning dapat merusak logika kondisional keamanan/autentikasi.
+- Penanganan aliran input (std::cin) pada latihan pemrograman harus memperhitungkan kegagalan parsing tipe data (std::cin.fail()) agar program tidak terjebak dalam infinite loop atau memproses nilai tak terdefinisi.
+- Perhatikan potensi pembagian dengan nol (division by zero) atau kehilangan presisi saat menggabungkan tipe data berbeda dalam satu ekspresi evaluasi.
 
 ## Technical Summary
-- Tipe data fundamental dalam C++ yang digunakan untuk merepresentasikan dua kondisi logika biner: true (evaluasi numerik 1) dan false (evaluasi numerik 0).
+- Implementasi praktis deklarasi, inisialisasi, dan manipulasi berbagai tipe data C++ untuk menyelesaikan persoalan logika dan komputasi terstruktur.
 
 ## Spesifications
-- **Ukuran Memori:** Umumnya 1 byte (8 bit), bergantung pada implementasi arsitektur kompilator (sizeof(bool)).
-- **Rentang Nilai:** true (1) atau false (0).
-- **Header:** Tipe bawaan bahasa (built-in), tidak memerlukan header tambahan.
+- Struktur Eksekusi: Fungsi utama int main() dengan deklarasi variabel eksplisit maupun implisit (auto) serta keluaran terformat melalui std::cout.
+- Kompleksitas Memori: Statis dan deterministik pada memori stack untuk tipe primitif, serta dinamis pada heap jika melibatkan std::string.
 
 ## Compability
  | Komponen | Keterangan |
 | :--- | :--- |
-|Didukung penuh sejak standar C++98 hingga C++23| (Catatan: operator increment ++ pada bool telah dihapus/tidak didukung mulai standar C++17)|
+|GCC (g++), Clang, maupun MSVC| dengan target standar C++11 hingga C++23|
 
 ## Reference
 - W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
