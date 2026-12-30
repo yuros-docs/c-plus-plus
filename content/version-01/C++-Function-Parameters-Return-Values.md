@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T14:24:00+0700
+date: 2026-12-30T14:24:00+07:00
 title: "c++ function parameters - return values"
 group: "c++"
 sorts: 2
@@ -213,16 +213,16 @@ Output	Nilai yang dikembalikan oleh fungsi
  * Standar Bahasa: Kompatibel dengan semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk contoh berbasis string).
 ## Compability
- Compatibility
-Fitur Return Values dapat digunakan bersama berbagai fitur dan komponen dalam bahasa C++.
-Teknologi/Fitur	Kompatibilitas	Keterangan
-C++ Functions	Kompatibel	Return values merupakan bagian dari fungsi C++.
-Data Types	Kompatibel	Menggunakan tipe data seperti int, float, double, dan string.
-Variables	Kompatibel	Hasil fungsi dapat disimpan dalam variabel.
-Arrays	Kompatibel	Hasil pemanggilan fungsi dapat disimpan dalam elemen array.
-Loops	Kompatibel	Fungsi dapat dipanggil berulang kali menggunakan perulangan.
-Conditional Statements	Kompatibel	Fungsi dapat mengembalikan nilai berdasarkan kondisi tertentu.
-OOP (Classes/Objects)	Kompatibel	Metode dalam kelas juga dapat mengembalikan nilai.
+Penggunaan beberapa parameter dalam fungsi C++ dapat dikombinasikan dengan berbagai fitur pemrograman lainnya, antara lain:
+
+| Teknologi/Fitur | Kompatibilitas                                                                         |
+| --------------- | -------------------------------------------------------------------------------------- |
+| Tipe Data C++   | Parameter dapat menggunakan tipe data seperti int, float, double, dan string.          |
+| Fungsi C++      | Beberapa parameter dapat digunakan dalam fungsi yang dibuat sendiri.                   |
+| Percabangan     | Parameter dapat digunakan sebagai dasar pengambilan keputusan menggunakan if dan else. |
+| Perulangan      | Parameter dapat digunakan dalam fungsi yang memiliki proses perulangan.                |
+| Array           | Fungsi dapat menerima parameter berupa array.                                          |
+| Object          | Fungsi dapat menerima objek sebagai parameter sesuai tipe kelasnya.                    |
 ## Reference
 W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
 W3Schools. (n.d.). C++ functions. https://www.w3schools.com/cpp/cpp_functions.asp
