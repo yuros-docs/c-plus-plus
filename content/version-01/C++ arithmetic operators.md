@@ -33,6 +33,7 @@ int main() {
     cout << "Modulus: "<< (x % y) << endl;   // 1
     return 0;
 }
+```
 
 ## Example
 ```python
