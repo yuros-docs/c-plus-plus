@@ -91,4 +91,4 @@ Kanan-ke-Kiri (*Right-to-Left*): `=`, `+=`, `-=`, `*=`, `/=`, `%=`, `!`, `++`/`-
 |**Type Conversion (`static_cast`, dll.):**| Didukung di **semua standar C++** sejak C++98. Fitur *brace initialization* (`int x{3.5};`) yang mencegah *narrowing conversion* (kehilangan data otomatis) diperkenalkan sejak **C++11**|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
