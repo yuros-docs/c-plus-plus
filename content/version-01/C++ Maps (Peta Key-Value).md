@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Maps (Peta Key-Value) |
-| group | C++ |
-| sorts | 61 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Maps (Peta Key-Value), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Maps (Peta Key-Value)"
+group: "C++"
+sorts: 61
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ Maps (key-value maps), covering their definition, core concepts, key attributes, and examples of their implementation in C++"
 ---
 
 ## General
-
 `map` adalah associative container pada C++ STL yang menyimpan pasangan `key` dan `value` dengan `key` unik yang diurutkan secara otomatis.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Struktur data | Pasangan `key`-`value` terurut berdasarkan `key` |
 
 ## Attribute
-
 Fungsi dan operasi penting
 
 - `map<tipe_key, tipe_value> nama;`: membuat map.
@@ -34,10 +30,10 @@ Fungsi dan operasi penting
 - `clear()`: menghapus seluruh pasangan.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Maps (Peta Key-Value)**.
 
-### Contoh 1 — Membuat map
+### code snipet 1
+Membuat map
 
 ```cpp
 #include <iostream>
@@ -62,7 +58,8 @@ int main() {
 21
 ```
 
-### Contoh 2 — Menambahkan pasangan data
+### code snipet 2
+Menambahkan pasangan data
 
 ```cpp
 #include <iostream>
@@ -85,7 +82,8 @@ int main() {
 Tokyo
 ```
 
-### Contoh 3 — Mengubah value
+### code snipet 3
+Mengubah value
 
 ```cpp
 #include <iostream>
@@ -108,7 +106,8 @@ int main() {
 25
 ```
 
-### Contoh 4 — Menghapus pasangan
+### code snipet 4
+Menghapus pasangan
 
 ```cpp
 #include <iostream>
@@ -134,7 +133,8 @@ int main() {
 3: Nina
 ```
 
-### Contoh 5 — Menelusuri seluruh isi map
+### code snipet 5
+Menelusuri seluruh isi map
 
 ```cpp
 #include <iostream>
@@ -162,23 +162,19 @@ Citra mendapat 95
 ```
 
 ## Security and Privacy
-
 Map menyimpan data dalam bentuk pasangan key dan value. Setiap key bersifat unik dan digunakan untuk menemukan value yang terkait. Elemen map tersusun berdasarkan key.
 
 ## Technical Summary
-
 `map` merupakan associative container STL. Operasi yang umum digunakan adalah `insert()`, `[]`, `at()`, `erase()`, `find()`, `size()`, dan `empty()`. Header: `<map>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<map>`
 - Bentuk data: pasangan key-value
 - Key: unik dan tersusun berdasarkan aturan perbandingan.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ dengan STL | Didukung | Memerlukan aturan perbandingan `key` |
@@ -186,6 +182,5 @@ Map menyimpan data dalam bentuk pasangan key dan value. Setiap key bersifat unik
 | Alternatif `unordered_map` | Pertimbangan | Cocok bila urutan `key` tidak dibutuhkan |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ maps*. https://www.w3schools.com/cpp/cpp_maps.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
