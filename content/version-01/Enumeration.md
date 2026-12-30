@@ -225,7 +225,7 @@ Enum membuat nilai berupa konstanta yang tidak bisa diubah saat program berjalan
 ## Technical Summary
 Pembahasan ini menjelaskan *enum* untuk membuat kumpulan konstanta bernama, meliputi nilai bawaan, pemberian nilai sendiri, dan penggunaannya dalam `switch`.
 
-## Specifications
+## Spesifications
 Kata kunci: `enum`
 Tipe nilai: konstanta bilangan bulat
 Nilai awal bawaan: 0
