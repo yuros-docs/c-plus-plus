@@ -2,7 +2,7 @@
 date: 2026-12-28T07:39+07:00
 title: Array Code Challenge 
 group: c++
-sorts: 81 
+sorts: 34 
 terms: programing 
 owner: Nayla Nurhafizah 
 description: untuk menyimpan dan mengakses beberapa tipe data yang sama dalam satu variabel 
@@ -130,3 +130,20 @@ int main() {
 Output: 
 88
 101
+
+## Security and Privacy
+Array di C++ tidak memeriksa batas indeks, sehingga akses di luar indeks yang valid dapat menyebabkan program crash, data rusak, atau celah keamanan. 
+
+## Technical Summary
+Pembahasan ini menjelaskan array untuk menyimpan beberapa data bertipe sama dalam satu variabel, meliputi deklarasi, pengisian nilai, dan akses elemen menggunakan indeks yang dimulai dari 0.
+
+## Spesifications
+Tipe data: int
+Deklarasi: tipe nama[jumlah];
+Akses elemen: nama[indeks];
+
+## Compability
+Array dapat digunakan bersama perulangan, fungsi, dan struct, sedangkan std::array dan std::vector menjadi alternatifnya.
+
+## References
+W3Schools. (n.d.). C++ arrays challenge. https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
