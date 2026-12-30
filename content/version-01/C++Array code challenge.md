@@ -148,6 +148,12 @@ Deklarasi: tipe nama[jumlah];
 Akses elemen: nama[indeks];
 
 ## Compability
+| Aspek | Keterangan | 
+| --- | --- |
+| Perulangan| Dapat digunakan bersama perulangan |
+| Fungsi | Dapat digunakan bersama fungsi |
+| Struct | Dapat digunakan bersama struct |
+| Alternatif | std: array dan std: vector dapatt digunakan sebagai alternatif lain |
 
 
 ## Reference
