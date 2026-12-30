@@ -45,7 +45,7 @@ Untuk membuat file, gunakan kelas ofstreamatau fstream, dan tentukan nama file t
         // Close the file
         MyFile.close();
       }
-    ```
+   ```
    
 ### code snipet 3 
 
