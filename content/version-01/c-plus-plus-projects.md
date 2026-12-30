@@ -6,7 +6,7 @@ group: "c++ language"
 sorts: 129
 terms: "programming"
 owner: widya cahyaning ababil
-desccription: "dokumentasi proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana."
+description: "dokumentasi proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana."
 ---
 
 ## General  
