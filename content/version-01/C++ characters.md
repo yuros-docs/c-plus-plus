@@ -48,19 +48,20 @@ char kecil = 'b';
 char besar = kecil - 32; // Output: 'B'
 cout << besar; // Output: B 
 ```
-## Security and Privacy:
+
+## Security and Privacy
 - Kerentanan signedness (signed char vs unsigned char): nilai karakter di atas 127 pada signed char bernilai negatif, yang dapat memicu buffer underflow atau kesalahan indeks array jika digunakan tanpa casting ke unsigned char.
 - Pengelolaan array karakter gaya C (C-style char array) rentan terhadap buffer overflow jika tidak disertai batas panjang eksplisit dan null-terminator (\0).
 
-## Technical Summary:
+## Technical Summary
 - Tipe data integral berukuran kecil yang dirancang untuk menyimpan satu karakter tunggal berdasarkan tabel pengkodean karakter (umumnya ASCII) serta nilai bilangan bulat kecil.
 
-## Specifications:
+## Specifications
 - Ukuran Memori: Tepat 1 byte (minimal 8 bit sesuai standar CHAR_BIT).
 - Rentang Nilai: -128 hingga 127 (signed) atau 0 hingga 255 (unsigned).
 - Varian Lanjutan: wchar_t, char8_t (C++20), char16_t (C++11), char32_t (C++11).
 
-## Compatibility:
+## Compatibility
 | Komponen | Keterangan |
 | :--- | :--- |
 |char dan wchar_t didukung penuh sejak C++98 hingga C++23| Dukungan Unicode spesifik ditambahkan pada C++11 (char16_t, char32_t) dan C++20 (char8_t)|
