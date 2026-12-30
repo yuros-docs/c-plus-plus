@@ -61,7 +61,7 @@ Menghitung rata rata siswa
         cout << "Letter grade: " << gradeFunction(avg) << "\n";
         return 0
        } 
-    ```  
+   ```   
 
 ### code snipet 2
 Kalkulator sederhana 
@@ -105,7 +105,8 @@ Kalkulator sederhana
 
     return 0;
     }
- ```   
+    
+   ```   
 
 ### code snipet 3  
 Buku alamat 
