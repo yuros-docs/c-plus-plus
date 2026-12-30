@@ -1,12 +1,11 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Namespaces (Ruang Nama) |
-| group | C++  |
-| sorts | 66 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Namespaces (Ruang Nama), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
+---
+date: 2026-12-27 
+title: "C++ Namespaces (Ruang Nama)"
+group: "C++"
+sorts: 66
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ Namespaces, covering their definition, key concepts, important attributes, and examples of their implementation in C++"
 ---
 
 ## General
@@ -20,7 +19,6 @@ Namespace adalah ruang lingkup bernama untuk mengelompokkan identifier (variabel
 
 ## Attribute
 Cara menggunakan namespace
-
 - Membuat namespace dengan kata kunci `namespace`.
 - Mengakses anggota namespace dengan operator ruang lingkup `::`.
 - Menggunakan `using namespace nama;` agar anggota namespace dapat dipanggil tanpa menuliskan nama namespace berulang kali.
@@ -29,7 +27,8 @@ Cara menggunakan namespace
 ## Example
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Namespaces (Ruang Nama)**.
 
-### Contoh 1 — Mengakses anggota dengan operator 
+### code snipet 1 
+Mengakses anggota dengan operator 
 ```cpp
 #include <iostream>
 using namespace std;
@@ -51,7 +50,8 @@ int main() {
 UIN Jakarta
 ```
 
-### Contoh 2 — Menggunakan dua namespace dengan nama variabel sama
+### code snipet 2
+Menggunakan dua namespace dengan nama variabel sama
 ```cpp
 #include <iostream>
 using namespace std;
@@ -79,7 +79,8 @@ int main() {
 95
 ```
 
-### Contoh 3 — Menggunakan `using namespace`
+### code snipet 3
+Menggunakan `using namespace`
 
 ```cpp
 #include <iostream>
@@ -105,7 +106,8 @@ int main() {
 Selamat belajar C++
 ```
 
-### Contoh 4 — Mengambil satu anggota namespace
+### code snipet 4
+Mengambil satu anggota namespace
 
 ```cpp
 #include <iostream>
@@ -130,7 +132,8 @@ int main() {
 25
 ```
 
-### Contoh 5 — Namespace yang berisi fungsi dan variabel
+### code snipet 5
+Namespace yang berisi fungsi dan variabel
 
 ```cpp
 #include <iostream>
