@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30 14:40:00+0700
+date: 2026-12-30T14:40:00+07:00
 title: c++ constructors
 group: c++
 sorts: 14
@@ -153,4 +153,4 @@ Constructor tidak memiliki dampak langsung terhadap privasi, tetapi konstruksi o
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh constructor, overload, dan initializer list |
 | Bahasa C | Tidak Kompatibel | C tidak mendukung constructor di dalam struct |
 ## Reference
- * W3Schools – C++ Constructors: https://www.w3schools.com/cpp/cpp_constructors.asp
+ * W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
