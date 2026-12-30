@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ Switch  |
-| group | C++ Switch — Switch |
-| sorts | 11 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini membahas penggunaan switch statement dalam C++ untuk memilih dan menjalankan satu blok kode dari beberapa pilihan berdasarkan nilai suatu ekspresi. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ Switch"
+group: "C++ Switch –  Switch"
+sorts: 60
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini membahas penggunaan switch statement dalam C++ untuk memilih dan menjalankan satu blok kode dari beberapa pilihan berdasarkan nilai suatu ekspresi"
+---
 
 ## General
 
@@ -29,7 +31,7 @@ switch (expression) {
 }
 ````
 
-### Attribute
+## Attribute
 
 `switch` : Keyword untuk memulai pernyataan switch dan menentukan ekspresi yang akan diperiksa.
 `expression` : Ekspresi atau nilai yang akan dibandingkan dengan setiap case.
@@ -198,17 +200,17 @@ Output:
 Tuesday
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 Switch statement digunakan untuk memilih satu blok kode berdasarkan nilai suatu ekspresi. Case berfungsi sebagai pilihan nilai, break menghentikan eksekusi switch, sedangkan default dijalankan ketika tidak ada case yang sesuai.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ switch. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_switch.asp
