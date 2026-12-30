@@ -20,21 +20,29 @@ Kode menggunakan bahasa pemrograman C++ dengan header <iostream> untuk menampilk
 Kesalahan kompilasi umum
 1. Tanda titik koma hilang
 
-        ''int x = 5'''
+```
+   int x = 5
+```  
+
 Hasil:
 error: expected ',' or ';' before 'cout'
 
 ### code snipet 2
 2. Menggunakan variabel yang belum dideklarasikan
 
-        '''cout << myVar;'''
+     ```
+        cout << myVar;
+     ```   
+     
 Hasil:
 error: 'myVar' was not declared in this scope
 
 ### code snipet 3  
 3. Tipe yang tidak cocok (misalnya mencoba menetapkan a stringke an int):
 
-        '''int x = "Hello";'''
+        ```
+           int x = "Hello";
+        ``` 
 Hasil:
 error: invalid conversion from 'const char*' to 'int' 
 
@@ -42,23 +50,29 @@ error: invalid conversion from 'const char*' to 'int'
 kesalahan Umum saat eksekusi
 1. Pembagian dengan nol
 
-        '''int a = 10;
+     ```
+        int a = 10;
         int b = 0;
         int result = a / b;  // not possible
-        cout << result;'''
-
+        cout << result;
+     ```
+     
 ### code snipet 5
 2. Mengakses elemen array diluar batas
 
-        '''int numbers[3] = {1, 2, 3};
-        cout << numbers[8];  // element does not exist'''
+        ```
+           int numbers[3] = {1, 2, 3};
+           cout << numbers[8];  // element does not exist
+        ```
 
 ### code snipet 6
 3. Menggunakan memori yang telah dihapus (pointer mengambang)
 
-        '''int* ptr = new int(10);
+     ```
+        int* ptr = new int(10);
         delete ptr;
-        cout << *ptr;  // invalid'''
+        cout << *ptr;  // invalid
+     ```   
 
 ## Security and Privacy  
 Kesalahan dalam pengelolaan memori dan penggunaan pointer dapat menyebabkan program tidak stabil serta berpotensi menimbulkan celah keamanan. Oleh karena itu, diperlukan pengelolaan memori dan validasi data yang tepat.
