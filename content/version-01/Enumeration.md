@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T08:11+07:00
+date: 2026-12-28T08:11:38+07:00
 title: C++ Enumeration 
 group: c++
 sorts: 3
@@ -34,7 +34,8 @@ Enum adalah tipe khusus untuk menyimpann sekelompok konstanta, yaitu nilai yang 
         };
     Jadi hasil MEDIUM adalah 6 dari 5+1= 6, lalu HIGH 6+1= 7
 
-  ## AttributeEnum dalam switch
+  ## Attribute
+  num dalam switch
    Contoh kode program:
    enum Level {
       LOW = 1,
@@ -63,6 +64,7 @@ Memberikan contoh program yang dimana, enum Level dibuat dengan tiga pilihan, ya
 
 ## Example
 1. Cuaca
+```
 #include <iostream>
 using namespace std;
 
@@ -89,11 +91,12 @@ int main() {
 
   return 0;
 }
-
+```
     Output:
     Cuaca hujan
 
 2. Status pesanan
+```
 #include <iostream>
 using namespace std;
 
@@ -120,11 +123,12 @@ int main() {
 
   return 0;
 }
-
+```
     Output:
     Pesanan Diproses
 
 3. Jenis kelamin
+```
 #include <iostream>
 using namespace std;
 
@@ -147,11 +151,12 @@ int main() {
 
   return 0;
 }
-
+```
     Output:
     Perempuan
 
 4. Status perpustakaan
+```
 #include <iostream>
 using namespace std;
 
@@ -178,11 +183,12 @@ int main() {
 
   return 0;
 }
-
+```
     Output:
     Buku Sedang Dipinjam
 
 5. Nama hari
+```
 #include <iostream>
 using namespace std;
 
@@ -209,14 +215,14 @@ int main() {
 
   return 0;
 }
-
+```
     Output:
     Hari Senin
 
 ## Security and Privacy
 Enum membuat nilai berupa konstanta yang tidak bisa diubah saat program berjalan. Pastikan setiap `case` pada `switch` sesuai dengan itemnya, dan hati-hati menampilkan data pribadi.
 
-## Techinal Summary
+## Techinical Summary
 Pembahasan ini menjelaskan *enum* untuk membuat kumpulan konstanta bernama, meliputi nilai bawaan, pemberian nilai sendiri, dan penggunaannya dalam `switch`.
 
 ## Specifications
@@ -225,7 +231,12 @@ Tipe nilai: konstanta bilangan bulat
 Nilai awal bawaan: 0
 
 ## Compability
-Enum merupakan bagian dasar C++ dan dapat digunakan bersama variabel, `if`, dan `switch`.
+| Aspek | Keterangan | 
+| --- | --- |
+| C++ | `enum` merupakan bagian dasar dari bahasa pemrograman C++ |
+| Variabel | Dapat digunakan bersama variabel |
+| Percabangan | Dapat digunakan bersama `if` dan `switch` |
+| C++11 | Sejak C++ tersedia `enum class` dengan pemeriksaan tipe yang lebih ketat |
 
-## References
+## Reference
 ​W3Schools. (n.d.). C++ enumeration (enum). https://www.w3schools.com/cpp/cpp_enum.asp
