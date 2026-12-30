@@ -1,6 +1,6 @@
 
 ---
-date: 2026-12-27 22:04:00 +07:00
+date: 2026-12-27T22:04:00+07:00
 title: "c++ errors"
 group: "c++ language"
 sorts: 122
