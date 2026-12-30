@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Queues (Antrean) |
-| group | C++ |
-| sorts | 58 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Queues (Antrean), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27 
+title: "C++ Queues (Antrean)"
+group: C++"
+sorts: 58
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ queues, covering their definition, key concepts, important attributes, and examples of their implementation in C++"
 ---
 
 ## General
-
 `queue` adalah container adaptor pada C++ STL yang menerapkan aturan **FIFO (First In, First Out)**—elemen pertama yang masuk akan keluar lebih dahulu. Akses elemen tidak menggunakan indeks, melainkan melalui ujung depan (`front()`) dan belakang (`back()`).
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Operasi utama | `push()`, `pop()`, `front()`, `back()`, `size()`, `empty()` |
 
 ## Attribute
-
 Fungsi dan operasi penting
 
 - `push(nilai)`: menambahkan data di bagian belakang antrean.
@@ -33,10 +29,10 @@ Fungsi dan operasi penting
 - Header: `#include <queue>`.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Queues (Antrean)**.
 
-### Contoh 1 — Membuat antrean
+### code snipet 1
+Membuat antrean
 
 ```cpp
 #include <iostream>
@@ -60,7 +56,8 @@ int main() {
 Andi
 ```
 
-### Contoh 2 — Menghapus data paling depan
+### code snipet 2
+Menghapus data paling depan
 
 ```cpp
 #include <iostream>
@@ -85,7 +82,8 @@ int main() {
 102
 ```
 
-### Contoh 3 — Melihat elemen belakang
+### code snipet 3
+Melihat elemen belakang
 
 ```cpp
 #include <iostream>
@@ -109,7 +107,8 @@ int main() {
 Bogor
 ```
 
-### Contoh 4 — Menghitung jumlah antrean
+### code snipet 4
+Menghitung jumlah antrean
 
 ```cpp
 #include <iostream>
@@ -133,7 +132,8 @@ int main() {
 3
 ```
 
-### Contoh 5 — Melayani antrean sampai habis
+### code snipet 5
+Melayani antrean sampai habis
 
 ```cpp
 #include <iostream>
@@ -164,23 +164,19 @@ Melayani Pelanggan 3
 ```
 
 ## Security and Privacy
-
 Queue menyimpan elemen dengan prinsip FIFO (First In, First Out). Elemen yang masuk lebih dahulu akan menjadi elemen yang keluar lebih dahulu, seperti antrean.
 
 ## Technical Summary
-
 Queue merupakan container adaptor STL. Operasi utamanya meliputi `push()` untuk menambah data, `pop()` untuk menghapus data terdepan, `front()` untuk melihat data terdepan, `back()` untuk melihat data terakhir, serta `size()` dan `empty()`. Header: `<queue>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<queue>`
 - Tipe data: ditentukan melalui parameter template, misalnya `queue<int>`.
 - Pola pemrosesan: FIFO.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ (GCC, Clang, MSVC) | Didukung | Memerlukan dukungan STL standar |
@@ -188,6 +184,5 @@ Queue merupakan container adaptor STL. Operasi utamanya meliputi `push()` untuk 
 | Container dasar | Didukung | Sesuai persyaratan adaptor `queue` |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ queues*. https://www.w3schools.com/cpp/cpp_queues.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
