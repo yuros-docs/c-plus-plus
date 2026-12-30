@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-  title | C++ If...Else  |
-| group | C++ If...Else – Logical Operators |
-| sorts | 8 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini membahas penggunaan logical operators dalam C++ untuk menggabungkan atau membalikkan beberapa kondisi dalam pengambilan keputusan menggunakan if dan else. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else –  Logical Operators"
+sorts: 57
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini membahas penggunaan logical operators dalam C++ untuk menggabungkan atau membalikkan beberapa kondisi dalam pengambilan keputusan menggunakan if dan else"
+---
 
 ## General
 
@@ -39,39 +41,48 @@ Contoh berikut menunjukkan penggunaan logical operators untuk menggabungkan dan 
 
 ### code snipet 1
 
-```cpp
-int a = 200;
-int b = 33;
-int c = 500;
+#include <iostream>
+using namespace std;
 
-if (a > b && c > a) {
-  cout << "Both conditions are true";
+int main() {
+  int a = 200;
+  int b = 33;
+  int c = 500;
+
+  if (a > b && c > a) {
+    cout << "Both conditions are true";
+  }
+
+  return 0;
 }
-````
 
 Penjelasan:
-Program menggunakan operator AND (`&&`) untuk memeriksa dua kondisi sekaligus. Kondisi pertama memeriksa apakah `a` lebih besar dari `b`, sedangkan kondisi kedua memeriksa apakah `c` lebih besar dari `a`. Karena kedua kondisi benar, program menampilkan pesan.
+Program menggunakan operator AND (&&) untuk memeriksa dua kondisi sekaligus. Kondisi pertama memeriksa apakah a lebih besar dari b, sedangkan kondisi kedua memeriksa apakah c lebih besar dari a. Karena kedua kondisi benar, program menampilkan pesan.
 
 Output:
-
 ```text
 Both conditions are true
 ```
 
 ### code snipet 2
 
-```cpp
-int a = 200;
-int b = 33;
-int c = 500;
+#include <iostream>
+using namespace std;
 
-if (a > b || a > c) {
-  cout << "At least one condition is true";
+int main() {
+  int a = 200;
+  int b = 33;
+  int c = 500;
+
+  if (a > b || a > c) {
+    cout << "At least one condition is true";
+  }
+
+  return 0;
 }
-```
 
 Penjelasan:
-Program menggunakan operator OR (`||`). Operator ini hanya membutuhkan salah satu kondisi bernilai benar. Pada contoh tersebut, `a > b` bernilai true, sedangkan `a > c` bernilai false. Karena salah satu kondisi benar, pesan tetap ditampilkan.
+Program menggunakan operator OR (||). Operator ini hanya membutuhkan salah satu kondisi bernilai benar. Pada contoh tersebut, a > b bernilai true, sedangkan a > c bernilai false. Karena salah satu kondisi benar, pesan tetap ditampilkan.
 
 Output:
 
@@ -81,17 +92,22 @@ At least one condition is true
 
 ### code snipet 3
 
-```cpp
-int a = 33;
-int b = 200;
+#include <iostream>
+using namespace std;
 
-if (!(a > b)) {
-  cout << "a is NOT greater than b";
+int main() {
+  int a = 33;
+  int b = 200;
+
+  if (!(a > b)) {
+    cout << "a is NOT greater than b";
+  }
+
+  return 0;
 }
-```
 
 Penjelasan:
-Program menggunakan operator NOT (`!`) untuk membalikkan hasil kondisi. Kondisi `a > b` sebenarnya bernilai false karena 33 tidak lebih besar dari 200. Setelah dibalik menggunakan NOT, hasilnya menjadi true sehingga program menampilkan pesan.
+Program menggunakan operator NOT (!) untuk membalikkan hasil kondisi. Kondisi a > b sebenarnya bernilai false karena 33 tidak lebih besar dari 200. Setelah dibalik menggunakan NOT, hasilnya menjadi true sehingga program menampilkan pesan.
 
 Output:
 
@@ -101,17 +117,22 @@ a is NOT greater than b
 
 ### code snipet 4
 
-```cpp
-bool isLoggedIn = true;
-bool isAdmin = false;
-int securityLevel = 3;
+# include <iostream>
+using namespace std;
 
-if (isLoggedIn && (isAdmin || securityLevel <= 2)) {
-  cout << "Access granted.";
-} else {
-  cout << "Access denied.";
+int main() {
+  bool isLoggedIn = true;
+  bool isAdmin = false;
+  int securityLevel = 3;
+
+  if (isLoggedIn && (isAdmin || securityLevel <= 2)) {
+    cout << "Access granted.";
+  } else {
+    cout << "Access denied.";
+  }
+
+  return 0;
 }
-```
 
 Penjelasan:
 Contoh ini menggambarkan penggunaan logical operators dalam sistem keamanan. Pengguna harus sudah login dan memenuhi salah satu syarat, yaitu menjadi admin atau memiliki tingkat keamanan 1 atau 2. Pada contoh ini pengguna sudah login, tetapi bukan admin dan memiliki security level 3. Oleh karena itu, akses ditolak.
@@ -124,20 +145,25 @@ Access denied.
 
 ### code snipet 5
 
-```cpp
-bool isLoggedIn = true;
-bool isAdmin = true;
-int securityLevel = 3;
+#include <iostream>
+using namespace std;
 
-if (isLoggedIn && (isAdmin || securityLevel <= 2)) {
-  cout << "Access granted.";
-} else {
-  cout << "Access denied.";
+int main() {
+  bool isLoggedIn = true;
+  bool isAdmin = true;
+  int securityLevel = 3;
+
+  if (isLoggedIn && (isAdmin || securityLevel <= 2)) {
+    cout << "Access granted.";
+  } else {
+    cout << "Access denied.";
+  }
+
+  return 0;
 }
-```
 
 Penjelasan:
-Contoh ini merupakan variasi dari contoh sebelumnya. Pengguna sudah login dan memiliki status sebagai admin. Walaupun security level bernilai 3, kondisi tetap terpenuhi karena salah satu kondisi di dalam operator OR bernilai true, yaitu `isAdmin`. Dengan demikian, pengguna mendapatkan akses.
+Contoh ini merupakan variasi dari contoh sebelumnya. Pengguna sudah login dan memiliki status sebagai admin. Walaupun security level bernilai 3, kondisi tetap terpenuhi karena salah satu kondisi di dalam operator OR bernilai true, yaitu isAdmin. Dengan demikian, pengguna mendapatkan akses.
 
 Output:
 
@@ -145,17 +171,17 @@ Output:
 Access granted.
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 Logical operators digunakan untuk menggabungkan atau membalikkan kondisi dalam C++. Operator `&&` membutuhkan semua kondisi bernilai true, `||` membutuhkan minimal satu kondisi true, sedangkan `!` membalikkan hasil kondisi.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ logical operators in conditions. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions_logical.asp
