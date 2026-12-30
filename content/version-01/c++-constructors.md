@@ -1,6 +1,5 @@
-DOKUMENTASI 14 c++ constructors
 ---
-date: 2026-12-30 14:40:00 +0700
+date: 2026-12-30 14:40:00+0700
 title: c++ constructors
 group: c++
 sorts: 14
@@ -43,9 +42,10 @@ int main() {
   MyClass myObj;
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
 Constructor dengan parameter untuk langsung mengisi nilai atribut saat object dibuat.
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -71,8 +71,9 @@ int main() {
   cout << carObj2.brand << " " << carObj2.model << " " << carObj2.year << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Constructor yang didefinisikan di luar definisi class menggunakan operator ::.
 #include <iostream>
 #include <string>
@@ -95,8 +96,9 @@ int main() {
   cout << c.brand << " (" << c.year << ")\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
+```cpp
 Constructor overloading (memiliki default constructor sekaligus parameterized constructor).
 #include <iostream>
 #include <string>
@@ -115,8 +117,9 @@ int main() {
   cout << u1.name << ", " << u2.name << "\n";
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
+```cpp
 Menggunakan member initializer list dan explicit untuk mencegah konversi implisit yang tidak diinginkan.
 #include <iostream>
 using namespace std;
@@ -132,22 +135,22 @@ int main() {
   cout << "Buffer size: " << buf.size << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Constructor tidak memiliki dampak langsung terhadap privasi, tetapi konstruksi object yang menerima input eksternal tanpa validasi dapat menimbulkan state tidak valid, alokasi memori berlebih, atau integer overflow (misalnya pada ukuran buffer). Gunakan validasi batas, explicit bila perlu, dan RAII untuk manajemen sumber daya yang aman.
-Technical Summary
+## Technical Summary
  * Jika tidak ada constructor yang ditulis, kompilator dapat menyediakan implicit default constructor (kecuali dinonaktifkan atau terhalang anggota tertentu).
  * Member initializer list menginisialisasi anggota sesuai urutan deklarasinya di dalam class.
  * Kata kunci explicit mencegah single-argument constructor dipakai untuk konversi tipe implisit.
-Spesifications
+## Spesifications
  * Standar Bahasa: Didukung di semua standar C++ (C++98 hingga C++23; delegating constructor mulai C++11).
  * Header Wajib: <iostream> (dan <string> untuk contoh berbasis teks).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh constructor, overload, dan initializer list |
 | Clang | Kompatibel | Mendukung penuh constructor, overload, dan initializer list |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh constructor, overload, dan initializer list |
 | Bahasa C | Tidak Kompatibel | C tidak mendukung constructor di dalam struct |
-Reference
+## Reference
  * W3Schools – C++ Constructors: https://www.w3schools.com/cpp/cpp_constructors.asp
