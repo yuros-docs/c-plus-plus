@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T07:39+07:00
+date: 2026-12-28T07:39:30+07:00
 title: Array Code Challenge 
 group: c++
 sorts: 34 
@@ -32,6 +32,7 @@ Pada kode program tersebut array numbers dibuat untuk menampung lima elemen bert
 ## Example
 5 Contoh program:
 1. Catat tinggi badan
+```
 #include <iostream>
 using namespace std ;
 
@@ -46,12 +47,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 160
 180
 
 2. Catat harga
+```
 #include <iostream>
 using namespace std ;
 
@@ -66,12 +68,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 3000
 43000
 
 3. Catat berat badan
+```
 #include <iostream>
 using namespace std ;
 
@@ -86,12 +89,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 56
 78
 
 4. Catat jumlah barang
+```
 #include <iostream>
 using namespace std ;
 
@@ -106,12 +110,13 @@ int main() {
 
     return 0;
 }
-
+```
 Output:
 31
 87
 
 5. Catat jumlah buku
+```
 #include <iostream>
 using namespace std ;
 
@@ -126,7 +131,7 @@ int main() {
 
     return 0;
 }
-
+```
 Output: 
 88
 101
@@ -143,7 +148,7 @@ Deklarasi: tipe nama[jumlah];
 Akses elemen: nama[indeks];
 
 ## Compability
-Array dapat digunakan bersama perulangan, fungsi, dan struct, sedangkan std::array dan std::vector menjadi alternatifnya.
 
-## References
-W3Schools. (n.d.). C++ arrays challenge. https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
+
+## Reference
+- W3Schools. (n.d.). C++ arrays challenge. https://www.w3schools.com/cpp/cpp_challenges_arrays.asp
