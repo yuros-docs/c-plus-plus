@@ -1,12 +1,12 @@
 DOKUMENTASI 1 c++ function parameters - multiple parameters
 ---
-date: 2026-12-30 14:21:00 +0700
-title: c++ function parameters - multiple parameters
-group: c++
+date: 2026-12-30T14:21:00 +0700
+title: "c++ function parameters - multiple parameters"
+group: "c++"
 sorts: 1
-terms: programming
+terms: "programming"
 owner: nauval putra din cavel
-description: explanation and examples of passing multiple parameters to functions in c++.
+description: "explanation and examples of passing multiple parameters to functions in c++."
 ---
 
 ## General
@@ -28,7 +28,6 @@ Penggunaan *multiple parameters* membuat fungsi lebih fleksibel karena dapat men
 
 Contoh dasar dari W3Schools: fungsi `myFunction` menerima dua parameter (`fname` dan `age`).
 
-```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -44,7 +43,7 @@ int main() {
   return 0;
 }
 
-code snipet 2
+### code snipet 2
 Fungsi dengan tiga parameter berbeda tipe data untuk mencetak ringkasan data mahasiswa.
 #include <iostream>
 #include <string>
@@ -60,7 +59,7 @@ int main() {
   return 0;
 }
 
-code snipet 3
+### code snipet 3
 Mengembalikan hasil perhitungan dari fungsi yang menerima dua parameter numerik.
 #include <iostream>
 using namespace std;
@@ -74,7 +73,7 @@ int main() {
   return 0;
 }
 
-code snipet 4
+### code snipet 4
 Menggunakan parameter bool bersama parameter lain untuk mengubah perilaku keluaran fungsi.
 #include <iostream>
 #include <string>
@@ -94,7 +93,7 @@ int main() {
   return 0;
 }
 
-code snipet 5
+### code snipet 5
 Memanggil fungsi berparameter ganda menggunakan variabel yang sudah diinisialisasi sebelumnya.
 #include <iostream>
 #include <string>
@@ -111,22 +110,22 @@ int main() {
   return 0;
 }
 
-Security and Privacy
+## Security and Privacy
 Penerusan banyak parameter pada contoh ini tidak memiliki dampak langsung terhadap keamanan atau privasi. Namun, jika parameter menampung data sensitif atau input pengguna, hindari menyalin objek besar berulang kali tanpa kebutuhan dan lakukan validasi batas nilai sebelum diproses.
 Technical Summary
  * Parameter dipisahkan koma di dalam tanda kurung deklarasi fungsi.
  * Pemanggilan fungsi melakukan evaluasi argumen sebelum mengikatnya ke masing-masing parameter.
  * Pada pass-by-value, setiap parameter menerima salinan nilai argumennya sendiri.
-Spesifications
+## Specifications
  * Standar Bahasa: Kompatibel dengan semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk tipe std::string).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh multiple parameters |
 | Clang | Kompatibel | Mendukung penuh multiple parameters |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh multiple parameters |
 | Bahasa C | Kompatibel | Sintaks parameter ganda serupa (tanpa std::string) |
-Reference
+## Reference
  * W3Schools – C++ Function Parameters: https://www.w3schools.com/cpp/cpp_function_param.asp
 
