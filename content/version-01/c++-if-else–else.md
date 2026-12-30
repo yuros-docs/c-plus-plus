@@ -1,10 +1,12 @@
-date| 2026-12-28 |
-title| C++ If...Else |
-group| C++ If...Else –  Else |
-sorts| 4 |
-terms| C++ |
-owner| Selina Arissa |
-description| Dokumentasi mengenai penggunaan pernyataan else dalam C++ untuk menjalankan blok kode ketika kondisi pada if bernilai salah (false). |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else –  Else"
+sorts: 53
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Dokumentasi mengenai penggunaan pernyataan else dalam C++ untuk menjalankan blok kode ketika kondisi pada if bernilai salah (false)"
+---
 
 ## General
 
@@ -123,16 +125,16 @@ Output:
 Stock unavailable
 
 ## Security and Privacy
-Tidak ada 
+None 
 
 ## Technical Summary
 Pernyataan else digunakan sebagai alternatif ketika kondisi pada if bernilai false. Dengan demikian, program dapat menentukan tindakan berdasarkan dua kemungkinan kondisi. 
 
 ## Spesifications
-Tidak ada 
+None 
 
 ## Compability
-Tidak ada 
+None
 
 ## Reference
 W3Schools. (n.d.). C++ else. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions_else.asp
