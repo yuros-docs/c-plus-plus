@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Numbers and Strings
-group: Strings
+title: "C++ Numbers and Strings"
+group: "c++"
 sorts: 37
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Perbedaan penjumlahan angka dan penyambungan teks
+description: "Perbedaan penjumlahan angka dan penyambungan teks"
 ---
 
 ## General
