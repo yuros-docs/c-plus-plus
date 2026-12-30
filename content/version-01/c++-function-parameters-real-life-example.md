@@ -1,6 +1,5 @@
-DOKUMENTASI 6 c++ function parameters - real-life example
 ---
-date: 2026-12-30 14:31:00 +0700
+date: 2026-12-30T14:31:00+07:00
 title: c++ function parameters - real-life example
 group: c++
 sorts: 6
@@ -56,9 +55,10 @@ int main() {
 
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
 Memanggil fungsi toCelsius secara langsung di dalam cout dengan berbagai nilai tanpa menyimpan ke variabel terlebih dahulu.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -72,9 +72,10 @@ int main() {
   cout << "100 F = " << toCelsius(100) << " C\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
 Menerima input suhu Fahrenheit dari pengguna melalui cin lalu meneruskannya sebagai parameter.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -90,9 +91,10 @@ int main() {
   cout << "Suhu dalam Celsius: " << toCelsius(suhuF) << " C\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
 Menggunakan perulangan (loop) untuk menampilkan tabel konversi suhu menggunakan fungsi berparameter.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -106,9 +108,10 @@ int main() {
   }
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
 Contoh pengembangan menggunakan lebih dari satu parameter: memilih arah konversi satuan suhu melalui parameter kedua.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -125,17 +128,17 @@ int main() {
   cout << "37 C ke F: " << konversiSuhu(37, 'C') << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Konsep parameter fungsi pada contoh ini tidak memiliki dampak langsung terhadap keamanan atau privasi karena hanya memproses angka sederhana secara lokal di memori. Namun, dalam pengembangan aplikasi nyata (seperti pada code snipet 3), input dari pengguna melalui cin sebaiknya divalidasi untuk mencegah kesalahan tipe data atau perilaku program yang tidak terduga (misalnya jika pengguna memasukkan huruf, bukan angka).
-Technical Summary
+## Technical Summary
  * Fungsi toCelsius menerima satu parameter bertipe float dan mengembalikan satu nilai bertipe float (pass-by-value).
  * Salinan nilai f_value dikirim ke parameter fahrenheit, sehingga variabel asli di dalam main() tidak ikut berubah.
  * Penggunaan literal 5.0 dan 9.0 memaksa kompilator melakukan operasi floating-point division.
-Spesifications
+## Spesifications
  * Standar Bahasa: Kompatibel dengan semua standar C++ (C++98, C++11, C++14, C++17, C++20, C++23).
  * Header Wajib: <iostream> untuk operasi input/output standar (cout dan cin).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Berjalan di Linux, macOS, dan Windows (MinGW) |
@@ -143,6 +146,5 @@ Compability
 | MSVC (Visual Studio) | Kompatibel | Berjalan tanpa perubahan kode |
 | C Standard Library | Perlu Penyesuaian | C menggunakan printf/scanf alih-alih cout/cin |
 Reference
- * W3Schools – C++ Function Parameters Real-Life Example: https://www.w3schools.com/cpp/cpp_function_param_examples.asp
- * W3Schools – C++ Functions: https://www.w3schools.com/cpp/cpp_functions.asp
+ * W3Schools. (n.d.). C++ function parameters real-life example. https://www.w3schools.com/cpp/cpp_function_param_examples.asp
 
