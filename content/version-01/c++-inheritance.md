@@ -127,11 +127,11 @@ Anggota public di induk ikut terbuka di anak. Periksa apa saja yang diwariskan.
 ## Technical Summary
 Constructor induk berjalan lebih dulu daripada constructor anak.
  
-## Specifications
+## Spesifications
  
 Constructor induk bisa dipanggil lewat initializer list.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
