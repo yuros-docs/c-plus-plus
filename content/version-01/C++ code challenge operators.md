@@ -30,6 +30,7 @@ int main() {
     cout << "Dapat bonus? " << boolalpha << dapatBonus << endl; // true
     return 0;
 }
+```
 
 ## Example
 ```python
