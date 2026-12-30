@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30 14:32:00:00+0700.
+date: 2026-12-30T14:32:00+07:00
 title: c++ function overloading
 group: c++
 sorts: 7
