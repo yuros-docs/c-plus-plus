@@ -43,7 +43,7 @@ Validasi rentang angka
       cout << "You chose: " << number;
   
 
-### code snipet 3  
+### code snipet 3 
 
       int age;
 
