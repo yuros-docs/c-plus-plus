@@ -57,10 +57,10 @@ cout << teks;
 ## Technical Summary
 - Kelas kontainer sekuensial dari Standard Template Library (STL) yang merepresentasikan dan memanipulasi rangkaian karakter dengan manajemen ukuran dan memori dinamis secara otomatis.
 
-## Specifications
+## Spesifications
 - Header Wajib: #include <string>Kompleksitas Operasi: Akses elemen indeks $O(1)$, penyisipan di akhir (amortized) $O(1)$, pencarian substring $O(N \cdot M)$.Optimasi: Mendukung Small String Optimization (SSO) untuk menghindari alokasi heap pada string pendek.
 
-## Compatibility
+## Compability
 | Komponen | Keterangan |
 | :--- | :--- |
 |C++23| Penambahan metode modern seperti std::string_view hadir pada C++17, serta .starts_with() dan .ends_with() pada C++20|
