@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00 
-title: C++ Special Characters
-group: Strings
+title: "C++ Special Characters"
+group: "c++"
 sorts: 40
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Menulis karakter khusus dalam teks
+description: "Menulis karakter khusus dalam teks"
 ---
 
 ## General
