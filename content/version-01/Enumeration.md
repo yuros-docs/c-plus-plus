@@ -33,9 +33,10 @@ Enum adalah tipe khusus untuk menyimpann sekelompok konstanta, yaitu nilai yang 
             High            //otomatis berisi 7
         };
     Jadi hasil MEDIUM adalah 6 dari 5+1= 6, lalu HIGH 6+1= 7
+    
 
-  ## Attribute
-  num dalam switch
+## Attribute
+Enum dalam switch
    Contoh kode program:
    enum Level {
       LOW = 1,
