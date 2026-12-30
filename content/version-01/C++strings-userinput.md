@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ User Input Strings
-group: Strings
+title: "C++ User Input Strings"
+group: "c++"
 sorts: 41
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Menerima teks yang diketik pengguna
+description: "Menerima teks yang diketik pengguna"
 ---
 
 ## General
