@@ -1,6 +1,5 @@
-DOKUMENTASI 8 c++ scope
 ---
-date: 2026-12-30 14:33:00 +0700
+date: 2026-12-30T14:33:00+07:00
 title: c++ scope
 group: c++
 sorts: 8
@@ -46,8 +45,9 @@ int main() {
   myFunction();
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
+```cpp
 Contoh dasar Global Scope: variabel x dibuat di luar semua fungsi sehingga bisa diakses dari myFunction() maupun main().
 #include <iostream>
 using namespace std;
@@ -66,8 +66,9 @@ int main() {
   cout << x;
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Penamaan Variabel yang Sama (Shadowing): variabel lokal x di dalam fungsi tidak mengubah nilai variabel global x.
 #include <iostream>
 using namespace std;
@@ -86,8 +87,9 @@ int main() {
   cout << x; // Mencetak 5
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
+```cpp
 Mengubah nilai variabel global dari dalam sebuah fungsi.
 #include <iostream>
 using namespace std;
@@ -103,8 +105,9 @@ int main() {
   cout << x; // Mencetak 6 (nilai global sudah berubah)
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
+```cpp
 Contoh Block Scope: variabel yang dideklarasikan di dalam blok if hanya hidup di dalam blok kurung kurawal tersebut.
 #include <iostream>
 using namespace std;
@@ -120,24 +123,24 @@ int main() {
   cout << "Di luar if: " << angka << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Penggunaan variabel global dapat menimbulkan risiko pada keamanan dan kestabilan aplikasi berskala besar karena bagian mana pun dari program dapat memodifikasi nilainya secara tidak sengaja (atau dieksploitasi oleh modul lain). Menggunakan local scope membantu menjaga enkapsulasi data dan meminimalkan efek samping (side effects).
-Technical Summary
+## Technical Summary
  * Variabel lokal dialokasikan di memori stack dan otomatis dihapus saat fungsi atau blok berakhir.
  * Variabel global dialokasikan di area memori statis (static storage duration) dan bertahan selama program berjalan.
  * Operator :: (scope resolution operator) dapat digunakan di C++ untuk mengakses variabel global jika terdapat variabel lokal dengan nama yang sama.
-Spesifications
+## Spesifications
  * Standar Bahasa: Didukung di semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> untuk operasi input/output standar.
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh local, global, dan block scope |
 | Clang | Kompatibel | Mendukung penuh local, global, dan block scope |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh local, global, dan block scope |
 | Bahasa C | Kompatibel | Konsep local dan global scope serupa (tanpa operator ::) |
-Reference
- * W3Schools – C++ Scope: https://www.w3schools.com/cpp/cpp_scope.asp
+## Reference
+ * W3Schools. (n.d.). C++ scope. https://www.w3schools.com/cpp/cpp_scope.asp
 
 
