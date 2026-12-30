@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T14:39:00+0700
+date: 2026-12-30T14:39:00+07:00
 title: "c++ class methods"
 group: "c++"
 sorts: 13
@@ -140,7 +140,7 @@ int main() {
 ```
 ## Security and Privacy
 Definisi class methods tidak memiliki dampak langsung terhadap keamanan atau privasi. Namun, method yang memodifikasi state sensitif sebaiknya memvalidasi argumen terlebih dahulu, dan method baca-saja sebaiknya ditandai const untuk mencegah mutasi tak sengaja.
-Technical Summary
+## Technical Summary
  * Setiap non-static method menerima pointer tersembunyi this yang menunjuk ke object pemanggil.
  * Definisi di luar class wajib menyertakan prefix ClassName::.
  * Method yang didefinisikan langsung di dalam class secara implisit bersifat inline.
@@ -155,6 +155,6 @@ Technical Summary
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh class methods dan :: |
 | Bahasa C | Tidak Kompatibel | C tidak memiliki member function di dalam struct |
 ## Reference
- * W3Schools – C++ Class Methods: https://www.w3schools.com/cpp/cpp_class_methods.asp
+ * W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
 
 
