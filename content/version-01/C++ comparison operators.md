@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
-tittle: "C++ comparison operators"
+date: 2026-12-30T14:10:00+07:00
+title: "C++ comparison operators"
 group: "Operators"
-sorts: 10
+sorts: 115
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "membuat perbandingan variabel"
 ---
 
@@ -33,23 +33,31 @@ int main() {
 }
 
 ## Example
-
+```python 
 ###  1.Sama dengan (==)"
 int a = 10, b = 10;
 bool hasil = (a == b); // Output: true (1)
+```
 
+```python 
 ###  2.Tidak sama dengan (!=)"
 bool hasil2 = (a != b); // Output: false (0)
+```
 
+```python 
 ###  3.Lebih besar dari (>)"
 bool hasil3 = (a > b); // Output: false (0)
+```
 
+```python 
 ###  4.Lebih kecil dari (<)"
 bool hasil4 = (a < b); // Output: false (0)
+```
 
+```python 
 ###  5.Lebih besar atau sama dengan (>=)"
 bool hasil5 = (a >= b); // Output: true (1)
-  
+```
 
 ## Security and Privacy
 - **Floating-Point Comparison:** Membandingkan `float`/`double` secara langsung dengan `==` tidak aman karena masalah presisi biner (misal `0.1 + 0.2 == 0.3` bisa bernilai `false`). Gunakan toleransi selisih (*epsilon*).
@@ -65,8 +73,10 @@ bool hasil5 = (a >= b); // Output: true (1)
 - **Associativity:** Kiri-ke-Kanan (*Left-to-Right*). Perhatikan bahwa ekspresi `1 < x < 10` di C++ akan dievaluasi sebagai `(1 < x) < 10` (salah secara logika); gunakan `x > 1 && x < 10`.
 
 ## Compability
-- **Standar C++:** Operator dasar didukung di semua versi (C++98–C++23).
-- **C++20 Addition:** Menambahkan *three-way comparison operator* (`<=>` / *spaceship operator*) untuk membandingkan dua nilai dalam satu operasi.
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Standar C++:**| Operator dasar didukung di semua versi (C++98–C++23)|
+|**C++20 Addition:**| Menambahkan *three-way comparison operator* (`<=>` / *spaceship operator*) untuk membandingkan dua nilai dalam satu operasi|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
