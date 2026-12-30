@@ -1,6 +1,5 @@
-DOKUMENTASI 3 c++ function parameters - pass by reference
 ---
-date: 2026-12-30 14:25:00 +0700
+date: 2026-12-30T14:25:00+07:00
 title: c++ function parameters - pass by reference
 group: c++
 sorts: 3
@@ -52,9 +51,10 @@ int main() {
 
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
 Menambah nilai variabel asli secara langsung di dalam fungsi.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -68,9 +68,10 @@ int main() {
   cout << "Score: " << playerScore << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
 Mengubah isi string melalui referensi tanpa menyalin ulang seluruh teks.
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -85,9 +86,10 @@ int main() {
   cout << label << "\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
 Menggunakan parameter referensi untuk menormalisasi nilai input agar tidak negatif.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -103,9 +105,10 @@ int main() {
   cout << "Delta: " << delta << "\n";
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
 Menghitung kuadrat dan kubik sekaligus ke dua variabel keluaran menggunakan referensi.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -120,23 +123,23 @@ int main() {
   cout << "Square: " << sq << ", Cube: " << cb << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Mutasi langsung melalui non-const reference dapat memperbesar risiko side effects yang sulit dilacak jika kontrak fungsi tidak jelas, terutama saat menangani struktur data bersama atau kredensial. Selalu tandai parameter baca-saja dengan const untuk menjaga integritas data.
-Technical Summary
+## Technical Summary
  * Parameter bertipe T& mengikat alias ke objek lvalue yang diteruskan saat pemanggilan.
  * Tidak ada salinan objek baru yang dibuat untuk parameter referensi.
  * Argumen literal atau ekspresi sementara tidak dapat diikat ke non-const lvalue reference.
-Spesifications
+## Spesifications
  * Standar Bahasa: Kompatibel dengan semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk contoh berbasis string).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh lvalue dan const reference |
 | Clang | Kompatibel | Mendukung penuh lvalue dan const reference |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh lvalue dan const reference |
 | Bahasa C | Tidak Kompatibel | C tidak memiliki tipe referensi &; gunakan pointer |
-Reference
- * W3Schools – C++ Function Parameters: https://www.w3schools.com/cpp/cpp_function_param.asp
+## Reference
+ * W3Schools. (n.d.). C++ function parameters. https://www.w3schools.com/cpp/cpp_function_param.asp
 
