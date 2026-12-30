@@ -1,6 +1,5 @@
-DOKUMENTASI 5 c++ function parameters - pass structures
 ---
-date: 2026-12-30 14:30:00 +0700
+date: 2026-12-30T14:30:00+07:00
 title: c++ function parameters - pass structures
 group: c++
 sorts: 5
@@ -49,9 +48,10 @@ int main() {
   myFunction(myCar);
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
 Mengubah nilai anggota struct di dalam fungsi menggunakan pass by reference (&).
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -71,9 +71,10 @@ int main() {
   cout << myCar.brand << " (" << myCar.year << ")\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
 Menggunakan const reference (const Struct&) untuk membaca data tanpa menyalin objek dan mencegah modifikasi.
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -92,9 +93,10 @@ int main() {
   printStudent(s1);
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
 Mengembalikan sebuah struct sebagai nilai kembalian (return value) dari fungsi.
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -114,9 +116,10 @@ int main() {
   cout << "Titik: (" << pt.x << ", " << pt.y << ")\n";
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
 Meneruskan array dari struct ke dalam sebuah fungsi untuk menampilkan seluruh daftar data.
+```cpp
 #include <iostream>
 #include <string>
 using namespace std;
@@ -140,24 +143,24 @@ int main() {
   showProducts(items, 2);
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Penerusan struct secara langsung tidak memiliki dampak langsung terhadap keamanan atau privasi. Namun, pada aplikasi nyata, pastikan struct yang berisi data sensitif (seperti kredensial atau data pribadi) diteruskan secara terkontrol menggunakan const reference jika hanya perlu dibaca, serta hindari menampilkan informasi sensitif ke log atau layar (cout).
-Technical Summary
+## Technical Summary
  * Pada pass-by-value, seluruh anggota struct disalin ke dalam stack frame fungsi.
  * Pada pass-by-reference, hanya alamat memori yang diikat sebagai alias sehingga efisien untuk struct berukuran besar.
  * Secara bawaan, semua anggota struct di C++ bersifat public.
-Spesifications
+## Spesifications
  * Standar Bahasa: Kompatibel dengan semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk anggota bertipe std::string).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh pass struct dengan nilai maupun referensi |
 | Clang | Kompatibel | Mendukung penuh pass struct dengan nilai maupun referensi |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh pass struct dengan nilai maupun referensi |
 | Bahasa C | Sebagian Kompatibel | Mendukung pass by value & pointer, tidak mendukung referensi & |
-Reference
- * W3Schools – C++ Function Parameters (Pass Structures): https://www.w3schools.com/cpp/cpp_function_param.asp
+## Reference
+ * W3Schools. (n.d.). C++ function parameters (pass structures). https://www.w3schools.com/cpp/cpp_function_param.asp
 
 
