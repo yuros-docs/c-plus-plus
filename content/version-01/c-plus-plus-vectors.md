@@ -20,18 +20,21 @@ Vektor memiliki beberapa fungsi utama, seperti push_back() untuk menambahkan ele
 ### code snipet 1 
 Buat Vector
 
-     ''' // Create a vector called cars that will store strings
+   ```
+      // Create a vector called cars that will store strings
       vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
 
       // Print vector elements
       for (string car : cars) {
-      cout << car << "\n";
-    }'''
+        cout << car << "\n";
+      }
+   ```
 
 ### code snipet 2
 Akses Vektor
 
-      '''// Create a vector called cars that will store strings
+   ```
+      // Create a vector called cars that will store strings
       vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
 
       // Get the first element
@@ -39,42 +42,49 @@ Akses Vektor
 
       // Get the second element
       cout << cars[1];  // Outputs BMW'''
-
+   ```
 
 ### code snipet 3  
 Mengubah elemen vector
 
-      '''vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
+   ```
+   `  vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
 
       // Change the value of the first element
       cars.at(0) = "Opel";
 
       cout << cars.at(0);  // Now outputs Opel instead of Volvo'''
-
+  ```
 
 ### code snipet 4
 Tambahkan elemen vector
 
-      '''vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
+   ```
+      vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
       cars.push_back("Tesla");
       cars.push_back("VW");
       cars.push_back("Mitsubishi");
       cars.push_back("Mini");'''
-
+   ```
+   
 ### code snipet 5
 Hapus elemen vector
 
-      '''vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
-      cars.pop_back();'''  
+   ```
+      vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
+      cars.pop_back();
+   ```    
       
 Catatan: Elemen biasanya hanya ditambahkan dan dihapus dari ujung vektor. Jika Anda perlu menambahkan atau menghapus elemen dari kedua ujung, seringkali lebih baik menggunakan deque daripada vektor.
 
 ## Security and Privacy
+None 
 
 ## Technical Summary  
 Vektor merupakan bagian dari Standard Template Library (STL) C++ yang memiliki kemampuan mengatur ukuran penyimpanan secara dinamis. Elemen vektor dapat diakses menggunakan indeks yang dimulai dari 0, diubah nilainya, ditambahkan pada bagian akhir, maupun dihapus menggunakan fungsi bawaan yang tersedia.
 
 ## Security and Privacy
+None
 
 ## Compability  
 |Teknologi | Keterangan|
