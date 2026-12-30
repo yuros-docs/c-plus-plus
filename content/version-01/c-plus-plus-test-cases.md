@@ -1,12 +1,14 @@
-| Date | 2026-12-28 22:04:00 +07:00 |
-| :--- | --- |
-| Title | C++ Test Cases |
-| Group | C++ 
-| Sorts | 128
-| terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi konsep kasus uji untuk memastikan program C++ menghasilkan output yang sesuai melalui pengujian berbagai jenis input dan kondisi khusus.
+
 ---
+date: 2026-12-28T22:04:00+07:00 
+title: "c++ test cases"
+group: "c++ language"
+sorts: 128
+terms: "programming"
+owner: widya cahyaning ababil
+description: "dokumentasi konsep kasus uji untuk memastikan program C++ menghasilkan output yang sesuai melalui pengujian berbagai jenis input dan kondisi khusus."
+---
+
 ## General  
 Pengujian program dilakukan untuk memastikan bahwa kode berjalan sesuai dengan instruksi dan menghasilkan output yang benar. Setiap kasus uji terdiri dari input dan output yang diharapkan. Program harus menghasilkan keluaran yang sama persis dengan ketentuan soal, tanpa tambahan karakter atau teks yang tidak diperlukan.
 
@@ -19,21 +21,24 @@ Materi ini memiliki beberapa atribut utama, yaitu penggunaan input dan output se
 ### code snipet 1 
 Periksa genap atau ganjil
 
+  ```
      #include <iostream>
      using namespace std;
 
-    int main() {
-      int n = 7;
-      if (n % 2 == 0) {
-      cout << "Even\n";
-      } else {
-      cout << "Odd\n";
-      }
-      return 0;
+     int main() {
+       int n = 7;
+       if (n % 2 == 0) {
+       cout << "Even\n";
+       } else {
+       cout << "Odd\n";
+       }
+       return 0;
     }
+ ```
 
 ### code snipnet 2
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -46,9 +51,11 @@ Periksa genap atau ganjil
         }
         return 0;
       }
+   ```
 
 ### code snipnet 3
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -61,10 +68,12 @@ Periksa genap atau ganjil
         }
         return 0;
       }
+   ```    
 
 ### code snipet 4
 Uji Kode 
 
+ ```
     #include <iostream>
     #include <string>
     using namespace std;
@@ -94,38 +103,39 @@ Uji Kode
     test(-7, "Odd");
     return 0;
     }
-
+ ```
 
 ### code snipet 5 
 Jalankan Tesnya  
 
+   ```
       if (n % 2 == 0) {
         cout << "Even\n";
       } else {
         cout << "Odd\n";
       }
+   ```   
 
-kasus uji 
-Input	Expected	Output	    Result
-    7	Odd   	 Odd	         Passed
-    4	Even	      Even	    Passed
-    0	Even	      Even	    Passed
-    13	Odd	      Odd	         Passed
-   -7	Odd	      Odd	         Passed
-
-
-
-
-## Security and Privacy  
+## Security and Privacy
+None
 
 ## Technical Summary
 Materi ini menjelaskan konsep kasus uji (test case), yaitu proses pengujian program dengan memberikan input dan membandingkan hasilnya dengan output yang diharapkan. Pengujian dilakukan untuk memastikan program berjalan sesuai instruksi, termasuk memeriksa bilangan genap dan ganjil menggunakan operator modulus (%). Materi ini juga membahas kasus batas (edge cases), seperti angka nol, bilangan negatif, dan angka dalam jumlah besar untuk menemukan kemungkinan kesalahan pada program.
 
 ## Spesifications  
-dengan menerapkan tipe data integer (int), operator modulus (%), percabangan (if-else), serta perintah cout untuk menampilkan hasil. Pengujian dilakukan dengan membandingkan input dan output aktual dengan hasil yang diharapkan secara tepat, termasuk huruf besar, huruf kecil, dan karakter tambahan.
+dengan menerapkan tipe data integer (int), operator modulus (%), percabangan (if-else), serta perintah cout untuk menampilkan hasil. Pengujian dilakukan dengan membandingkan input dan output aktual dengan hasil yang diharapkan secara tepat, termasuk huruf besar, huruf kecil, dan karakter tambahan.  
 
 ## Compability  
-Materi ini kompatibel dengan compiler yang mendukung bahasa pemrograman C++11 atau versi lebih baru. Contoh program dapat dijalankan melalui berbagai IDE dan compiler, seperti Visual Studio Code, Code::Blocks, Dev-C++, Visual Studio, OnlineGDB, dan Programiz C++ Compiler.
+
+| No. | Aspek                  | Keterangan                  |
+| --- | ---------------------- | --------------------------- |
+| 1   | Standar C++            | C++11 atau versi lebih baru |
+| 2   | Visual Studio Code     | Dapat digunakan             |
+| 3   | Code::Blocks           | Dapat digunakan             |
+| 4   | Dev-C++                | Dapat digunakan             |
+| 5   | Visual Studio          | Dapat digunakan             |
+| 6   | OnlineGDB              | Dapat digunakan             |
+| 7   | Programiz C++ Compiler | Dapat digunakan             |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
