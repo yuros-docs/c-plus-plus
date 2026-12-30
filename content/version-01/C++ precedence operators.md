@@ -34,6 +34,7 @@ int main() {
     cout << "Dengan kurung: " << result2 << endl; // Output: 20
     return 0;
 }
+```
 
 ## Example
 ```python
