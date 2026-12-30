@@ -98,4 +98,4 @@ else cout << "Beli tiket dulu";
 |Didukung penuh sejak standar C++98 hingga C++23| (Catatan: operator increment ++ pada bool telah dihapus/tidak didukung mulai standar C++17)|
 
 ## Reference 
-W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
