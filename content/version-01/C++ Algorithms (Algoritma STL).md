@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Algorithms (Algoritma STL) |
-| group | C++  |
-| sorts | 65 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Algorithms (Algoritma STL), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Algorithms (Algoritma STL)"
+group: "C++"
+sorts: 65
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation of C++ Algorithms (STL Algorithms), covering definitions, key concepts, important attributes, and examples of their application in C++"
 ---
 
 ## General
-
 Algoritma STL menyediakan fungsi generik berbasis rentang iterator (`begin`, `end`) untuk mengolah data, seperti mengurutkan, membalik, mencari, dan menghitung elemen.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@ Algoritma STL menyediakan fungsi generik berbasis rentang iterator (`begin`, `en
 | Contoh fungsi | `sort()`, `reverse()`, `find()`, `count()`, `max_element()`, `min_element()` |
 
 ## Attribute
-
 Fungsi yang sering digunakan
 
 - `sort(begin, end)`: mengurutkan elemen secara menaik.
@@ -33,10 +29,10 @@ Fungsi yang sering digunakan
 - `binary_search(begin, end, nilai)`: mencari nilai pada rentang yang sudah terurut.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Algorithms (Algoritma STL)**.
 
-### Contoh 1 — Mengurutkan data
+### code snipet 1
+Mengurutkan data
 
 ```cpp
 #include <iostream>
@@ -59,7 +55,8 @@ int main() {
 1 2 3 5 8
 ```
 
-### Contoh 2 — Membalik urutan
+### code snipet 2
+Membalik urutan
 
 ```cpp
 #include <iostream>
@@ -82,7 +79,8 @@ int main() {
 4 3 2 1
 ```
 
-### Contoh 3 — Mencari elemen
+### code snipet 3
+Mencari elemen
 
 ```cpp
 #include <iostream>
@@ -108,7 +106,8 @@ int main() {
 Nama ditemukan
 ```
 
-### Contoh 4 — Menghitung kemunculan nilai
+### code snipet 4
+Menghitung kemunculan nilai
 
 ```cpp
 #include <iostream>
@@ -130,7 +129,8 @@ int main() {
 3
 ```
 
-### Contoh 5 — Mencari nilai terbesar dan terkecil
+### code snipet 5
+Mencari nilai terbesar dan terkecil
 
 ```cpp
 #include <iostream>
@@ -155,23 +155,19 @@ Terkecil: 65
 ```
 
 ## Security and Privacy
-
 Algoritma STL adalah kumpulan fungsi siap pakai untuk mengolah data dalam container, misalnya mencari, mengurutkan, membalik, dan menghitung elemen.
 
 ## Technical Summary
-
 Algoritma STL umumnya bekerja menggunakan rentang iterator, biasanya dari `begin()` sampai `end()`. Contohnya `sort()`, `find()`, `count()`, `reverse()`, `max_element()`, dan `min_element()`. Header utama: `<algorithm>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<algorithm>`
 - Masukan umum: rentang iterator
 - Persyaratan: operasi algoritma harus sesuai dengan kemampuan iterator dan aturan tipe data.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Container STL | Bergantung iterator | `sort()` butuh random-access iterator (`vector`) |
