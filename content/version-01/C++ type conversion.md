@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
-tittle: "C++ type conversion"
+date: 2026-12-30T14:21:00+07:00
+title: "C++ type conversion"
 group: "type conversion"
-sorts: 14
+sorts: 119
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "konversi nilai-nilai"
 ---
 
@@ -35,31 +35,41 @@ int main() {
     cout << "Dengan casting: " << correctDivision << endl; // Output: 2.5
     return 0;
 }
+```
 
 ## Example
-
+```python
 ###  1.Implicit Conversion (int ke double otomatis)
 int a = 10;
 double b = a; // a otomatis dikonversi ke double
 cout << b; // Output: 10.0
+```
 
+```python
 ###  2.Implicit Conversion (double ke int, kehilangan angka belakang koma)
 double c = 10.7;
 int d = c; // c otomatis dikonversi ke int, kehilangan bagian desimal
 cout << d; // Output: 10
+```
 
+```python
 ###  3.Explicit Conversion dengan C-style cast
 int e = (int)c; // c diubah tipe menjadi int
 cout << e; // Output: 10
+```
 
+```python
 ###  4.Explicit Conversion dengan static_cast
 int f = static_cast<int>(c); // c diubah tipe menjadi int
 cout << f; // Output: 10    
+```
 
+```python
 ###  5.Konversi char ke int (mendapatkan kode ASCII)
 char g = 'A';
 int h = g; // g diubah tipe menjadi int
 cout << h; // Output: 65
+```
 
 ## Security and Privacy
 - **Loss of Precision & Data Truncation:** Mengonversi tipe data besar ke kecil (misalnya `double` ke `int`, atau `long long` ke `int`) secara diam-diam akan memotong nilai desimal atau membuang bit atas (*truncation*), yang dapat merusak integritas data.
@@ -79,8 +89,10 @@ cout << h; // Output: 65
   - `(tipe_tujuan)ekspresi`: Sintaks *C-style* (warisan bahasa C).
 
 ## Compability
-- **Compiler:** Kompatibel penuh dengan **GCC**, **Clang**, **MSVC (Microsoft Visual C++)**, dan compiler C++ modern lainnya.
-- **Arsitektur Sistem (32-bit vs 64-bit):** Hasil operasi aritmatika dan konversi tipe data dapat berbeda pada tipe `int`, `long`, dan `size_t` tergantung model data OS/arsitektur (misalnya *LLP64* pada Windows vs *LP64* pada Linux/macOS). Gunakan tipe data berukuran pasti dari header `<cstdint>` (seperti `int32_t`, `int64_t`) untuk memastikan kompatibilitas lintas platform.
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Compiler:**| Kompatibel penuh dengan **GCC**, **Clang**, **MSVC (Microsoft Visual C++)**, dan compiler C++ modern lainnya|
+|**Arsitektur Sistem (32-bit vs 64-bit):**| Hasil operasi aritmatika dan konversi tipe data dapat berbeda pada tipe `int`, `long`, dan `size_t` tergantung model data OS/arsitektur (misalnya *LLP64* pada Windows vs *LP64* pada Linux/macOS)| Gunakan tipe data berukuran pasti dari header `<cstdint>` (seperti `int32_t`, `int64_t`) untuk memastikan kompatibilitas lintas platform|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
