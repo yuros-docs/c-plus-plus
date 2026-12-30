@@ -1,11 +1,11 @@
-| Date | 2026-12-28 22:04:00 +07:00 |
+| date | 2026-12-28 22:04:00 +07:00 |
 | :--- | --- |
-| Title | C++ Test Cases |
-| Group | C++ 
-| Sorts | 128
-| terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi konsep kasus uji untuk memastikan program C++ menghasilkan output yang sesuai melalui pengujian berbagai jenis input dan kondisi khusus.
+| title | C++ test cases |
+| group | C++ language
+| sorts | 128
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi konsep kasus uji untuk memastikan program C++ menghasilkan output yang sesuai melalui pengujian berbagai jenis input dan kondisi khusus.
 ---
 ## General  
 Pengujian program dilakukan untuk memastikan bahwa kode berjalan sesuai dengan instruksi dan menghasilkan output yang benar. Setiap kasus uji terdiri dari input dan output yang diharapkan. Program harus menghasilkan keluaran yang sama persis dengan ketentuan soal, tanpa tambahan karakter atau teks yang tidak diperlukan.
@@ -113,10 +113,6 @@ Input	Expected	Output	    Result
     13	Odd	      Odd	         Passed
    -7	Odd	      Odd	         Passed
 
-
-
-
-## Security and Privacy  
 
 ## Technical Summary
 Materi ini menjelaskan konsep kasus uji (test case), yaitu proses pengujian program dengan memberikan input dan membandingkan hasilnya dengan output yang diharapkan. Pengujian dilakukan untuk memastikan program berjalan sesuai instruksi, termasuk memeriksa bilangan genap dan ganjil menggunakan operator modulus (%). Materi ini juga membahas kasus batas (edge cases), seperti angka nol, bilangan negatif, dan angka dalam jumlah besar untuk menemukan kemungkinan kesalahan pada program.
