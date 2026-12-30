@@ -31,6 +31,7 @@ int main() {
     cout << (x != y) << endl; // true
     return 0;
 }
+```
 
 ## Example
 ```python 
