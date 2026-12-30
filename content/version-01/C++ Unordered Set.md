@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Unordered Set |
-| group | C++ |
-| sorts | 63 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Unordered Set, mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Unordered Set"
+group: "C++"
+sorts: 63
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ unordered sets, covering their definition, key concepts, important attributes, and examples of their application in C++"
 ---
 
 ## General
-
 `unordered_set` adalah unordered associative container pada C++ STL yang menyimpan elemen unik berbasis hashing tanpa menjamin urutan iterasi.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Keunikan & urutan | Elemen unik, urutan tidak dijamin |
 
 ## Attribute
-
 Fungsi dan operasi penting
 
 - `insert(nilai)`: memasukkan elemen.
@@ -33,10 +29,10 @@ Fungsi dan operasi penting
 - `clear()`: menghapus seluruh isi.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Unordered Set**.
 
-### Contoh 1 — Membuat unordered_set
+### code snipet 1
+Membuat unordered_set
 
 ```cpp
 #include <iostream>
@@ -57,7 +53,8 @@ int main() {
 3
 ```
 
-### Contoh 2 — Menghindari duplikasi
+### code snipet 2
+Menghindari duplikasi
 
 ```cpp
 #include <iostream>
@@ -81,7 +78,8 @@ int main() {
 2
 ```
 
-### Contoh 3 — Memeriksa keberadaan elemen
+### code snipet 3
+Memeriksa keberadaan elemen
 
 ```cpp
 #include <iostream>
@@ -105,7 +103,8 @@ int main() {
 Angka 6 tersedia
 ```
 
-### Contoh 4 — Menghapus elemen
+### code snipet 4
+Menghapus elemen
 
 ```cpp
 #include <iostream>
@@ -127,7 +126,8 @@ int main() {
 2
 ```
 
-### Contoh 5 — Menampilkan semua elemen
+### code snipet 5
+Menampilkan semua elemen
 
 ```cpp
 #include <iostream>
@@ -152,15 +152,12 @@ C++
 ```
 
 ## Security and Privacy
-
 Unordered set adalah container yang menyimpan elemen unik tanpa mengurutkannya. Penyimpanan dan pencarian elemen menggunakan mekanisme hash.
 
 ## Technical Summary
-
 `unordered_set` merupakan unordered associative container STL. Operasi pentingnya antara lain `insert()`, `erase()`, `find()`, `count()`, `size()`, dan `empty()`. Header: `<unordered_set>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<unordered_set>`
@@ -168,8 +165,7 @@ Unordered set adalah container yang menyimpan elemen unik tanpa mengurutkannya. 
 - Tipe data: harus didukung fungsi hash dan perbandingan kesetaraan.
 - Urutan iterasi: tidak dijamin terurut.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ dengan STL | Didukung | Memerlukan fungsi hash & kesetaraan |
@@ -177,6 +173,5 @@ Unordered set adalah container yang menyimpan elemen unik tanpa mengurutkannya. 
 | Alternatif `set` | Pertimbangan | Gunakan `set` jika elemen harus terurut |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp  
 W3Schools. (n.d.). *C++ unordered set*. https://www.w3schools.com/cpp/cpp_unordered_set.asp
