@@ -80,11 +80,11 @@ bool sudahDibayar = true;
 ## Technical Summary
 - Penerapan terpadu berbagai tipe data dasar dan komposit (int, double, char, bool, std::string, auto) untuk memodelkan entitas dunia nyata ke dalam struktur program yang terukur.
 
-## Specifications
-- Komponen Tipe: Kombinasi tipe numerik presisi (double/float untuk mata uang/pengukuran), bilangan bulat (int untuk kuantitas), teks (std::string untuk nama/deskripsi), dan status (bool untuk ketersediaan).
-- Header Standar: #include <iostream>, #include <string>, dan opsional #include <iomanip> untuk pemformatan presisi desimal.
+## Spesifications
+- **Komponen Tipe:** Kombinasi tipe numerik presisi (double/float untuk mata uang/pengukuran), bilangan bulat (int untuk kuantitas), teks (std::string untuk nama/deskripsi), dan status (bool untuk ketersediaan).
+- **Header Standar:** #include <iostream>, #include <string>, dan opsional #include <iomanip> untuk pemformatan presisi desimal.
 
-Compatibility:
+## Compability
 | Komponen | Keterangan |
 | :--- | :--- |
 |platform (Windows, Linux, macOS)| pada standar C++11 hingga C++23|
