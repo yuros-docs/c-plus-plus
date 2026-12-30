@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ Switch  |
-| group | C++ Switch – Code Challenge |
-| sorts | 12 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini berisi latihan pemrograman C++ untuk menerapkan switch statement dalam menentukan pilihan pesanan berdasarkan nilai yang dimasukkan. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ Switch"
+group: "C++ Switch –  Code Challenge"
+sorts: 61
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini berisi latihan pemrograman C++ untuk menerapkan switch statement dalam menentukan pilihan pesanan berdasarkan nilai yang dimasukkan"
+---
 
 ## General
 
@@ -220,17 +222,17 @@ Output:
 Invalid choice
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 Switch Code Challenge melatih penggunaan switch, case, break, dan default dalam program pemesanan minuman. Program memeriksa nomor pilihan pelanggan dan menampilkan pesanan yang sesuai. Jika nomor pilihan tidak tersedia, program menampilkan pesan bahwa pilihan tidak valid.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ switch code challenge. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_challenges_switch.asp
