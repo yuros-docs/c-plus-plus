@@ -1,7 +1,7 @@
 ---
 date: 2026-12-28T09:00:00+07:00
 title: "C++ Booleans"
-group: "C++ Booleans Real-Life Example"
+group: "C++ Booleans-Real-Life Example"
 sorts: 50
 terms: "C++"
 owner: "Selina Arissa" 
@@ -43,7 +43,7 @@ Hasilnya adalah "Old enough to vote!" karena usia yang dimiliki memenuhi batas u
 
 Boolean merupakan dasar dari semua perbandingan dan kondisi dalam C++.
 
-## Attributes
+## Attribute
 
 - `int`: Tipe data untuk menyimpan bilangan bulat.
 - `myAge`: Variabel yang menyimpan usia seseorang.
@@ -149,10 +149,10 @@ None
 ## Technical Summary
 Boolean merupakan tipe data yang hanya memiliki dua nilai, yaitu true dan false. Tipe data ini digunakan untuk merepresentasikan kondisi dan membantu program menentukan keputusan berdasarkan nilai logika.
 
-## Specifications
+## Spesifications
 None
 
-## Compatibility
+## Compability
 None
 
 ## Reference
