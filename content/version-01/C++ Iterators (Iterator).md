@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Iterators (Iterator) |
-| group | C++ |
-| sorts | 64 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Iterators (Iterator), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Iterators (Iterator)"
+group: "C++"
+sorts: 64
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ Iterators, covering their definition, key concepts, important attributes, and examples of their application in C++"
 ---
 
 ## General
-
 Iterator adalah objek pada C++ STL yang digunakan untuk menunjuk, menelusuri, dan mengakses elemen di dalam container tanpa bergantung pada representasi internalnya.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@ Iterator adalah objek pada C++ STL yang digunakan untuk menunjuk, menelusuri, da
 | Operasi inti | `++`, `*`, serta `->first` / `->second` pada `map` |
 
 ## Attribute
-
 Fungsi dan istilah penting
 
 - `begin()`: menunjuk elemen pertama.
@@ -31,10 +27,10 @@ Fungsi dan istilah penting
 - `it->first` dan `it->second`: mengakses key dan value ketika iterator menunjuk elemen map.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Iterators (Iterator)**.
 
-### Contoh 1 — Iterator pada vector
+### code snipet 1
+Iterator pada vector
 
 ```cpp
 #include <iostream>
@@ -57,7 +53,8 @@ int main() {
 10 20 30
 ```
 
-### Contoh 2 — Iterator dengan auto
+### code snipet 2
+Iterator dengan auto
 
 ```cpp
 #include <iostream>
@@ -81,7 +78,8 @@ Sains
 Sastra
 ```
 
-### Contoh 3 — Iterator pada set
+### code snipet 3
+Iterator pada set
 
 ```cpp
 #include <iostream>
@@ -103,7 +101,8 @@ int main() {
 10 20 30 40
 ```
 
-### Contoh 4 — Iterator pada map
+### code snipet 4
+Iterator pada map
 
 ```cpp
 #include <iostream>
@@ -126,7 +125,8 @@ Alya = 19
 Bima = 20
 ```
 
-### Contoh 5 — Mengubah nilai melalui iterator
+### code snipet 5
+Mengubah nilai melalui iterator
 
 ```cpp
 #include <iostream>
@@ -150,29 +150,25 @@ int main() {
 ```
 
 ## Security and Privacy
-
 Iterator adalah objek yang digunakan untuk menunjuk dan menelusuri elemen dalam container STL, seperti `vector`, `set`, dan `map`. Iterator membantu algoritma mengakses elemen tanpa harus mengetahui cara container menyimpan datanya.
 
 ## Technical Summary
-
 Iterator menyediakan operasi seperti `begin()` untuk menunjuk elemen pertama, `end()` untuk posisi setelah elemen terakhir, `++` untuk berpindah, serta `*` untuk mengakses elemen yang ditunjuk. Jenis iterator dan operasi yang didukung bergantung pada container.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: mengikuti container yang digunakan, misalnya `<vector>`, `<set>`, atau `<map>`.
 - Fungsi: menelusuri dan mengakses elemen container.
 - Batas iterator: `end()` bukan elemen yang dapat dibaca atau di-dereference.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Container & Algoritma STL | Didukung | Kemampuan operasi berbeda tiap kategori iterator |
 | Mutasi container saat iterasi | Perlu perhatian | Perubahan container dapat membatalkan validitas iterator |
 
 ## Reference
+W3Schools. (n.d.). *C++ iterators*. https://www.w3schools.com/cpp/cpp_iterators.asp 
 
-W3Schools. (n.d.). *C++ iterators*. https://www.w3schools.com/cpp/cpp_iterators.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
