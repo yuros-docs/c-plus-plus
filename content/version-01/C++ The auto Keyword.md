@@ -49,14 +49,14 @@ auto teks = "Hello"; // Tipe data otomatis adalah const char*
 cout << teks; // Output: Hello
 ```
 
-## Security and Privacy:
+## Security and Privacy
 - Mengurangi risiko implicit narrowing conversion dan ketidaksesuaian tipe data (seperti tertukarnya int dan size_t pada iterasi kontainer besar) yang dapat memicu integer overflow.
 - Penggunaan auto tanpa penentu referensi (auto& atau const auto&) pada objek besar berpotensi menyalin data sensitif secara tidak sengaja di memori.
 
-## Technical Summary:
+## Technical Summary
 - Penentu tipe data (type specifier) yang menginstruksikan kompilator untuk menyimpulkan tipe data variabel secara otomatis pada waktu kompilasi (compile-time type deduction) berdasarkan nilai inisialisasinya.
 
-## Specifications:
+## Specifications
 - Waktu Evaluasi: 100% pada waktu kompilasi (compile-time); tidak ada overhead performa saat program berjalan (runtime).
 - Syarat Wajib: Variabel yang dideklarasikan dengan auto wajib langsung diinisialisasi saat deklarasi.
 
