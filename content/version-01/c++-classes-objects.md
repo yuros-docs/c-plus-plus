@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30 14:37:00+0700
+date: 2026-12-30T14:37:00:00+0700
 title: c++ classes/objects
 group: c++
 sorts: 12
