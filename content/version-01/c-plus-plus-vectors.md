@@ -83,7 +83,7 @@ None
 ## Technical Summary  
 Vektor merupakan bagian dari Standard Template Library (STL) C++ yang memiliki kemampuan mengatur ukuran penyimpanan secara dinamis. Elemen vektor dapat diakses menggunakan indeks yang dimulai dari 0, diubah nilainya, ditambahkan pada bagian akhir, maupun dihapus menggunakan fungsi bawaan yang tersedia.
 
-## Security and Privacy
+## Spesifications
 None
 
 ## Compability  
