@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
-tittle: "C++ logical operators"
+date: 2026-12-30T14:11:00+07:00
+title: "C++ logical operators"
 group: "Operators"
-sorts: 11
+sorts: 116
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "menggabungkan ekspresi boolean antar variabel"
 ---
 
@@ -32,25 +32,33 @@ int main() {
 }
 
 ## Example
-
+```python 
 ###  1.AND (&&)
 bool a = true, b = false;
 bool hasil = a && b; // Output: false (0)
+```
 
+```python 
 ###  2.OR (||)
 bool hasil2 = a || b; // Output: true (1)
+```
 
+```python 
 ###  3.OT (!)
 bool hasil3 = !a; // Output: false (0)
+```
 
+```python 
 ###  4.Kombinasi && dengan variabel boolean
 bool punyaKTP = true, umurCukup = false;
 cout << (punyaKTP && umurCukup); // Output: 0 (false)
+```
 
+```python 
 ###  5.Kombinasi || dan !
 bool libur = false, sakit = true;
 bool tidakMasuk = libur || !(!sakit); // Output: 1 (true)
-
+```
 
 ## Security and Privacy
 - **Short-Circuit Evaluation:** Operator `&&` dan `||` berhenti mengevaluasi sisi kanan jika hasil sudah pasti dari sisi kiri. Ini sangat penting untuk keamanan, misalnya `if (ptr != nullptr && ptr->isValid())` mencegah *null pointer dereference*.
@@ -66,8 +74,10 @@ bool tidakMasuk = libur || !(!sakit); // Output: 1 (true)
 - **Associativity:** Kiri-ke-Kanan untuk `&&` dan `||`; Kanan-ke-Kiri untuk `!`.
 
 ## Compability
-- **Standar C++:** Didukung penuh di semua versi (C++98 hingga C++23).
-- **Compiler:** Kompatibel dengan GCC, Clang, dan MSVC. (Catatan: pada MSVC versi lama, penggunaan kata kunci alternatif `and`/`or`/`not` terkadang memerlukan header `<ciso646>` atau flag `/permissive-`).
+ | Komponen | Keterangan |
+| :--- | :--- |
+|**Standar C++:**| Didukung penuh di semua versi (C++98 hingga C++23)|
+|**Compiler:**| Kompatibel dengan GCC, Clang, dan MSVC. (Catatan: pada MSVC versi lama, penggunaan kata kunci alternatif `and`/`or`/`not` terkadang memerlukan header `<ciso646>` atau flag `/permissive-`)|
 
 ## Reference
-- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+- W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
