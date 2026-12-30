@@ -125,11 +125,11 @@ protected membuka data kepada semua class turunan, termasuk yang dibuat orang la
 ## Technical Summary
 Anggota private induk tetap ada di objek anak, tetapi tidak bisa diakses langsung.
  
-## Specifications
+## Spesifications
  
 Jenis pewarisan menentukan batas akses anggota warisan di class anak.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
