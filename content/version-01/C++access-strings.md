@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Access Strings
-group: Strings
+title: "C++ Access Strings"
+group: "c++"
 sorts: 39
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Mengambil dan mengubah karakter dalam teks
+description: "Mengambil dan mengubah karakter dalam teks"
 ---
 
 ## General
