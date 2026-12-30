@@ -1,6 +1,5 @@
-DOKUMENTASI 9 c++ recursion
 ---
-date: 2026-12-30 14:34:00 +0700
+date: 2026-12-30T14:34:00+07:00
 title: c++ recursion
 group: c++
 sorts: 9
@@ -45,8 +44,9 @@ int main() {
   cout << result;
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
+```cpp
 Menghitung faktorial bilangan bulat non-negatif (n!) dengan rekursi.
 #include <iostream>
 using namespace std;
@@ -62,8 +62,9 @@ int main() {
   cout << "5! = " << factorial(5) << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Menghitung pangkat bilangan bulat (base^exp) secara rekursif.
 #include <iostream>
 using namespace std;
@@ -79,8 +80,9 @@ int main() {
   cout << "2^5 = " << power(2, 5) << "\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
+```cpp
 Menghitung bilangan Fibonacci ke-n menggunakan rekursi.
 #include <iostream>
 using namespace std;
@@ -96,8 +98,9 @@ int main() {
   cout << "Fibonacci(6) = " << fibonacci(6) << "\n";
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
+```cpp
 Menghitung jumlah rentang angka antara start dan end dengan base case eksplisit.
 #include <iostream>
 using namespace std;
@@ -113,23 +116,23 @@ int main() {
   cout << "Jumlah 3..7 = " << sumRange(3, 7) << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Rekursi tidak memiliki dampak langsung terhadap privasi, tetapi dapat berdampak pada keamanan dan ketersediaan (DoS) jika kedalaman rekursi bergantung pada input pengguna tanpa batas. Masukan yang tidak tervalidasi dapat memicu stack overflow dan menghentikan proses secara paksa.
-Technical Summary
+## Technical Summary
  * Setiap pemanggilan rekursif mendorong stack frame baru ke memori call stack.
  * Base case menghentikan ekspansi stack dan memulai proses unwinding nilai kembalian.
  * Rekursi pohon seperti Fibonacci naif memiliki kompleksitas waktu eksponensial (O(2^n)) tanpa memoization.
-Spesifications
+## Spesifications
  * Standar Bahasa: Didukung di semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> untuk operasi input/output standar.
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh fungsi rekursif dan optimasi kompilator |
 | Clang | Kompatibel | Mendukung penuh fungsi rekursif |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh fungsi rekursif |
 | Bahasa C | Kompatibel | Konsep dan sintaks rekursi dasar identik |
-Reference
- * W3Schools – C++ Recursion: https://www.w3schools.com/cpp/cpp_function_recursion.asp
+## Reference
+* W3Schools. (n.d.). C++ functions. https://www.w3schools.com/cpp/cpp_functions.asp
 
