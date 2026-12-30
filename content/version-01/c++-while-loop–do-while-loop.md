@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ While Loop |
-| group | C++ While Loop – Do/While Loop |
-| sorts | 14 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini membahas penggunaan do/while loop dalam C++ untuk menjalankan blok kode minimal satu kali sebelum kondisi diperiksa. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ While Loop"
+group: "C++ While Loop – Do/While Loop"
+sorts: 63
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini membahas penggunaan do/while loop dalam C++ untuk menjalankan blok kode minimal satu kali sebelum kondisi diperiksa"
+---
 
 ## General
 
@@ -25,7 +27,7 @@ Bagian do digunakan untuk memulai blok kode yang akan dijalankan. Setelah blok k
 
 Pada do/while loop, tanda titik koma (`;`) setelah kondisi while wajib dituliskan. Selain itu, variabel yang digunakan dalam kondisi perlu mengalami perubahan agar perulangan dapat berhenti dan tidak menjadi infinite loop.
 
-### Attribute
+## Attribute
 
 `do` : Keyword untuk memulai blok kode yang akan dijalankan terlebih dahulu sebelum kondisi diperiksa.
 `while` : Keyword untuk memeriksa kondisi dan menentukan apakah perulangan dilanjutkan.
@@ -42,7 +44,7 @@ Pada do/while loop, tanda titik koma (`;`) setelah kondisi while wajib dituliska
 `;` : Tanda untuk mengakhiri pernyataan, termasuk setelah kondisi while pada do/while loop.
 `{ }` : Kurung kurawal untuk membatasi blok kode perulangan.
 
-### Example
+## Example
 
 Contoh berikut menunjukkan penggunaan do/while loop untuk mencetak angka, menjalankan perulangan ketika kondisi awal bernilai false, serta meminta input dari pengguna.
 
@@ -168,18 +170,17 @@ Number: 2
 Number: 1
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 Do/while loop merupakan perulangan yang menjalankan blok kode terlebih dahulu sebelum memeriksa kondisi. Perulangan ini selalu berjalan minimal satu kali, meskipun kondisi awal bernilai false. Jika kondisi bernilai true, perulangan akan diulang kembali. Jika kondisi bernilai false, perulangan berhenti.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
-
-W3Schools – C++ Do/While Loop: [https://www.w3schools.com/CPP/cpp_do_while_loop.asp](https://www.w3schools.com/CPP/cpp_do_while_loop.asp?utm_source=chatgpt.com)
+## Reference
+W3Schools. (n.d.). C++ do while loop. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_do_while_loop.asp
