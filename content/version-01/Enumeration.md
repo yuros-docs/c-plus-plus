@@ -222,7 +222,7 @@ int main() {
 ## Security and Privacy
 Enum membuat nilai berupa konstanta yang tidak bisa diubah saat program berjalan. Pastikan setiap `case` pada `switch` sesuai dengan itemnya, dan hati-hati menampilkan data pribadi.
 
-## Techinical Summary
+## Technical Summary
 Pembahasan ini menjelaskan *enum* untuk membuat kumpulan konstanta bernama, meliputi nilai bawaan, pemberian nilai sendiri, dan penggunaannya dalam `switch`.
 
 ## Specifications
