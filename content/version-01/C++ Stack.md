@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Stacks |
-| group | C++ |
-| sorts | 57 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Stacks, mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27 
+title: "C++ Stacks"
+group: "C++"
+sorts: 57 
+terms: "programming"
+owner:Muhammad Abdul Aziz 
+description: "Documentation on C++ Stacks, covering their definition, key concepts, important attributes, and examples of their implementation in C++"
 ---
 
 ## General
-
 `stack` adalah container adaptor pada C++ STL yang menerapkan aturan **LIFO (Last In, First Out)**—elemen terakhir yang masuk akan keluar lebih dahulu. Akses elemen hanya dilakukan dari bagian teratas tanpa indeks.
 
 | Aspek | Keterangan |
@@ -21,9 +18,7 @@
 | Operasi utama | `push()`, `pop()`, `top()`, `size()`, `empty()` |
 
 ## Attribute
-
 Fungsi dan operasi penting
-
 - `push(nilai)`: menambahkan elemen ke bagian atas stack.
 - `pop()`: menghapus elemen paling atas. Fungsi ini tidak mengembalikan nilai yang dihapus.
 - `top()`: melihat atau mengubah elemen paling atas.
@@ -32,10 +27,10 @@ Fungsi dan operasi penting
 - Header yang diperlukan: `#include <stack>`.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Stacks (Tumpukan)**.
 
-### Contoh 1 — Membuat stack dan menambahkan data
+### code snipet 1
+Membuat stack dan menambahkan data
 
 ```cpp
 #include <iostream>
@@ -59,7 +54,8 @@ int main() {
 30
 ```
 
-### Contoh 2 — Menghapus elemen teratas
+### code snipet 2
+Menghapus elemen teratas
 
 ```cpp
 #include <iostream>
@@ -84,7 +80,8 @@ int main() {
 Komputer
 ```
 
-### Contoh 3 — Mengetahui jumlah elemen
+### code snipet 3
+Mengetahui jumlah elemen
 
 ```cpp
 #include <iostream>
@@ -108,7 +105,8 @@ int main() {
 Jumlah data: 3
 ```
 
-### Contoh 4 — Memeriksa stack kosong
+### code snipet 4
+Memeriksa stack kosong
 
 ```cpp
 #include <iostream>
@@ -132,7 +130,8 @@ true
 false
 ```
 
-### Contoh 5 — Mengambil semua isi stack
+### code snipet 5
+Mengambil semua isi stack
 
 ```cpp
 #include <iostream>
@@ -161,23 +160,19 @@ int main() {
 ```
 
 ## Security and Privacy
-
 Stack menyimpan elemen dengan prinsip LIFO. Data terakhir yang dimasukkan akan menjadi data pertama yang dikeluarkan.
 
 ## Technical Summary
-
 Stack merupakan container adaptor STL yang menggunakan container lain sebagai penyimpanan. Operasi utamanya adalah `push()`, `pop()`, `top()`, `size()`, dan `empty()`. Header: `<stack>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<stack>`
 - Tipe data: ditentukan melalui parameter template, misalnya `stack<int>` atau `stack<string>`.
 - Aturan akses: elemen hanya diakses dari bagian teratas.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ (GCC, Clang, MSVC) | Didukung | Memerlukan dukungan STL standar |
@@ -185,6 +180,5 @@ Stack merupakan container adaptor STL yang menggunakan container lain sebagai pe
 | Container pendukung | Didukung | Sesuai persyaratan adaptor `stack` |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ stacks*. https://www.w3schools.com/cpp/cpp_stacks.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
