@@ -56,11 +56,11 @@ cout << teks; // Output: Hello
 ## Technical Summary
 - Penentu tipe data (type specifier) yang menginstruksikan kompilator untuk menyimpulkan tipe data variabel secara otomatis pada waktu kompilasi (compile-time type deduction) berdasarkan nilai inisialisasinya.
 
-## Specifications
-- Waktu Evaluasi: 100% pada waktu kompilasi (compile-time); tidak ada overhead performa saat program berjalan (runtime).
-- Syarat Wajib: Variabel yang dideklarasikan dengan auto wajib langsung diinisialisasi saat deklarasi.
+## Spesifications
+- **Waktu Evaluasi:** 100% pada waktu kompilasi (compile-time); tidak ada overhead performa saat program berjalan (runtime).
+- **Syarat Wajib:** Variabel yang dideklarasikan dengan auto wajib langsung diinisialisasi saat deklarasi.
 
-## Compatibility:
+## Compability
 | Komponen | Keterangan |
 | :--- | :--- |
 |C++11 hingga C++23|mendukung return type deduction di C++14 dan parameter fungsi di C++20|
