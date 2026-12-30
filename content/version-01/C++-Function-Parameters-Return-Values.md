@@ -1,6 +1,5 @@
-DOKUMENTASI 2 c++ function parameters - return values
 ---
-date: 2026-12-30T14:24:00 +0700
+date: 2026-12-30t14:24:00 +0700
 title: "c++ function parameters - return values"
 group: "c++"
 sorts: 2
@@ -10,7 +9,6 @@ description: "explanation and examples of returning values from functions using 
 ---
 
 ## General
-
 Nilai Kembalian (Return Values)
 Dalam bahasa pemrograman C++, fungsi dapat mengembalikan suatu nilai setelah menyelesaikan proses atau perintah yang dijalankan. Nilai yang dikembalikan oleh fungsi disebut return value.
 Pada materi sebelumnya, fungsi menggunakan kata kunci void untuk menunjukkan bahwa fungsi tidak mengembalikan nilai apa pun. Namun, apabila sebuah fungsi perlu menghasilkan dan mengembalikan nilai, kita dapat menggunakan tipe data seperti int, float, double, atau string sebagai pengganti void.
