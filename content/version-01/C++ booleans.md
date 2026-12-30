@@ -1,10 +1,10 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T15:41:00+07:00
 title: "C++ booleans"
 group: "data types"
-sorts: 1
+sorts: 106
 terms: "programing"
-owner: Syaufina Rahmadianty
+owner: "Syaufina Rahmadianty"
 description: "digunakan untuk merepresentasikan nilai kebenaran (logika)"
 ---
 
@@ -45,29 +45,57 @@ int main() {
 
     return 0;
 }
+```
 
 ## Example
-###  Deklarasi dasar
+```python
+###  1.Deklarasi dasar
 bool sedanghujan = true;
 bool anginkencang = false;
 cout << sedanghujan << " " << anginkencang; // Output: 1 0
+```
 
-###  Menampilkan teks true/false dengan boolalpha
+```python
+###  2.Menampilkan teks true/false dengan boolalpha
 bool aktif = true;
 cout << boolalpha << aktif; // Output: true 
+```
 
-###  Hasil perbandingan (relasional)
+```python
+###  3.Hasil perbandingan (relasional)
 int x = 10, y = 5;
 bool apakahLebihBesar = (x > y); // bernilai true (1)
+```
 
-###  Penggunaan dengan percabangan if
+```python
+###  4.Penggunaan dengan percabangan if
 bool punyaTiket = false;
 if (punyaTiket) cout << "Boleh masuk";
-else cout << "Beli tiket dulu"; 
+```
 
-###  Operator logika (&&)
+```python
+###  5.Operator logika (&&)
 bool umurCukup = true, bawaSIM = true;
 bool bolehMenyetir = umurCukup && bawaSIM; // bernilai true
+```
+
+## Security and Privacy
+- Variabel bool yang tidak diinisialisasi menyimpan nilai sampah (garbage value) yang memicu Undefined Behavior (UB) saat dievaluasi dalam percabangan.
+- Dalam manajemen memori tingkat rendah, nilai non-nol selain 1 yang dipaksa masuk ke bool melalui type-punning dapat merusak logika kondisional keamanan/autentikasi.
+else cout << "Beli tiket dulu"; 
+
+## Technical Summary
+- Tipe data fundamental dalam C++ yang digunakan untuk merepresentasikan dua kondisi logika biner: true (evaluasi numerik 1) dan false (evaluasi numerik 0).
+
+## Spesifications
+- **Ukuran Memori:** Umumnya 1 byte (8 bit), bergantung pada implementasi arsitektur kompilator (sizeof(bool)).
+- **Rentang Nilai:** true (1) atau false (0).
+- **Header:** Tipe bawaan bahasa (built-in), tidak memerlukan header tambahan.
+
+## Compability
+ | Komponen | Keterangan |
+| :--- | :--- |
+|Didukung penuh sejak standar C++98 hingga C++23| (Catatan: operator increment ++ pada bool telah dihapus/tidak didukung mulai standar C++17)|
 
 ## Reference 
 W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
