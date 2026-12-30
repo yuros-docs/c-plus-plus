@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T08:25+07:00
+date: 2026-12-28T08:25:00+07:00
 title: Modify Pointers
 group: c++
 sorts: 8
@@ -28,6 +28,7 @@ Kode program:
 ## Example
 5 Contoh program:
 1. Nama gunung
+```
 string gunung = "Rinjani";          
 string* ptr = &gunung;            
 
@@ -39,7 +40,7 @@ cout << *ptr << "\n";
 
 cout << *ptr << "\n";          
 cout << gunung << "\n";      
-
+```
     Output:     
     Rinjani
     0x...
@@ -48,6 +49,7 @@ cout << gunung << "\n";
     Semeru
 
 2. Jumlah kursi
+```
 int kursi = "42";          
 int* ptr = &kursi;            
 
@@ -60,6 +62,7 @@ cout << *ptr << "\n";
 cout << *ptr << "\n";          
 cout << kursi << "\n"; 
 
+```
     Output:
     42
     0x...
@@ -68,6 +71,7 @@ cout << kursi << "\n";
     50
 
 3. Nama tarian
+```
 string tarian = "Saman";          
 string* ptr = &tarian;            
 
@@ -79,7 +83,7 @@ cout << *ptr << "\n";
 
 cout << *ptr << "\n";          
 cout << tarian << "\n"; 
-
+```
     Output:
     Saman
     0x...
@@ -88,6 +92,7 @@ cout << tarian << "\n";
     Piring
 
 4. Nilai tabungan
+```
 int tabungan = "1000000";          
 int* ptr = &tabungan;            
 
@@ -99,7 +104,7 @@ cout << *ptr << "\n";
 
 cout << *ptr << "\n";          
 cout << tabungan << "\n"; 
-
+```
     Output:
     1000000
     0x...
@@ -108,6 +113,7 @@ cout << tabungan << "\n";
     2500000
 
 5. Nama aplikasi
+```
 string aplikasi = "Spotify";          
 string* ptr = &aplikasi;            
 
@@ -119,7 +125,7 @@ cout << *ptr << "\n";
 
 cout << *ptr << "\n";          
 cout << aplikasi << "\n"; 
-
+```
     Output:
     Spotify
     0x...
@@ -133,13 +139,17 @@ Mengubah nilai melalui `*ptr` juga mengubah variabel aslinya. Pastikan pointer m
 ## Technical Summary
 Pembahasan ini menjelaskan cara membaca dan mengubah nilai variabel asli melalui pointer menggunakan `*ptr`.
 
-##Specifications
+## Spesifications
 Tipe data: `int`, `string`
 Membaca nilai: `*ptr`
 Mengubah nilai: `*ptr = nilaiBaru;
 
 ## Compability
-Perubahan nilai melalui pointer dapat digunakan bersama variabel, fungsi, dan array.
+| Aspek | Keterangan | 
+| --- | --- |
+| Variabel | Dapat digunakan bersama variabel |
+| Fungsi | Dapat digunakan bersama fungsi |
+| Array | Dapat digunakan bersama array |
 
-## Reverances
+## Reference
 W3Schools. (n.d.). C++ modify pointers. https://www.w3schools.com/cpp/cpp_pointers_modify.asp
