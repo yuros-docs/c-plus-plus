@@ -1,6 +1,6 @@
 
 ---
-date: 2026-12-27 22:04:00 +07:00
+date: 2026-12-27T22:04:00+07:00
 title: "c++ vector"
 group: "c++ language"
 sorts: 131
@@ -69,8 +69,12 @@ Hapus elemen vector
       
 Catatan: Elemen biasanya hanya ditambahkan dan dihapus dari ujung vektor. Jika Anda perlu menambahkan atau menghapus elemen dari kedua ujung, seringkali lebih baik menggunakan deque daripada vektor.
 
+## Security and Privacy
+
 ## Technical Summary  
 Vektor merupakan bagian dari Standard Template Library (STL) C++ yang memiliki kemampuan mengatur ukuran penyimpanan secara dinamis. Elemen vektor dapat diakses menggunakan indeks yang dimulai dari 0, diubah nilainya, ditambahkan pada bagian akhir, maupun dihapus menggunakan fungsi bawaan yang tersedia.
+
+## Security and Privacy
 
 ## Compability  
 |Teknologi | Keterangan|
