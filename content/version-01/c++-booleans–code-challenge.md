@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ Booleans |
-| group | C++ Booleans – Code Challenge |
-| sorts | 2 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Tantangan pemrograman Boolean untuk memeriksa apakah usia memenuhi batas usia minimum menggunakan operator perbandingan. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ Booleans"
+group: "C++ Booleans – Code Challenge"
+sorts: 51
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Tantangan pemrograman Boolean untuk memeriksa apakah usia memenuhi batas usia minimum menggunakan operator perbandingan"
+---
 
 ## General
 
@@ -146,16 +148,16 @@ Output:
 ```
 
 ## Security and Privacy
-Tidak ada
+None
 
 ## Technical Summary
 Boolean digunakan untuk menyimpan hasil kondisi logika. Nilainya dapat diperiksa menggunakan pernyataan if dan else untuk menentukan output program. 
 
 ## Specifications
-Tidak ada
+None
 
 ## Compatibility
-Tidak ada
+None
 
 ## Reference
 W3Schools. (n.d.). C++ booleans code challenge. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_challenges_booleans.asp
