@@ -18,7 +18,7 @@ Langkah ketiga adalah menggunakan `cout` untuk menampilkan hasil perbandingan `a
 Operator `>=` digunakan untuk memeriksa apakah nilai `age` lebih besar dari atau sama dengan nilai `minAge`.
 W3Schools memberikan contoh penyelesaian dengan nilai `age = 20` dan `minAge = 18`. Karena 20 lebih besar dari 18, hasil perbandingannya adalah `1` (true).
 
-## Attributes
+## Attribute
 
 - `#include <iostream>`: Library untuk menggunakan input dan output.
 - `using namespace std`: Digunakan agar elemen dari namespace `std` dapat digunakan tanpa menuliskan awalan `std::`.
@@ -153,10 +153,10 @@ None
 ## Technical Summary
 Boolean digunakan untuk menyimpan hasil kondisi logika. Nilainya dapat diperiksa menggunakan pernyataan if dan else untuk menentukan output program. 
 
-## Specifications
+## Spesifications
 None
 
-## Compatibility
+## Compability
 None
 
 ## Reference
