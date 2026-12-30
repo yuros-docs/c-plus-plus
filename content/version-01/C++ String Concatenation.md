@@ -1,11 +1,11 @@
 ---
 date: 2026-12-2824T10:00:00+07:00
-title: C++ String Concatenation
-group: Strings
+title: "C++ String Concatenation"
+group: "c++"
 sorts: 36
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Cara menyambung teks
+description: "Cara menyambung teks"
 ---
 
 ## General
