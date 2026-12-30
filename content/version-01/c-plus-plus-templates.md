@@ -32,7 +32,7 @@ Template fungsi C++
         cout << add<double>(2.5, 1.5) << "\n";
         return 0;
       }
-    ```
+   ```
 
 ### code snipet 2
 
