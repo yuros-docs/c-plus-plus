@@ -1,6 +1,5 @@
-DOKUMENTASI 13 c++ class methods
 ---
-date: 2026-12-30T14:39:00 +0700
+date: 2026-12-30T14:39:00+0700
 title: "c++ class methods"
 group: "c++"
 sorts: 13
@@ -30,7 +29,7 @@ Ada dua cara utama mendefinisikan *method*:
 
 Contoh dasar dari W3Schools: mendefinisikan *method* `myMethod()` di dalam *class*.
 
-
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -46,8 +45,9 @@ int main() {
   myObj.myMethod();
   return 0;
 }
-
+```
 ### code snipet 2
+```cpp
 Mendefinisikan method di luar class menggunakan operator ::.
 #include <iostream>
 using namespace std;
@@ -66,8 +66,9 @@ int main() {
   myObj.myMethod();
   return 0;
 }
-
+```
 ### code snipet 3
+```cpp
 Method dengan parameter untuk mengolah data yang diberikan saat pemanggilan.
 #include <iostream>
 using namespace std;
@@ -86,8 +87,9 @@ int main() {
   cout << myObj.speed(200) << "\n";
   return 0;
 }
-
+```
 ### code snipet 4
+```cpp
 Method yang mengakses dan memodifikasi atribut internal milik object.
 #include <iostream>
 #include <string>
@@ -113,8 +115,9 @@ int main() {
   cout << "Counter: " << c.getValue() << "\n";
   return 0;
 }
-
+```
 ### code snipet 5
+```cpp
 Method const yang menjamin tidak mengubah state object dan dapat dipanggil pada const object.
 #include <iostream>
 #include <string>
@@ -134,7 +137,7 @@ int main() {
   u.printInfo();
   return 0;
 }
-
+```
 ## Security and Privacy
 Definisi class methods tidak memiliki dampak langsung terhadap keamanan atau privasi. Namun, method yang memodifikasi state sensitif sebaiknya memvalidasi argumen terlebih dahulu, dan method baca-saja sebaiknya ditandai const untuk mencegah mutasi tak sengaja.
 Technical Summary
