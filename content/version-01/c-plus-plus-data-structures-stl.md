@@ -1,12 +1,14 @@
-| date | 2026-12-28 22:04:00 +07:00|
-| :--- | --- |
-| title | C++ data structures |
-| group | C++ language
-| sorts |130
-| terms |programming
-| owner | widya cahyaning ababil
-|description | dokumentasi berbagai jenis struktur data dan algoritma dalam C++, termasuk penerapan Standard Template Library (STL) untuk mempermudah proses penyimpanan dan pencarian
+
 ---
+date: 2026-12-27T22:04:00+07:00
+title: "c++ data structures"
+group: "c++ language"
+sorts: 130
+terms: "prograMming"
+owner: widya cahyaning ababil
+description: "dokumentasi berbagai jenis struktur data dan algoritma dalam C++, termasuk penerapan Standard Template Library (STL) untuk mempermudah proses penyimpanan dan pencarian"
+---
+
 ## General  
 Materi ini membahas struktur data dalam C++ yang digunakan untuk menyimpan, mengatur, dan mengelola data agar program dapat bekerja secara lebih efektif dan efisien.
 Konsep-Konsep Utama STL
@@ -26,6 +28,7 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
 
 ### code snipet 1 
 
+   ```
       // Include the vector library
       #include <vector>
 
@@ -43,9 +46,11 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
 
       // Include the queue library
       #include <queue>
+   ```   
       
 ### code snipet 2
 
+   ```
       // Create a vector called cars that will store strings
       vector<string> cars = {"Volvo", "BMW", "Ford", "Mazda"};
 
@@ -53,9 +58,11 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
       for (string car : cars) {
         cout << car << "\n";
       }
+   ```   
 
 ### code snipet 3  
 
+   ```  
       // Create a vector called fruits that will store strings
       vector<string> fruits = {"Apple", "Banana", "Orange", "Mango"};
 
@@ -63,9 +70,11 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
       for (string fruit : fruits) {
         cout << fruit << "\n";
       }
+   ```   
       
 ### code snipet 4
 
+   ```
       // Create a vector called students that will store strings
       vector<string> students = {"Alice", "John", "David", "Sarah"};
 
@@ -73,9 +82,11 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
       for (string student : students) {
         cout << student << "\n";
       }
-
+   ```
+   
 ### code snipet 5
 
+   ```
       // Create a vector called cities that will store strings
       vector<string> cities = {"Jakarta", "Bandung", "Surabaya", "Yogyakarta"};
 
@@ -83,7 +94,11 @@ Mencakup beberapa struktur data dalam C++ STL, yaitu vector, list, stack, queue,
       for (string city : cities) {
         cout << city << "\n";
       }
-      
+   ```   
+
+## Security and Privacy
+none
+
 ## Technical Summary  
 C++ menyediakan Standard Template Library (STL) yang berisi berbagai struktur data dan algoritma siap pakai. Setiap struktur data memiliki karakteristik berbeda, seperti vector yang ukurannya dapat berubah secara dinamis, stack dengan konsep LIFO, queue dengan konsep FIFO, serta set yang menyimpan elemen unik. Struktur data tersebut dapat diolah menggunakan iterator dan algoritma seperti sort() dan find().
 
@@ -91,7 +106,17 @@ C++ menyediakan Standard Template Library (STL) yang berisi berbagai struktur da
 menggunakan bahasa pemrograman C++ dengan dukungan library STL. Setiap struktur data memiliki header masing-masing, seperti vector, list, stack, queue, deque, set, dan map. Pemilihan struktur data disesuaikan dengan kebutuhan penyimpanan, akses, dan pencarian
 
 ## Compability  
-Struktur data STL dapat digunakan pada compiler yang mendukung standar C++ dan tersedia pada berbagai IDE, seperti Visual Studio Code, Code::Blocks, dan Dev-C++. Penggunaannya juga kompatibel dengan sistem operasi Windows, Linux, dan macOS selama compiler mendukung library standar C++.
+
+| No. | Aspek              | Keterangan                    |
+| --- | ------------------ | ----------------------------- |
+| 1   | Materi             | Struktur Data STL             |
+| 2   | Standar C++        | Mendukung library standar C++ |
+| 3   | Visual Studio Code | Kompatibel                    |
+| 4   | Code::Blocks       | Kompatibel                    |
+| 5   | Dev-C++            | Kompatibel                    |
+| 6   | Windows            | Didukung                      |
+| 7   | Linux              | Didukung                      |
+| 8   | macOS              | Didukung                      |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
