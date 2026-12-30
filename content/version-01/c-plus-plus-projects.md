@@ -1,12 +1,14 @@
-| Date | 2026-12-28 22:04:00 +07:00  |
-| :--- | --- |
-| Title | C++ Projecst  |
-| Group | C++ 
-| Sorts |129
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi Proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana.
+
 ---
+date: 2026-12-27T22:04:00+07:00
+title: "c++ projecst"
+group: "c++ language"
+sorts: 129
+terms: "programming"
+owner: widya cahyaning ababil
+description: "dokumentasi proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana."
+---
+
 ## General  
 Membangun proyek merupakan bagian penting dalam mempelajari C++ karena dapat membantu memahami struktur program yang sebenarnya, melatih kemampuan menggabungkan berbagai konsep pemrograman seperti fungsi, perulangan, dan penanganan file, serta meningkatkan keterampilan dalam melakukan debugging dan menyelesaikan masalah. Selain itu, pengalaman membangun proyek juga dapat menjadi bekal untuk menghadapi wawancara kerja dan berbagai latihan pemrograman. Semakin banyak proyek yang dibuat, semakin baik pula pemahaman dan kemampuan dalam menggunakan C++.  
 
@@ -18,6 +20,7 @@ Materi ini mencakup penggunaan fungsi, variabel, percabangan, perulangan, dan op
 ### code snipet 1 
 Menghitung rata rata siswa
 
+   ```
       // This function returns a letter grade based on the average of a student
       char gradeFunction(double avg) {
          if (avg >= 90) return 'A';
@@ -58,10 +61,12 @@ Menghitung rata rata siswa
         cout << "Letter grade: " << gradeFunction(avg) << "\n";
         return 0
        } 
+   ```   
 
 ### code snipet 2
 Kalkulator sederhana 
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -100,10 +105,13 @@ Kalkulator sederhana
 
     return 0;
     }
+    
+   ```   
 
 ### code snipet 3  
 Buku alamat 
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -127,11 +135,13 @@ Buku alamat
     }
 
       return 0;
-  }
+   }
+```   
   
 ### code snipet 4
 Daftar tugas (to do list) 
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -159,11 +169,13 @@ Daftar tugas (to do list)
     }
 
       return 0;
-  }
+    }
+ ```
   
 ### code snipet 5
 Permainan tebak angka  
 
+   ```
       #include <iostream>
       using namespace std;
 
@@ -190,7 +202,8 @@ Permainan tebak angka
     } while (guess != secretNumber);
 
     return 0;
-  }
+    }
+  ```  
 
 ## Security and Privacy  
 Program menerapkan validasi input untuk memastikan jumlah nilai yang dimasukkan. Pemeriksaan ini membantu mencegah kesalahan data dan memastikan proses perhitungan berjalan sesuai ketentuan.
@@ -202,7 +215,17 @@ Materi menjelaskan proses pembuatan aplikasi sederhana menggunakan C++ dengan me
 menggunakan tipe data int, double, dan char. Fungsi gradeFunction() digunakan untuk menentukan nilai huruf berdasarkan hasil rata-rata, mulai dari A hingga F, kemudian menampilkan hasil perhitungan kepada pengguna.
 
 ## Compability  
-Program dapat dijalankan menggunakan compiler C++ yang mendukung standar bahasa C++ serta kompatibel dengan berbagai lingkungan pengembangan, seperti Visual Studio Code, Code::Blocks, dan Dev-C++ pada sistem operasi Windows, Linux, maupun macOS.
+
+| No. | Aspek              | Keterangan                   |
+| --- | ------------------ | ---------------------------- |
+| 1   | Bahasa Pemrograman | C++                          |
+| 2   | Compiler           | Mendukung standar bahasa C++ |
+| 3   | Visual Studio Code | Kompatibel                   |
+| 4   | Code::Blocks       | Kompatibel                   |
+| 5   | Dev-C++            | Kompatibel                   |
+| 6   | Windows            | Didukung                     |
+| 7   | Linux              | Didukung                     |
+| 8   | macOS              | Didukung                     |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
