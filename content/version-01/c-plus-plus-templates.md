@@ -1,12 +1,14 @@
-| Date |2026-12-27 22:04:00 +07:00|
-| :--- | --- |
-| Title | C++ Templates  |
-| Group | C++ Clases
-| Sorts | 119
-| terms | Programming
-| 0wner | Widya Cahyaning Ababil
-|Description | Dokumentasi C++ Templates fungsi dan kelas
+
 ---
+date: 2026-12-27T22:04:00+07:00
+title: "c++ templates "
+group: "c++ language"
+sorts: 119
+terms: "programming"
+owner: widya cahyaning ababil
+description: "dokumentasi C++ templates fungsi dan kelas"
+---
+
 ## General  
 Template memungkinkan programmer membuat fungsi atau kelas yang dapat digunakan untuk mengolah berbagai jenis tipe data dan penggunaan template dapat mengurangi penulisan kode yang berulang serta meningkatkan fleksibilitas program.
 Penggunaan templat membantu programmer menghindari penulisan logika program yang sama untuk berbagai tipe data, sehingga kode menjadi lebih sederhana, mudah digunakan kembali, dan mendukung penerapan pemrograman generik.
@@ -19,6 +21,7 @@ kata kunci typename/class, tipe T, pemanggilan eksplisit/implisit, syarat operat
 ### code snipet 1 
 Template fungsi C++
 
+   ```
       template <typename T>
       T add(T a, T b) {
         return a + b;
@@ -29,10 +32,11 @@ Template fungsi C++
         cout << add<double>(2.5, 1.5) << "\n";
         return 0;
       }
-
+   ```
 
 ### code snipet 2
 
+   ```
       template <typename T>
         T add(T a, T b) {
           return a + b;
@@ -43,10 +47,12 @@ Template fungsi C++
           cout << add<double>(3, 2) << "\n";
           return 0;
       }
-      
+   ```
+   
 ### code snipet 3
 Templat Kelas C++
 
+ ```
     template <typename T>
     class Box {
       public:
@@ -67,9 +73,11 @@ Templat Kelas C++
       strBox.show();
       return 0;
     }
+ ```
 
 ### code snipet 4
 
+ ```
     template <typename T>
     class Box {
       public:
@@ -90,10 +98,11 @@ Templat Kelas C++
       strBox.show();
       return 0;
     }      
-    
+ ```   
 
 ### code snipet 5 
 
+ ```
     template <typename T1, typename T2>
     class Pair {
       public:
@@ -119,14 +128,27 @@ Templat Kelas C++
 
       return 0;
     }
-  
+ ```
+ 
+## Security and Privacy
+none
 
 ## Technical Summary  
 Template merupakan fitur dalam pemrograman yang memudahkan programmer membuat fungsi atau kelas untuk berbagai jenis data. Penggunaan template dapat mengurangi pengulangan kode, membuat program lebih sederhana, serta meningkatkan fleksibilitas dan efisiensi dalam penulisan program.
 
+## Spesifications
+none
 
 ## Compability  
-Kompatibilitas kompiler (GCC, Clang, MSVC), STL, dan batas interoperabilitas dengan C murni (extern "C").
+
+| No. | Aspek                           | Keterangan                                                 |
+| --- | ------------------------------- | ---------------------------------------------------------- |
+| 1   | Compiler GCC                    | Kompatibel                                                 |
+| 2   | Compiler Clang                  | Kompatibel                                                 |
+| 3   | Compiler MSVC                   | Kompatibel                                                 |
+| 4   | STL (Standard Template Library) | Didukung                                                   |
+| 5   | Interoperabilitas dengan C      | Menggunakan `extern "C"`                                   |
+| 6   | Batas Interoperabilitas         | Digunakan untuk menghubungkan kode C++ dengan kode C murni |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp 
