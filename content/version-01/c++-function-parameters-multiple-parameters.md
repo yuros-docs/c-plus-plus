@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T14:21:00+0700
+date: 2026-12-30T14:21:00+07:00
 title: "c++ function parameters - multiple parameters"
 group: "c++"
 sorts: 1
