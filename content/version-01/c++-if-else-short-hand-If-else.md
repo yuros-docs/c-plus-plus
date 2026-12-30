@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ If...Else |
-| group | C++ If...Else – Short Hand If...Else |
-| sorts | 6 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Dokumentasi mengenai penggunaan ternary operator dalam C++ sebagai bentuk singkat dari pernyataan if...else untuk menentukan hasil berdasarkan suatu kondisi. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else – Short Hand If-Else"
+sorts: 55
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Dokumentasi mengenai penggunaan ternary operator dalam C++ sebagai bentuk singkat dari pernyataan if...else untuk menentukan hasil berdasarkan suatu kondisi"
+---
 
 ## General
 
@@ -138,16 +140,16 @@ Odd
 ```
 
 ## Security and Privacy
-Tidak ada 
+None 
 
 ## Technical Summary
 Operator ternary (? :) merupakan bentuk singkat dari if...else. Operator ini menggunakan tiga bagian, yaitu kondisi, nilai ketika kondisi true, dan nilai ketika kondisi false. 
 
 ## Spesifications
-Tidak ada
+None
 
 ## Compability
-Tidak ada
+None
 
 ## Reference
 W3Schools. (n.d.). C++ shorthand if else. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions_shorthand.asp 
