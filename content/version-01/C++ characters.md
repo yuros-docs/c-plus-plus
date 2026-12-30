@@ -56,12 +56,12 @@ cout << besar; // Output: B
 ## Technical Summary
 - Tipe data integral berukuran kecil yang dirancang untuk menyimpan satu karakter tunggal berdasarkan tabel pengkodean karakter (umumnya ASCII) serta nilai bilangan bulat kecil.
 
-## Specifications
+## Spesifications
 - Ukuran Memori: Tepat 1 byte (minimal 8 bit sesuai standar CHAR_BIT).
 - Rentang Nilai: -128 hingga 127 (signed) atau 0 hingga 255 (unsigned).
 - Varian Lanjutan: wchar_t, char8_t (C++20), char16_t (C++11), char32_t (C++11).
 
-## Compatibility
+## Compability
 | Komponen | Keterangan |
 | :--- | :--- |
 |char dan wchar_t didukung penuh sejak C++98 hingga C++23| Dukungan Unicode spesifik ditambahkan pada C++11 (char16_t, char32_t) dan C++20 (char8_t)|
