@@ -65,4 +65,4 @@ cout << teks;
 |C++23| Penambahan metode modern seperti std::string_view hadir pada C++17, serta .starts_with() dan .ends_with() pada C++20|
 
 ## Reference 
-W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
