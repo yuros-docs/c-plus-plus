@@ -49,17 +49,18 @@ string teks = "Sama";
 teks[0] = 'L'; // Berubah menjadi "Lama"
 cout << teks; 
 ```
-## Security and Privacy:
+
+## Security and Privacy
 - Penggunaan fungsi C-string lama (strcpy, gets, sprintf) berisiko tinggi menyebabkan stack/heap buffer overflow; std::string memitigasi risiko ini melalui alokasi memori dinamis yang terkelola otomatis
 - Data sensitif (seperti kata sandi atau token) yang disimpan dalam std::string dapat tertinggal di memori heap setelah dealokasi; diperlukan pembersihan memori eksplisit (seperti OPENSSL_cleanse atau penimpaan manual) sebelum objek dihancurkan.
 
-## Technical Summary:
+## Technical Summary
 - Kelas kontainer sekuensial dari Standard Template Library (STL) yang merepresentasikan dan memanipulasi rangkaian karakter dengan manajemen ukuran dan memori dinamis secara otomatis.
 
-## Specifications:
+## Specifications
 - Header Wajib: #include <string>Kompleksitas Operasi: Akses elemen indeks $O(1)$, penyisipan di akhir (amortized) $O(1)$, pencarian substring $O(N \cdot M)$.Optimasi: Mendukung Small String Optimization (SSO) untuk menghindari alokasi heap pada string pendek.
 
-## Compatibility:
+## Compatibility
 | Komponen | Keterangan |
 | :--- | :--- |
 |C++23| Penambahan metode modern seperti std::string_view hadir pada C++17, serta .starts_with() dan .ends_with() pada C++20|
