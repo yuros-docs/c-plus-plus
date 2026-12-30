@@ -170,20 +170,19 @@ Namespace adalah ruang lingkup bernama yang digunakan untuk mengelompokkan fungs
 ## Technical Summary
 Namespace dibuat menggunakan kata kunci `namespace`. Anggota namespace dapat diakses dengan operator cakupan `::`, misalnya `std::cout`. Program juga dapat memakai deklarasi `using` untuk mempersingkat penulisan, tetapi penggunaannya perlu dibatasi agar tidak menimbulkan konflik nama.
 
-## Specifications
+## Spesifications
 - Bahasa: C++
 - Kata kunci: `namespace`
 - Operator akses: `::`
 - Standar: fitur dasar namespace tersedia sejak C++98.
 - Penggunaan: mengelompokkan identifier dan mengurangi konflik nama.
 
-## Compatibility
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ modern (GCC, Clang, MSVC) | Didukung | Fitur dasar tersedia sejak C++98 |
 | Pustaka standar & pihak ketiga | Didukung | Gunakan penamaan konsisten untuk hindari konflik |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ namespaces*. https://www.w3schools.com/cpp/cpp_namespaces.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
