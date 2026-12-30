@@ -1,12 +1,12 @@
 DOKUMENTASI 13 c++ class methods
 ---
 date: 2026-12-30 14:39:00 +0700
-title: c++ class methods
-group: c++
+title: "c++ class methods"
+group: "c++"
 sorts: 13
-terms: programming
+terms: "programming"
 owner: nauval putra din cavel
-description: explanation and examples of defining class methods inside and outside a class definition in c++.
+description: "explanation and examples of defining class methods inside and outside a class definition in c++."
 ---
 
 ## General
@@ -30,7 +30,7 @@ Ada dua cara utama mendefinisikan *method*:
 
 Contoh dasar dari W3Schools: mendefinisikan *method* `myMethod()` di dalam *class*.
 
-```cpp
+
 #include <iostream>
 using namespace std;
 
