@@ -151,11 +151,11 @@ Tidak ada dampak langsung. Hindari menyimpan this untuk dipakai setelah objeknya
 ## Technical Summary
 this tersedia di method non-static. Method static tidak punya this.
  
-## Specifications
+## Spesifications
  
 Mengembalikan *this memungkinkan pemanggilan method berantai.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
