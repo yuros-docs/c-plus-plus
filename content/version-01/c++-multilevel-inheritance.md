@@ -119,11 +119,11 @@ Rantai yang panjang membuat anggota yang terbuka sulit dilacak.
 ## Technical Summary
 Constructor berjalan dari class paling atas ke paling bawah, destructor sebaliknya.
  
-## Specifications
+## Spesifications
  
 Tidak ada spesifikasi khusus.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
