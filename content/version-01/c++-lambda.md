@@ -1,6 +1,5 @@
-DOKUMENTASI 10 c++ lambda
 ---
-date: 2026-12-30 14:35:00 +0700
+date: 2026-12-30T14:35:00+07:00
 title: c++ lambda
 group: c++
 sorts: 10
@@ -43,9 +42,9 @@ int main() {
   message();
   return 0;
 }
-
-code snipet 2
-Lambda dengan parameter dan nilai kembalian eksplisit/otomatis.
+```
+### code snipet 2
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -57,8 +56,9 @@ int main() {
   cout << "Hasil: " << add(7, 8) << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Menangkap variabel lokal secara nilai ([=]) dan secara referensi ([&]).
 #include <iostream>
 using namespace std;
@@ -75,9 +75,10 @@ int main() {
   cout << "Total: " << total << "\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
 Menggunakan lambda sebagai predikat pengurutan pada std::sort.
+```cpp
 #include <algorithm>
 #include <iostream>
 #include <vector>
@@ -95,9 +96,10 @@ int main() {
   cout << "\n";
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
 Generic lambda (sejak C++14) menggunakan parameter auto.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -110,23 +112,23 @@ int main() {
   printTwice("C++");
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Lambda tidak memiliki dampak langsung terhadap privasi, tetapi capture referensi ([&] atau [&var]) yang keluar dari scope (misalnya disimpan ke callback asinkron) dapat menyebabkan use-after-free atau dangling reference. Hindari juga default capture [=] / [&] pada kode produksi bila ada variabel sensitif yang tidak perlu ikut tertangkap.
-Technical Summary
+## Technical Summary
  * Kompilator menurunkan setiap lambda menjadi objek closure unik bertipe anonim.
  * Mutable lambda ([x]() mutable { ... }) diperlukan jika ingin mengubah salinan variabel yang di-capture secara nilai.
  * Sejak C++14 tersedia generic lambda (auto), dan sejak C++20 tersedia template lambda.
-Spesifications
+## Spesifications
  * Standar Bahasa: Minimum C++11 (dengan peningkatan fitur di C++14, C++17, C++20, dan C++23).
  * Header Wajib: <iostream> (serta <algorithm> dan <vector> untuk code snipet 4).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh sejak C++11 (gunakan -std=c++11 atau lebih baru) |
 | Clang | Kompatibel | Mendukung penuh sejak C++11 |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh sejak VS 2012/2015+ |
 | Bahasa C | Tidak Kompatibel | C standar tidak memiliki lambda expression |
-Reference
- * W3Schools – C++ Lambda: https://www.w3schools.com/cpp/cpp_lambda.asp
+## Reference
+ * W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
 
