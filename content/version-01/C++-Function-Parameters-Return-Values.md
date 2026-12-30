@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30t14:24:00 +0700
+date: 2026-12-30T14:24:00+0700
 title: "c++ function parameters - return values"
 group: "c++"
 sorts: 2
@@ -83,6 +83,7 @@ Ketentuan penggunaan:
 Bagian ini berisi lima contoh penerapan Return Values dalam bahasa C++.
 
 ### code snipet 1 
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -98,8 +99,9 @@ Output:
 8
 Penjelasan:
 Fungsi myFunction() menerima parameter x, kemudian menjumlahkannya dengan angka 5. Hasil penjumlahan dikembalikan menggunakan return dan ditampilkan melalui cout.
-
+```
 ### code snipet 2
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -115,8 +117,9 @@ Output:
 8
 Penjelasan:
 Fungsi menerima dua parameter, yaitu x dan y. Kedua nilai tersebut dijumlahkan dan hasilnya dikembalikan menggunakan return.
-
+```
 ### code snipet 3
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -134,8 +137,9 @@ Output:
 8
 Penjelasan:
 Hasil pemanggilan fungsi disimpan ke dalam variabel result. Selanjutnya, variabel tersebut digunakan untuk menampilkan hasil penjumlahan.
-
+```
 ### code snipet 4
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -160,8 +164,9 @@ Output:
 30
 Penjelasan:
 Fungsi calculateSum() digunakan untuk menghitung penjumlahan beberapa pasangan bilangan. Setiap hasil pemanggilan fungsi disimpan dalam variabel berbeda sehingga hasilnya dapat digunakan secara terpisah.
-
+```
 ### code snipet 5
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -185,7 +190,7 @@ Double of 4 is 8
 Double of 5 is 10
 Penjelasan:
 Fungsi doubleGame() menerima sebuah angka dan mengembalikan hasil perkaliannya dengan 2. Perulangan for digunakan untuk memanggil fungsi sebanyak lima kali dengan nilai yang berbeda.
-
+```
 ## Security and Privacy
  Penggunaan return values pada fungsi C++ tidak secara langsung menimbulkan risiko keamanan atau privasi. Namun, terdapat beberapa hal yang perlu diperhatikan ketika mengimplementasikannya dalam program.
 1.	Validasi data: Pastikan nilai masukan yang diterima fungsi sesuai dengan kebutuhan program.
