@@ -45,7 +45,7 @@ switch (expression) {
 `;` : Tanda untuk mengakhiri sebuah pernyataan dalam C++.
 `{ }` : Tanda kurung kurawal untuk membatasi blok kode switch.
 
-### Example
+## Example
 
 Contoh berikut memperlihatkan penggunaan switch untuk menentukan nama hari berdasarkan nomor hari serta penggunaan default ketika nilai tidak sesuai dengan pilihan case.
 
