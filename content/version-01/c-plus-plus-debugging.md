@@ -1,11 +1,13 @@
-| Date |   2026-12-27 22:04:00 +07:00  |
-| :--- | --- |
-| Title | C++ Debuggig|
-| Group | C++ Errors
-| Sorts | 123
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi Debuggig dan cara memperbaikinya
+
+---
+date: 2026-12-27T22:04:00+07:00
+title: "c++ debuggig"
+group: "c++ language"
+sorts: 123
+terms: "programming"
+owner: widya cahyaning ababil
+description: "dokumentasi debuggig dan cara memperbaikinya"
+---
 
 ## General  
 Debugging merupakan proses untuk mencari dan memperbaiki kesalahan (bug) pada program yang dapat menyebabkan program tidak berjalan dengan baik atau menghasilkan keluaran yang tidak sesuai. Sebelum melakukan debugging, penting untuk memastikan kode tersusun dengan rapi, menggunakan indentasi yang tepat, serta memilih nama variabel yang jelas dan mudah dipahami agar program lebih mudah dibaca dan diperbaiki.  
@@ -18,11 +20,13 @@ Kode menggunakan bahasa pemrograman C++ dengan perintah cout untuk menampilkan n
 Debugging Cetak
 Gunakan perintah ini cout untuk mencetak nilai pada berbagai titik dalam kode Anda untuk melihat apa yang salah  
 
+   ```
       int x = 10;
       int y = 0;
       cout << "Before division\n"; // Debug output
       int z = x / y; // Crashes!
       cout << "After division\n"; // Never runs
+   ```
       
 Jika Anda tidak melihat "Setelah pembagian", program mengalami crash di x / y.
 
@@ -30,20 +34,24 @@ Jika Anda tidak melihat "Setelah pembagian", program mengalami crash di x / y.
 Periksa nilai variabel  
 Cetak variabel untuk melihat apakah hasilnya sesuai dengan yang diharapkan:  
 
+   ```   
       int x = 10;
       int y = 5;
       int result = x - y;
       cout << "Result: " << result << "\n"; // Result: 5  
-      
+   ```
+
 Yang diharapkan 15? Itu berarti logikanya salah, coba gunakan x + y sebagai gantinya.
 
 ### code snipet 3   
 
+   ```
       int price = 5000;
       int quantity = 3;
       int total = price + quantity;
 
       cout << "Total Price: " << total << "\n";
+   ```   
 
 Program menggunakan operator penjumlahan (`+`), padahal seharusnya menggunakan operator perkalian (`*`) untuk menghitung total harga.  
 
@@ -52,6 +60,7 @@ Program menggunakan operator penjumlahan (`+`), padahal seharusnya menggunakan o
 Gunakan alat debugger 
 Debugger adalah alat pada IDE yang membantu menemukan kesalahan program dengan menghentikan sementara proses, menjalankan kode baris demi baris, dan memeriksa nilai variabel. Debugging dapat dimulai dengan menggunakan cout untuk menampilkan nilai dalam program. 
 
+   ```
       #include <iostream>
 
       int hitungDiskon(int harga, int persenDiskon) {
@@ -69,11 +78,14 @@ Debugger adalah alat pada IDE yang membantu menemukan kesalahan program dengan m
 
         return 0;
     }
+ ```
 
 ### code snipet 5
 Belajar dari pesan kesalahan  
 
+   ```         
       error: expected ';' before 'return'
+   ```   
 
 Solusi mudah: Perbaiki tanda titik koma yang hilang!
 
@@ -88,7 +100,13 @@ Debugging adalah proses menemukan dan memperbaiki kesalahan (bug) dalam program 
 Dengan teknik debugging melalui cout, pemeriksaan variabel, breakpoint, dan debugger.  
 
 ## Compability  
-Teknik debugging dapat digunakan pada berbagai IDE yang mendukung C++, seperti Visual Studio, Code::Blocks, dan Visual Studio Code.
+
+| No. | Aspek              | Keterangan |
+| --- | ------------------ | ---------- |
+| 1   | Materi             | Debugging  |
+| 2   | Visual Studio      | Didukung   |
+| 3   | Code::Blocks       | Didukung   |
+| 4   | Visual Studio Code | Didukung   |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
