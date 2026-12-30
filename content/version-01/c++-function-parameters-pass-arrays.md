@@ -1,6 +1,5 @@
-DOKUMENTASI 4 c++ function parameters - pass arrays
 ---
-date: 2026-12-30 14:29:00 +0700
+date: 2026-12-30T14:29:00+07:00
 title: c++ function parameters - pass arrays
 group: c++
 sorts: 4
@@ -43,9 +42,10 @@ int main() {
   myFunction(myNumbers);
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
 Meneruskan array beserta jumlah elemennya untuk menghitung total nilai.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -62,9 +62,10 @@ int main() {
   cout << "Total: " << sumArray(nums, 4) << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
 Mengubah isi elemen array di dalam fungsi melalui parameter array.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -80,9 +81,10 @@ int main() {
   cout << data[0] << ", " << data[1] << ", " << data[2] << "\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
 Melindungi array agar tidak termodifikasi di dalam fungsi menggunakan const.
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -98,9 +100,10 @@ int main() {
   printReadOnly(scores, 4);
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
 Alternatif modern C++ menggunakan std::array yang mempertahankan informasi ukuran.
+```cpp
 #include <array>
 #include <iostream>
 using namespace std;
@@ -117,24 +120,24 @@ int main() {
   printArray(items);
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Meneruskan raw array tanpa batas ukuran yang jelas berisiko menyebabkan buffer overflow atau out-of-bounds read, yang merupakan celah keamanan klasik di C/C++. Gunakan const, parameter ukuran yang tervalidasi, atau kontainer seperti std::vector / std::array dengan .at() bila perlu pengecekan batas.
-Technical Summary
+## Technical Summary
  * void f(int arr[5]) dan void f(int arr[]) diperlakukan kompilator sebagai void f(int* arr).
  * sizeof(arr) di dalam fungsi mengembalikan ukuran pointer, bukan ukuran seluruh array.
  * std::array dan std::vector menyimpan ukuran dan aman diteruskan via referensi.
-Spesifications
+## Spesifications
  * Standar Bahasa: Raw array didukung di semua standar C++; std::array tersedia mulai C++11.
  * Header Wajib: <iostream> (dan <array> untuk code snipet 5).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung raw array dan std::array |
 | Clang | Kompatibel | Mendukung raw array dan std::array |
 | MSVC (Visual Studio) | Kompatibel | Mendukung raw array dan std::array |
 | Bahasa C | Sebagian Kompatibel | Mendukung raw array, tidak memiliki std::array |
-Reference
- * W3Schools – C++ Function Arrays: https://www.w3schools.com/cpp/cpp_function_array.asp
+## Reference
+ * W3Schools. (n.d.). C++ function arrays. https://www.w3schools.com/cpp/cpp_function_array.asp
 
 
