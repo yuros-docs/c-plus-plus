@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Unordered Map |
-| group | C++ |
-| sorts | 62 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Unordered Map, mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Unordered Map"
+group: "C++"
+sorts: 62
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: Documentation on C++ Unordered Map, covering its definition, key concepts, important attributes, and examples of its application in C++"
 ---
 
 ## General
-
 `unordered_map` menyimpan pasangan `key` dan `value` menggunakan hash table tanpa menjamin urutan elemen. Umumnya cepat untuk akses, penyisipan, dan penghapusan pada kasus rata-rata.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Perbedaan utama | Tidak mengurutkan `key` seperti `map` |
 
 ## Attribute
-
 Perbedaan map dan unordered_map
 
 - `map`: pasangan data diurutkan berdasarkan key.
@@ -30,10 +26,10 @@ Perbedaan map dan unordered_map
 - `unordered_map` umumnya memiliki waktu operasi rata-rata yang cepat, tetapi urutan elemen tidak dijamin.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Unordered Map**.
 
-### Contoh 1 — Membuat unordered_map
+### code snipet 1
+Membuat unordered_map
 
 ```cpp
 #include <iostream>
@@ -56,7 +52,8 @@ int main() {
 20
 ```
 
-### Contoh 2 — Menambahkan data
+### code snipet 2
+Menambahkan data
 
 ```cpp
 #include <iostream>
@@ -79,7 +76,8 @@ int main() {
 30
 ```
 
-### Contoh 3 — Mengubah nilai berdasarkan key
+### code snipet 3
+Mengubah nilai berdasarkan key
 
 ```cpp
 #include <iostream>
@@ -102,7 +100,8 @@ int main() {
 95
 ```
 
-### Contoh 4 — Memeriksa key
+### code snipet 4
+Memeriksa key
 
 ```cpp
 #include <iostream>
@@ -128,7 +127,8 @@ int main() {
 Kode ditemukan
 ```
 
-### Contoh 5 — Menghapus data
+### code snipet 5
+Menghapus data
 
 ```cpp
 #include <iostream>
@@ -153,15 +153,12 @@ int main() {
 ```
 
 ## Security and Privacy
-
 Unordered map menyimpan pasangan key dan value dengan key yang unik. Berbeda dari `map`, elemen tidak disusun berdasarkan urutan key, melainkan dikelola menggunakan mekanisme hash.
 
 ## Technical Summary
-
 `unordered_map` merupakan unordered associative container STL. Operasi utamanya meliputi `insert()`, `[]`, `at()`, `erase()`, `find()`, `count()`, `size()`, dan `empty()`. Header: `<unordered_map>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<unordered_map>`
@@ -169,8 +166,7 @@ Unordered map menyimpan pasangan key dan value dengan key yang unik. Berbeda dar
 - Key: unik dan memerlukan fungsi hash serta kesetaraan yang sesuai.
 - Urutan iterasi: tidak dijamin terurut.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ dengan STL | Didukung | Tipe `key` harus mendukung hash & kesetaraan |
@@ -178,6 +174,5 @@ Unordered map menyimpan pasangan key dan value dengan key yang unik. Berbeda dar
 | Algoritma STL | Didukung | Sesuai dengan iterator yang tersedia |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp  
 W3Schools. (n.d.). *C++ unordered map*. https://www.w3schools.com/cpp/cpp_unordered_map.asp
