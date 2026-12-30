@@ -9,13 +9,11 @@ description: explanation and examples of creating classes and instantiating mult
 ---
 
 ## General
-
 Di dalam C++, **class** adalah tipe data buatan pengguna (*user-defined type*) yang berfungsi sebagai cetak biru (*blueprint*) untuk mendefinisikan atribut (variabel anggota) dan perilaku (fungsi anggota). **Object** adalah wujud nyata (*instance*) dari sebuah *class* yang dialokasikan di memori.
 
 Satu *class* dapat digunakan untuk membuat banyak *object* yang masing-masing memiliki salinan nilai atributnya sendiri (kecuali atribut `static`).
 
 ## Attribute
-
 * **Bahasa Pemrograman:** C++
 * **Konsep Utama:** Class, Object, Member Variables, Access Specifier (`public`)
 * **Tingkat Kesulitan:** Pemula (Beginner)
@@ -24,9 +22,6 @@ Satu *class* dapat digunakan untuk membuat banyak *object* yang masing-masing me
 ## Example
 
 ### code snipet 1
-
-Contoh dasar dari W3Schools: membuat *class* `MyClass` dan satu *object* `myObj`.
-
 ```cpp
 #include <iostream>
 using namespace std;
@@ -49,7 +44,6 @@ int main() {
 ```
 ### code snipet 2
 ```cpp
-Membuat beberapa object dari satu class Car dengan nilai atribut yang berbeda.
 #include <iostream>
 #include <string>
 using namespace std;
@@ -79,7 +73,6 @@ int main() {
 ```
 ### code snipet 3
 ```cpp
-Inisialisasi atribut object menggunakan brace initialization (C++11+).
 #include <iostream>
 #include <string>
 using namespace std;
@@ -98,7 +91,6 @@ int main() {
 ```
 ### code snipet 4
 ```cpp
-Menyimpan beberapa object ke dalam std::vector untuk diproses secara berulang.
 #include <iostream>
 #include <string>
 #include <vector>
@@ -124,7 +116,6 @@ int main() {
 ```
 ### code snipet 5
 ```cpp
-Menggunakan pointer ke object dengan operator panah (->) untuk mengakses atribut.
 #include <iostream>
 #include <string>
 using namespace std;
