@@ -1,11 +1,11 @@
-| Date | 2026-12-28 22:04:00 +07:00  |
+| date | 2026-12-28 22:04:00 +07:00  |
 | :--- | --- |
-| Title | C++ Projecst  |
-| Group | C++ 
-| Sorts |129
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi Proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana.
+| title | C++ projecst  |
+| group | C++ language
+| sorts |129
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi Proyek memberikan panduan dalam membangun aplikasi mini menggunakan C++ sebagai sarana untuk melatih keterampilan pemrograman melalui proyek sederhana.
 ---
 ## General  
 Membangun proyek merupakan bagian penting dalam mempelajari C++ karena dapat membantu memahami struktur program yang sebenarnya, melatih kemampuan menggabungkan berbagai konsep pemrograman seperti fungsi, perulangan, dan penanganan file, serta meningkatkan keterampilan dalam melakukan debugging dan menyelesaikan masalah. Selain itu, pengalaman membangun proyek juga dapat menjadi bekal untuk menghadapi wawancara kerja dan berbagai latihan pemrograman. Semakin banyak proyek yang dibuat, semakin baik pula pemahaman dan kemampuan dalam menggunakan C++.  
