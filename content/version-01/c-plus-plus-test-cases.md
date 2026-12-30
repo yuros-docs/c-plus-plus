@@ -126,7 +126,16 @@ Materi ini menjelaskan konsep kasus uji (test case), yaitu proses pengujian prog
 dengan menerapkan tipe data integer (int), operator modulus (%), percabangan (if-else), serta perintah cout untuk menampilkan hasil. Pengujian dilakukan dengan membandingkan input dan output aktual dengan hasil yang diharapkan secara tepat, termasuk huruf besar, huruf kecil, dan karakter tambahan.  
 
 ## Compability  
-Materi ini kompatibel dengan compiler yang mendukung bahasa pemrograman C++11 atau versi lebih baru. Contoh program dapat dijalankan melalui berbagai IDE dan compiler, seperti Visual Studio Code, Code::Blocks, Dev-C++, Visual Studio, OnlineGDB, dan Programiz C++ Compiler.
+
+| No. | Aspek                  | Keterangan                  |
+| --- | ---------------------- | --------------------------- |
+| 1   | Standar C++            | C++11 atau versi lebih baru |
+| 2   | Visual Studio Code     | Dapat digunakan             |
+| 3   | Code::Blocks           | Dapat digunakan             |
+| 4   | Dev-C++                | Dapat digunakan             |
+| 5   | Visual Studio          | Dapat digunakan             |
+| 6   | OnlineGDB              | Dapat digunakan             |
+| 7   | Programiz C++ Compiler | Dapat digunakan             |
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
