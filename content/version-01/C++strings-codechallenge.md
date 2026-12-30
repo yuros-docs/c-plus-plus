@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Strings Code Challenge
-group: Strings
+title: "C++ Strings Code Challenge"
+group: "c++"
 sorts: 45
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Latihan membuat pesan salam
+description: "Latihan membuat pesan salam"
 ---
 
 ## General
