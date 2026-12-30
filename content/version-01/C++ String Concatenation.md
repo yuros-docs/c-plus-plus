@@ -1,5 +1,5 @@
 ---
-date: 2026-12-2824T10:00:00+07:00
+date: 2026-12-28T10:00:00+07:00
 title: "C++ String Concatenation"
 group: "c++"
 sorts: 36
