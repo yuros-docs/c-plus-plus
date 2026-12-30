@@ -1,10 +1,12 @@
-| date | 2026-12-28 |
-| title | C++ Booleans |
-| group | C++ Booleans Real-Life Example |
-| sorts | 1 |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Contoh penggunaan Boolean untuk menentukan apakah seseorang sudah memenuhi batas usia untuk memilih. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ Booleans"
+group: "C++ Booleans Real-Life Example"
+sorts: 50
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Contoh penggunaan Boolean untuk menentukan apakah seseorang sudah memenuhi batas usia untuk memilih"
+---
 
 ## General
 
@@ -142,16 +144,16 @@ Not old enough to vote.
 ```
 
 ## Security and Privacy
-Tidak ada
+None
 
 ## Technical Summary
 Boolean merupakan tipe data yang hanya memiliki dua nilai, yaitu true dan false. Tipe data ini digunakan untuk merepresentasikan kondisi dan membantu program menentukan keputusan berdasarkan nilai logika.
 
 ## Specifications
-Tidak ada
+None
 
 ## Compatibility
-Tidak ada
+None
 
 ## Reference
 W3Schools. (n.d.). C++ booleans. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_booleans.asp
