@@ -1,150 +1,143 @@
 ---
 date: 2026-12-28T09:00:00+07:00
-title: "C++ Access Specifiers"
-group: "Classes"
-sorts: 18
+title: "C++ Inheritance Access Specifiers"
+group: "Inheritance"
+sorts: 110
 terms: "programming"
 owner: Perisa Zahra Alpasa
-description: "pengatur hak akses anggota class"
+description: "hak akses anggota kelas induk pada kelas turunan"
 ---
-
+ 
 ## General
-### Apa itu?
-Penentu akses mengatur **siapa yang boleh mengakses** anggota class (atribut dan method). Gunanya melindungi data dan merapikan kode.
-
-### Tiga jenisnya
-| Kata kunci | Bisa diakses dari |
-|---|---|
-| `public` | Mana saja, termasuk dari luar class |
-| `private` | Hanya dari dalam class itu sendiri |
-| `protected` | Dalam class itu dan class turunannya (dibahas di materi Inheritance) |
-
-### Contoh public dan private
+### Pengingat
+Ada tiga penentu akses. Sejauh ini yang sering dipakai adalah `public` (bisa diakses dari luar) dan `private` (hanya di dalam class).
+ 
+Yang ketiga, `protected`, mirip `private`, tetapi **class turunan boleh mengaksesnya**.
+ 
+### Contoh
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-class Akun {
-  public:
-    string username;
-  private:
-    string password;
+ 
+class Karyawan {
+  protected:
+    int gaji;
 };
-
+ 
+class Programmer : public Karyawan {
+  public:
+    int bonus;
+    void setGaji(int g) { gaji = g; }     // boleh, karena turunan
+    int getGaji() { return gaji; }
+};
+ 
 int main() {
-  Akun a;
-  a.username = "rani";       // boleh
-  // a.password = "123";     // ERROR: password itu private
-  cout << a.username;
+  Programmer p;
+  p.setGaji(5000);
+  p.bonus = 1000;
+  cout << "Gaji: " << p.getGaji() << "\n";
+  cout << "Bonus: " << p.bonus << "\n";
   return 0;
 }
 ```
-Output: `rani`
-
-### Yang perlu diingat
-- Anggota private masih bisa dipakai lewat method public di class yang sama (lihat materi Encapsulation).
-- Kebiasaan yang baik: jadikan atribut **private** sebisa mungkin, supaya tidak diubah sembarangan.
-- Kalau tidak menulis penentu akses, semua anggota class **otomatis private**.
-
-```cpp
-class Contoh {
-  int x;   // private
-  int y;   // private
-};
+Output:
+```text
+Gaji: 5000
+Bonus: 1000
 ```
-
-### Perumpamaan
-- **public**: teras rumah, siapa pun boleh ke situ.
-- **private**: buku harian terkunci, hanya pemiliknya (atau teman yang dipercaya).
-- **protected**: ruang keluarga, hanya pemilik dan anak-anaknya.
-
+Kalau di `main()` ditulis `p.gaji = 5000;`, akan error karena `main()` berada di luar class.
+ 
 ## Attribute
-public, private, protected. Default class adalah private, default struct adalah public.
-
+protected, serta jenis pewarisan public, protected, dan private.
+ 
 ## Example
-
+ 
 ### code snippet 1
-public
+protected
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-class A { public: int x=1; };
-int main(){ A a; cout<<a.x; }
+ 
+class A { protected: int g=1; };
+class B : public A { public: int get(){return g;} };
+int main(){ cout<<B().get(); }
 ```
 Output: `1`
-
+ 
 ### code snippet 2
-private lewat method
+Pewarisan public
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-class A { int x=2; public: int lihat(){return x;} };
-int main(){ A a; cout<<a.lihat(); }
+ 
+struct A { int x=2; };
+struct B : public A {};
+int main(){ cout<<B().x; }
 ```
 Output: `2`
-
+ 
 ### code snippet 3
-protected di class turunan
+Pewarisan protected
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-class A { protected: int x=3; };
-class B : public A { public: int lihat(){return x;} };
-int main(){ B b; cout<<b.lihat(); }
+ 
+struct A { int x=3; };
+class B : protected A { public: int get(){return x;} };
+int main(){ cout<<B().get(); }
 ```
 Output: `3`
-
+ 
 ### code snippet 4
-struct default public
+Pewarisan private
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-struct S { int x=4; };
-int main(){ S s; cout<<s.x; }
+ 
+struct A { int x=4; };
+class B : private A { public: int get(){return x;} };
+int main(){ cout<<B().get(); }
 ```
 Output: `4`
-
+ 
 ### code snippet 5
-Method private
+private induk lewat method
 ```cpp
 #include <iostream>
 #include <string>
 using namespace std;
-
-class A { int rahasia(){return 5;} public: int buka(){return rahasia();} };
-int main(){ A a; cout<<a.buka(); }
+ 
+class A { int x=5; public: int getX(){return x;} };
+class B : public A {};
+int main(){ cout<<B().getX(); }
 ```
 Output: `5`
-
+ 
 ## Security and Privacy
-
-private mencegah akses tidak sengaja dari kode lain, tetapi bukan enkripsi dan bukan pengamanan data di memori.
-
+ 
+protected membuka data kepada semua class turunan, termasuk yang dibuat orang lain.
+ 
 ## Technical Summary
-Pemeriksaan hak akses dilakukan saat kompilasi.
-
-## Specifications
-
-Satu penentu akses berlaku sampai penentu akses berikutnya.
-
-## Compatibility
-
+Anggota private induk tetap ada di objek anak, tetapi tidak bisa diakses langsung.
+ 
+## Spesifications
+ 
+Jenis pewarisan menentukan batas akses anggota warisan di class anak.
+ 
+## Compability
+ 
 | Teknologi | Kompatibilitas |
 |---|---|
-| Java | Punya public, private, protected, dan package-private |
-| C# | Punya juga internal |
-| Python | Hanya konvensi nama (_ dan __) |
-| C | Tidak ada penentu akses |
-
+| Java | protected juga bisa diakses satu package |
+| C# | Punya protected dan protected internal |
+| Python | Hanya konvensi nama |
+| C | Tidak ada |
+ 
 ## Reference
-
-- W3Schools. (n.d.). *C++ access specifiers*. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_access_specifiers.asp
+ 
+- W3Schools. (n.d.). *C++ inheritance access*. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_inheritance_access.asp
