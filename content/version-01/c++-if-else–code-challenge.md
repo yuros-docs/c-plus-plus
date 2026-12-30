@@ -1,10 +1,12 @@
-| date  | 2026-12-28  |
-| title | C++ If...Else  |
-| group | C++ If...Else – Code Challenge  |
-| sorts | 10  |
-| terms | C++ |
-| owner | Selina Arissa |
-| description | Materi ini berisi latihan pemrograman C++ untuk menerapkan pernyataan if dan else dalam menentukan keputusan berdasarkan kondisi tertentu. |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else – Code Challenge"
+sorts: 59
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Materi ini berisi latihan pemrograman C++ untuk menerapkan pernyataan if dan else dalam menentukan keputusan berdasarkan kondisi tertentu"
+---
 
 ## General
 
@@ -175,17 +177,17 @@ Output:
 Allowed
 ```
 
-### Security and Privacy
-Tidak ada.
+## Security and Privacy
+None
 
-### Technical Summary
+## Technical Summary
 If...Else Code Challenge melatih penggunaan variabel, operator perbandingan, serta pernyataan if dan else. Program menentukan hasil berdasarkan kondisi usia, yaitu menampilkan "Allowed" jika usia minimal 18 tahun dan "Not allowed" jika usia kurang dari 18 tahun.
 
-### Spesifications
-Tidak ada.
+## Spesifications
+None
 
-### Compability
-Tidak ada.
+## Compability
+None
 
-### Reference
+## Reference
 W3Schools. (n.d.). C++ conditions code challenge. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_challenges_conditions.asp
