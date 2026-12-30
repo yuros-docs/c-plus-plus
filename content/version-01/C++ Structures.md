@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T08:15+07:00
+date: 2026-12-28T08:15:00+07:00
 title: Structures (struct) 
 group: c++
 sorts: 2
@@ -205,18 +205,23 @@ Pada program tersebut, string brand digunakan untuk menyimpan merek mobil, strin
     Output:
     Perpustakaan Depok
     5000
-## Security and privacy
+## Security and Privacy
 Struct menyimpan beberapa data dalam satu kelompok, termasuk data pribadi seperti nama dan umur pada contoh data karyawan dan mahasiswa. Setiap member diakses dengan tanda titik (.), jadi tampilkan hanya data yang diperlukan.
 
-## Techinical summary
+## Technical Summary
 Pembahasan ini menjelaskan *struct* untuk mengelompokkan beberapa data berbeda tipe, meliputi pembuatan structure, akses member, dan penggunaan satu structure untuk banyak variabel.
 
-## Spesification
+## Spesifications
 Kata kunci: `struct`
 Tipe data member: `int`, `string`, `bool`
 
 ## Compability
-Struct dapat digunakan bersama array, fungsi, dan pointer.
+| Aspek | Keterangan | 
+| --- | --- |
+| Pointer | Dapat diguunakan dengan pointer |
+| Array | Dapat digunakan bersama array |
+| Fungssi | Dapat digunakan bersama fungsi|
+
 
 ## Reference
 W3Schools. (n.d.). C++ structures (struct
