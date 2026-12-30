@@ -48,6 +48,8 @@ Untuk membuat file, gunakan kelas ofstreamatau fstream, dan tentukan nama file t
     ```
    
 ### code snipet 3 
+
+ ```
     #include <iostream>
     #include <fstream>
     using namespace std;
