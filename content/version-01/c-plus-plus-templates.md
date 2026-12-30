@@ -136,7 +136,7 @@ none
 ## Technical Summary  
 Template merupakan fitur dalam pemrograman yang memudahkan programmer membuat fungsi atau kelas untuk berbagai jenis data. Penggunaan template dapat mengurangi pengulangan kode, membuat program lebih sederhana, serta meningkatkan fleksibilitas dan efisiensi dalam penulisan program.
 
-## Specifications
+## Spesifications
 none
 
 ## Compability  
