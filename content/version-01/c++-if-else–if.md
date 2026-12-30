@@ -1,10 +1,12 @@
-date| 2026-12-28 |
-title| C++ If...Else |
-group| C++ If...Else – if|
-sorts| 3 |
-terms| C++ |
-owner| Selina Arissa |
-description| Dokumentasi mengenai penggunaan pernyataan if dalam C++ untuk menjalankan kode berdasarkan kondisi yang bernilai benar (true). |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else –  If"
+sorts: 52
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Dokumentasi mengenai penggunaan pernyataan if dalam C++ untuk menjalankan kode berdasarkan kondisi yang bernilai benar (true)"
+---
 
 ## General
 
@@ -110,16 +112,16 @@ Output:
 You passed
 
 ## Security and Privacy
-Tidak ada 
+None 
 
 ## Technical Summary
 Pernyataan if menjalankan blok kode apabila kondisi bernilai true. Jika kondisi false, blok kode tersebut dilewati.
 
 ## Spesifications
-Tidak ada 
+None 
 
 ## Compability
-Tidak ada 
+None
 
 ## Reference
 W3Schools. (n.d.). C++ if. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions.asp
