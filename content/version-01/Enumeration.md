@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:11+07:00
 title: C++ Enumeration 
-group: enums
+group: c++
 sorts: 3
 terms: programing 
 owner: Nayla Nurhafizah 
@@ -228,4 +228,4 @@ Nilai awal bawaan: 0
 Enum merupakan bagian dasar C++ dan dapat digunakan bersama variabel, `if`, dan `switch`.
 
 ## References
-W3Schools - C++ Enum: https://www.w3schools.com/cpp/cpp_enum.asp 
+​W3Schools. (n.d.). C++ enumeration (enum). https://www.w3schools.com/cpp/cpp_enum.asp
