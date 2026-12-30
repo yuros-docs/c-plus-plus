@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ C-Style Strings
-group: Strings
+title: "C++ C-Style Strings"
+group: "c++"
 sorts: 43
-terms: programing
+terms: "programing"
 owner: Aisyah nabilah
-description: Teks berbentuk array char warisan bahasa C
+description: "Teks berbentuk array char warisan bahasa C"
 ---
 
 ## General
