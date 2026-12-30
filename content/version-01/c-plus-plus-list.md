@@ -1,6 +1,6 @@
 
 ---
-date: 2026-12-29 22:04:00 +07:00
+date: 2026-12-29T22:04:00+07:00
 title: "c++ list"
 group: "c++ language"
 sorts: 132
@@ -89,6 +89,7 @@ Untuk menghapus elemen dari sebuah daftar, gunakan `delete` .pop_front() untuk m
       // Remove the last element
       cars.pop_back();'''
 
+## Security and Privacy
 
 ## Technical Summary  
 List merupakan bagian dari Standard Template Library (STL) C++ yang menggunakan struktur linked list untuk menghubungkan setiap elemen. Berbeda dengan vector, list tidak mendukung akses langsung berdasarkan indeks, tetapi memungkinkan penambahan dan penghapusan elemen pada bagian awal maupun akhir secara efisien.
