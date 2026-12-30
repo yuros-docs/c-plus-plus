@@ -1,6 +1,5 @@
-DOKUMENTASI 12 c++ classes/objects
 ---
-date: 2026-12-30 14:37:00 +0700
+date: 2026-12-30 14:37:00+0700
 title: c++ classes/objects
 group: c++
 sorts: 12
@@ -47,8 +46,9 @@ int main() {
   cout << myObj.myString;
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
+```cpp
 Membuat beberapa object dari satu class Car dengan nilai atribut yang berbeda.
 #include <iostream>
 #include <string>
@@ -76,8 +76,9 @@ int main() {
   cout << carObj2.brand << " " << carObj2.model << " " << carObj2.year << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Inisialisasi atribut object menggunakan brace initialization (C++11+).
 #include <iostream>
 #include <string>
@@ -94,8 +95,9 @@ int main() {
   cout << b1.title << " (" << b1.pages << " pages)\n";
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
+```cpp
 Menyimpan beberapa object ke dalam std::vector untuk diproses secara berulang.
 #include <iostream>
 #include <string>
@@ -119,8 +121,9 @@ int main() {
   }
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
+```cpp
 Menggunakan pointer ke object dengan operator panah (->) untuk mengakses atribut.
 #include <iostream>
 #include <string>
@@ -140,23 +143,22 @@ int main() {
   cout << ptr->name << " x" << ptr->qty << "\n";
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 Pembuatan class dan object tidak memiliki dampak langsung terhadap keamanan atau privasi. Namun, mengekspos seluruh atribut sebagai public dapat memudahkan modifikasi data yang tidak tervalidasi pada sistem yang lebih besar; pertimbangkan enkapsulasi bila atribut perlu dijaga konsistensinya.
-Technical Summary
+## Technical Summary
  * Ukuran object bergantung pada tata letak (layout), alignment, dan padding dari atribut anggotanya.
  * Object lokal di main() berada di stack dan otomatis hancur saat keluar dari scope.
  * Akses anggota object menggunakan operator . (atau -> untuk pointer).
-Spesifications
+## Spesifications
  * Standar Bahasa: Didukung di semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk atribut bertipe std::string).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh class dan object |
 | Clang | Kompatibel | Mendukung penuh class dan object |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh class dan object |
 | Bahasa C | Tidak Kompatibel | C hanya memiliki struct tanpa access specifier public/private |
-Reference
- * W3Schools – C++ Classes/Objects: https://www.w3schools.com/cpp/cpp_classes.asp
-
+## Reference
+ * W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
