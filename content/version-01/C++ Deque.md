@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Deque (Double-Ended Queue) |
-| group | C++ |
-| sorts | 59 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Deque (Double-Ended Queue), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Deque (Double-Ended Queue)"
+group: "C++"
+sorts: 59
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ Deque (Double-Ended Queue), covering its definition, key concepts, important attributes, and examples of its implementation in C++"
 ---
 
 ## General
-
 `deque` (double-ended queue) adalah sequence container pada C++ STL yang mendukung penyisipan dan penghapusan elemen di kedua ujung (`front` dan `back`) serta akses elemen berbasis indeks.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Operasi utama | `push_front()`, `push_back()`, `pop_front()`, `pop_back()`, `at()`, `[]` |
 
 ## Attribute
-
 Fungsi dan operasi penting
 
 - `push_front(nilai)`: menambahkan elemen di depan.
@@ -34,10 +30,10 @@ Fungsi dan operasi penting
 - Header: `#include <deque>`.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Deque (Double-Ended Queue)**.
 
-### Contoh 1 — Membuat deque
+### code snipet 1
+Membuat deque
 
 ```cpp
 #include <iostream>
@@ -60,7 +56,8 @@ Apel
 Mangga
 ```
 
-### Contoh 2 — Menambah data di depan
+### code snipet 2
+Menambah data di depan
 
 ```cpp
 #include <iostream>
@@ -82,7 +79,8 @@ int main() {
 10 20 30
 ```
 
-### Contoh 3 — Menambah data di belakang
+### code snipet 3
+Menambah data di belakang
 
 ```cpp
 #include <iostream>
@@ -104,7 +102,8 @@ int main() {
 Ayu Bima Cici
 ```
 
-### Contoh 4 — Menghapus dari kedua ujung
+### code snipet 4
+Menghapus dari kedua ujung
 
 ```cpp
 #include <iostream>
@@ -127,7 +126,8 @@ int main() {
 2 3 4
 ```
 
-### Contoh 5 — Mengakses elemen berdasarkan indeks
+### code snipet 5
+Mengakses elemen berdasarkan indeks
 
 ```cpp
 #include <iostream>
@@ -151,23 +151,19 @@ Biru
 ```
 
 ## Security and Privacy
-
 Deque (double-ended queue) adalah struktur data yang memungkinkan penambahan dan penghapusan elemen dari bagian depan maupun belakang.
 
 ## Technical Summary
-
 Deque merupakan container sequence dalam STL. Operasi yang umum digunakan antara lain `push_front()`, `push_back()`, `pop_front()`, `pop_back()`, `front()`, `back()`, `at()`, `size()`, dan `empty()`. Header: `<deque>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<deque>`
 - Tipe data: ditentukan melalui parameter template, misalnya `deque<int>`.
 - Akses: mendukung akses berdasarkan indeks melalui `[]` atau `at()`.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ dengan STL | Didukung | Cocok untuk operasi di kedua ujung |
@@ -175,6 +171,5 @@ Deque merupakan container sequence dalam STL. Operasi yang umum digunakan antara
 | Alternatif `queue` | Pertimbangan | Mendukung indeks dan operasi depan/belakang |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ deque*. https://www.w3schools.com/cpp/cpp_deque.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
