@@ -1,6 +1,5 @@
-DOKUMENTASI 11 c++ oop
 ---
-date: 2026-12-30 14:36:00 +0700
+date: 2026-12-30T14:36:00+07:00
 title: c++ oop
 group: c++
 sorts: 11
@@ -27,7 +26,6 @@ Keunggulan utama OOP meliputi keterbacaan kode yang lebih baik, kemudahan pemeli
 ### code snipet 1
 
 Contoh dasar mendefinisikan *class* dan membuat *object* di C++.
-
 ```cpp
 #include <iostream>
 #include <string>
@@ -47,8 +45,9 @@ int main() {
   cout << myCar.brand << " (" << myCar.year << ")\n";
   return 0;
 }
-
-code snipet 2
+```
+### code snipet 2
+```cpp
 Contoh encapsulation dengan menyembunyikan atribut di private dan mengaksesnya lewat getter/setter.
 #include <iostream>
 using namespace std;
@@ -75,8 +74,9 @@ int main() {
   cout << "Saldo: " << acc.getBalance() << "\n";
   return 0;
 }
-
-code snipet 3
+```
+### code snipet 3
+```cpp
 Contoh inheritance (pewarisan) dari base class Animal ke derived class Dog.
 #include <iostream>
 using namespace std;
@@ -101,8 +101,9 @@ int main() {
   d.bark();
   return 0;
 }
-
-code snipet 4
+```
+### code snipet 4
+```cpp
 Contoh polymorphism menggunakan fungsi virtual dan override.
 #include <iostream>
 using namespace std;
@@ -128,8 +129,9 @@ int main() {
   delete s;
   return 0;
 }
-
-code snipet 5
+```
+### code snipet 5
+```cpp
 Contoh abstraction melalui abstract class dengan pure virtual function.
 #include <iostream>
 using namespace std;
@@ -153,23 +155,23 @@ int main() {
   delete p;
   return 0;
 }
-
-Security and Privacy
+```
+## Security and Privacy
 OOP tidak otomatis menjamin keamanan, tetapi enkapsulasi (private/protected) membantu membatasi akses langsung ke state internal objek dan mengurangi risiko manipulasi data yang tidak valid. Tetap terapkan validasi input, manajemen lifetime memori (sebaiknya gunakan smart pointer daripada new/delete manual), serta access control yang tepat.
-Technical Summary
+## Technical Summary
  * Class bertindak sebagai cetak biru (blueprint), sedangkan object adalah instance konkret di memori.
  * Access specifier di C++ terdiri dari public, protected, dan private.
  * Polymorphism dinamis memanfaatkan virtual table (vtable) dan virtual pointer (vptr).
-Spesifications
+## Spesifications
  * Standar Bahasa: Didukung di semua standar C++ (C++98 hingga C++23).
  * Header Wajib: <iostream> (dan <string> untuk atribut teks).
-Compability
+## Compability
 | Teknologi / Kompilator | Status Kompatibilitas | Keterangan |
 |---|---|---|
 | GCC (g++) | Kompatibel | Mendukung penuh fitur OOP C++ |
 | Clang | Kompatibel | Mendukung penuh fitur OOP C++ |
 | MSVC (Visual Studio) | Kompatibel | Mendukung penuh fitur OOP C++ |
 | Bahasa C | Tidak Kompatibel | C tidak memiliki fitur class, inheritance, atau virtual bawaan |
-Reference
- * W3Schools – C++ OOP: https://www.w3schools.com/cpp/cpp_oop.asp
+## Reference
+ * W3Schools. (n.d.). C++ function return values. https://www.w3schools.com/cpp/cpp_function_return.asp
 
