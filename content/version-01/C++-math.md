@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Math
-group: Math
+title: "C++ Math"
+group: "c++"
 sorts: 46
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Fungsi matematika max, min, sqrt, round, dan log
+description: "Fungsi matematika max, min, sqrt, round, dan log"
 ---
 
 ## General
