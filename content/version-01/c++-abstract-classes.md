@@ -126,11 +126,11 @@ Gunakan virtual destructor bila objek turunan dihapus lewat pointer induk.
 ## Technical Summary
 Turunan yang belum mengisi semua pure virtual function juga menjadi abstract.
 
-## Specifications
+## Spesifications
 
 Tidak ada spesifikasi khusus.
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas |
 |---|---|
