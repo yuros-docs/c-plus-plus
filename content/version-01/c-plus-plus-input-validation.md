@@ -9,7 +9,7 @@ owner: widya cahyaning ababil
 description: "dokumentasi mengenai materi input validasi"
 ---
 
-## General
+## General 
 Saat menggunakan program, pengguna terkadang memasukkan data yang tidak sesuai dengan yang diharapkan. Oleh karena itu, validasi input diperlukan untuk memeriksa apakah data yang dimasukkan sudah benar sebelum program melanjutkan prosesnya.
 Jika input tidak diperiksa terlebih dahulu, program bisa mengalami kesalahan atau tidak berjalan sebagaimana mestinya.
 
