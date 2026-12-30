@@ -1,12 +1,14 @@
-| date | 2026-12-27 22:04:00 +07:00  |
-| :--- | --- |
-| title | c++ input validation  |
-| group |c++ language
-| sorts | 125
-| terms | programming
-| owner | widya cahyaning ababil
-|description | dokumentasi mengenai materi input validasi
+
 ---
+date: 2026-12-27 22:04:00 +07:00
+title: "c++ input validation"
+group: "c++ language"
+sorts: 125
+terms: "programing"
+owner: widya cahyaning ababil
+description: "dokumentasi mengenai materi input validasi"
+---
+
 ## General
 Saat menggunakan program, pengguna terkadang memasukkan data yang tidak sesuai dengan yang diharapkan. Oleh karena itu, validasi input diperlukan untuk memeriksa apakah data yang dimasukkan sudah benar sebelum program melanjutkan prosesnya.
 Jika input tidak diperiksa terlebih dahulu, program bisa mengalami kesalahan atau tidak berjalan sebagaimana mestinya.
@@ -20,60 +22,60 @@ dengan cin untuk menerima input, cout untuk menampilkan pesan, while dan do-whil
 
 Validasi masukan bilangan bulat
 
-      int number;
+      '''int number;
       cout << "Enter a number: ";
       while (!(cin >> number)) {  // Keep asking until the user enters a valid number
         cout << "Invalid input. Try again: ";
         cin.clear(); // Reset input errors
         cin.ignore(10000, '\n'); // Remove bad input
       }
-      cout << "You entered: " << number;
+      cout << "You entered: " << number;'''
 
       
 ### code snipet 2
 
 Validasi rentang angka 
 
-      int number;
+      '''int number;
       do {
         cout << "Choose a number between 1 and 5: ";
         cin >> number;
       } while (number < 1 || number> 5);  // Keep asking until the user enters a number between 1 and 5
 
-      cout << "You chose: " << number;
+      cout << "You chose: " << number;'''
   
 
 ### code snipet 3 
 
-      int age;
+      '''int age;
 
       do {
         cout << "Enter your age (17-60): ";
         cin >> age;
       } while (age < 17 || age > 60);  // Keep asking until the user enters an age between 17 and 60
 
-      cout << "Your age is: " << age;
+      cout << "Your age is: " << age;'''
 
 ### code snipet 4
 Validasi masukkan teks
 
-      string name;
+      '''string name;
       do {
         cout << "Enter your name: ";
         getline(cin, name);
       } while (name.empty());  // Keep asking until the user enters something (name is not empty)
 
-      cout << "Hello, " << name;
+      cout << "Hello, " << name;'''
 
 
 ### code snipet 5
-      string name;
+      '''string name;
     do {
       cout << "Enter your name: ";
       getline(cin, name);
     } while (name.empty());  // Keep asking until the user enters something (name is not empty)
 
-    cout << "Hello, " << name;
+    cout << "Hello, " << name;'''
 
 
 ## Security and Privacy  
@@ -86,7 +88,16 @@ Input validation digunakan untuk memeriksa dan memastikan data pengguna sesuai d
 dengan fungsi cin, cout, getline(), clear(), ignore(), dan empty() untuk melakukan validasi masukan.
 
 ## Compability  
-Fitur validasi input kompatibel dengan berbagai compiler dan IDE yang mendukung C++, seperti GCC, Clang, Microsoft Visual C++, Code::Blocks, Dev-C++, dan Visual Studio Code.
+
+|Teknologi | Keterangan |
+|--------- | ---------|
+|GCC | Kompatibel untuk kompilasi dan validasi program C++|
+|Clang | Mendukung kompilasi dan validasi input pada program C++|
+|Microsoft Visual C++ | Mendukung pengembangan dan validasi program C++|
+|Code::Blocks | IDE yang mendukung pengembangan dan pengujian program C++|
+|Dev-C++ | IDE yang mendukung penulisan dan kompilasi program C++|
+|Visual Studio Code | Mendukung pengembangan dan validasi program C++ melalui ekstensi|
+
 
 ## Reference
 W3Schools. (n.d.). C++ tutorial. https://www.w3schools.com/cpp/default.asp
