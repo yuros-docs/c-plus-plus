@@ -1,10 +1,12 @@
-date| 2026-12-28 |
-title| C++ If...Else |
-group| C++ If...Else –  Else If |
-sorts| 5 |
-terms| C++ |
-owner| Selina Arissa |
-description| Dokumentasi mengenai penggunaan pernyataan else if dalam C++ untuk memeriksa kondisi baru ketika kondisi sebelumnya bernilai salah (false). |
+---
+date: 2026-12-28T09:00:00+07:00
+title: "C++ If-Else"
+group: "C++ If-Else –  Else If"
+sorts: 54
+terms: "C++"
+owner: "Selina Arissa" 
+description: "Dokumentasi mengenai penggunaan pernyataan else if dalam C++ untuk memeriksa kondisi baru ketika kondisi sebelumnya bernilai salah (false)"
+---
 
 ## General
 
@@ -139,16 +141,16 @@ Output:
 Zero
 
 ## Security and Privacy
-Tidak ada 
+None 
 
 ## Technical Summary
 Pernyataan else if digunakan untuk memeriksa beberapa kondisi secara berurutan. Program menjalankan blok kode pertama yang kondisinya bernilai true.      
 
 ## Spesifications
-Tidak ada 
+None 
 
 ## Compability
-Tidak ada 
+None 
 
 ## Reference
 W3Schools. (n.d.). C++ else if. Retrieved December 28, 2026, from https://www.w3schools.com/cpp/cpp_conditions_elseif.asp
