@@ -1,17 +1,14 @@
-| Field | Value |
-|---|---|
-| date | 2026-12-27 |
-| title | C++ Sets (Himpunan) |
-| group | C++ |
-| sorts | 60 |
-| terms | programming |
-| owner | Muhammad Abdul Aziz |
-| description | Dokumentasi materi C++ Sets (Himpunan), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
+---
+date: 2026-12-27
+title: "C++ Sets (Himpunan)"
+group: "C++"
+sorts: 60
+terms: "programming"
+owner: Muhammad Abdul Aziz
+description: "Documentation on C++ Sets, covering their definition, key concepts, important attributes, and examples of their application in C++"
 ---
 
 ## General
-
 `set` adalah associative container pada C++ STL yang menyimpan elemen unik secara terurut berdasarkan aturan perbandingan. Duplikasi nilai otomatis diabaikan.
 
 | Aspek | Keterangan |
@@ -21,7 +18,6 @@
 | Keunikan & urutan | Elemen unik dan tersusun otomatis |
 
 ## Attribute
-
 Fungsi dan operasi penting
 
 - `insert(nilai)`: menambahkan elemen.
@@ -33,10 +29,10 @@ Fungsi dan operasi penting
 - `clear()`: menghapus seluruh elemen.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Sets (Himpunan)**.
 
-### Contoh 1 — Membuat set dan menghilangkan duplikat
+### code snipet 1
+Membuat set dan menghilangkan duplikat
 
 ```cpp
 #include <iostream>
@@ -57,7 +53,8 @@ int main() {
 1 2 4
 ```
 
-### Contoh 2 — Menambahkan elemen
+### code snipet 2
+Menambahkan elemen
 
 ```cpp
 #include <iostream>
@@ -81,7 +78,8 @@ Jeruk
 Mangga
 ```
 
-### Contoh 3 — Menghapus elemen
+### code snipet 3
+Menghapus elemen
 
 ```cpp
 #include <iostream>
@@ -103,7 +101,8 @@ int main() {
 70 90
 ```
 
-### Contoh 4 — Memeriksa apakah data tersedia
+### code snipet 4
+Memeriksa apakah data tersedia
 
 ```cpp
 #include <iostream>
@@ -126,7 +125,8 @@ int main() {
 0
 ```
 
-### Contoh 5 — Menghitung jumlah data
+### code snipet 5
+Menghitung jumlah data
 
 ```cpp
 #include <iostream>
@@ -148,23 +148,19 @@ Jumlah elemen: 4
 ```
 
 ## Security and Privacy
-
 Set adalah container yang menyimpan elemen unik, sehingga nilai yang sama tidak disimpan lebih dari satu kali. Elemen pada `set` tersusun secara terurut berdasarkan aturan perbandingan.
 
 ## Technical Summary
-
 `set` merupakan associative container STL. Operasi pentingnya meliputi `insert()`, `erase()`, `find()`, `count()`, `size()`, dan `empty()`. Header: `<set>`.
 
-## Specifications
-
+## Spesifications
 - Bahasa: C++
 - Pustaka: Standard Template Library (STL)
 - Header: `<set>`
 - Isi: elemen unik dan tersusun
 - Tipe data: ditentukan melalui parameter template, misalnya `set<int>`.
 
-## Compatibility
-
+## Compability
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ dengan STL | Didukung | Memerlukan operator pembanding yang valid |
@@ -172,6 +168,5 @@ Set adalah container yang menyimpan elemen unik, sehingga nilai yang sama tidak 
 | Alternatif `unordered_set` | Pertimbangan | Gunakan jika urutan tidak diperlukan |
 
 ## Reference
-
 W3Schools. (n.d.). *C++ sets*. https://www.w3schools.com/cpp/cpp_sets.asp  
 W3Schools. (n.d.). *C++ tutorial*. https://www.w3schools.com/cpp/default.asp
