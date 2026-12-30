@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T14:21:00 +0700
+date: 2026-12-30T14:21:00+0700
 title: "c++ function parameters - multiple parameters"
 group: "c++"
 sorts: 1
@@ -103,7 +103,7 @@ Bagian ini berisi atribut atau karakteristik yang berkaitan dengan penggunaan be
 ## Example
 
 ### code snipet 1
-
+```
 Contoh dasar dari W3Schools: fungsi `myFunction` menerima dua parameter (`fname` dan `age`).
 
 #include <iostream>
@@ -120,8 +120,9 @@ int main() {
   myFunction("Anja", 30);
   return 0;
 }
-
+```
 ### code snipet 2
+```
 Fungsi dengan tiga parameter berbeda tipe data untuk mencetak ringkasan data mahasiswa.
 #include <iostream>
 #include <string>
@@ -136,8 +137,9 @@ int main() {
   printStudent("Rina", 3, 3.90);
   return 0;
 }
-
+```
 ### code snipet 3
+```
 Mengembalikan hasil perhitungan dari fungsi yang menerima dua parameter numerik.
 #include <iostream>
 using namespace std;
@@ -150,8 +152,9 @@ int main() {
   cout << "Hasil 6 x 7 = " << multiply(6, 7) << "\n";
   return 0;
 }
-
+```
 ### code snipet 4
+```
 Menggunakan parameter bool bersama parameter lain untuk mengubah perilaku keluaran fungsi.
 #include <iostream>
 #include <string>
@@ -170,8 +173,9 @@ int main() {
   greet("Budi", false);
   return 0;
 }
-
+```
 ### code snipet 5
+```
 Memanggil fungsi berparameter ganda menggunakan variabel yang sudah diinisialisasi sebelumnya.
 #include <iostream>
 #include <string>
@@ -187,7 +191,7 @@ int main() {
   showItem(product, total);
   return 0;
 }
-
+```
 ## Security and Privacy
 Penggunaan beberapa parameter dalam fungsi C++ pada dasarnya tidak menimbulkan risiko keamanan dan privasi secara langsung. Namun, terdapat beberapa hal yang perlu diperhatikan dalam penerapannya:
 
