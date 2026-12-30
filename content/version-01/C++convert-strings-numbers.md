@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Convert Strings and Numbers
-group: Strings
+title: "C++ Convert Strings and Numbers"
+group: "c++"
 sorts: 44
-terms: programing
+terms: "programing"
 owner: Aisyah nabilah
-description: Mengubah teks menjadi angka dan sebaliknya
+description: "Mengubah teks menjadi angka dan sebaliknya"
 ---
 
 ## General
