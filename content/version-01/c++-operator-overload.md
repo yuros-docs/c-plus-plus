@@ -154,11 +154,11 @@ Operator yang perilakunya tidak sesuai dugaan bisa menimbulkan bug. Saat menimpa
 ## Technical Summary
 Operator yang ditimpa adalah fungsi bernama operator diikuti simbolnya, baik sebagai method maupun fungsi di luar class.
  
-## Specifications
+## Spesifications
  
 Minimal satu operand harus bertipe buatan pengguna. Jumlah operand dan urutan prioritas operator tidak bisa diubah.
  
-## Compatibility
+## Compability
  
 | Teknologi | Kompatibilitas |
 |---|---|
