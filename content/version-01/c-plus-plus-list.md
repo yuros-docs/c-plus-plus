@@ -1,11 +1,11 @@
-| Date | 2026-12-29 22:04:00 +07:00|
+| date | 2026-12-29 22:04:00 +07:00|
 | :--- | --- |
-| Title | C++ List  |
-| Group |C++ Data Structures
-| Sorts | 132
-| Terms | Programming
-| Owner | Widya Cahyaning Ababil
-|Description | Dokumentasi penggunaan list dalam C++ untuk menyimpan, mengakses, mengubah, serta menambahkan elemen pada bagian awal maupun akhir daftar.
+| title | C++ list  |
+| group |C++ language
+| sorts | 132
+| terms | programming
+| owner | widya cahyaning ababil
+|description | dokumentasi penggunaan list dalam C++ untuk menyimpan, mengakses, mengubah, serta menambahkan elemen pada bagian awal maupun akhir daftar.
 ---
 ## General  
 
