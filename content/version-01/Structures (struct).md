@@ -1,7 +1,7 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T08:15+07:00
 title: Structures (struct) 
-group: Structures
+group: c++
 sorts: 2
 terms: programing 
 owner: Nayla Nurhafizah 
