@@ -1,8 +1,8 @@
 ---
 date: 2026-12-28T07:39+07:00
 title: Array Code Challenge 
-group: Array 
-sorts: 1 
+group: c++
+sorts: 81 
 terms: programing 
 owner: Nayla Nurhafizah 
 description: untuk menyimpan dan mengakses beberapa tipe data yang sama dalam satu variabel 
