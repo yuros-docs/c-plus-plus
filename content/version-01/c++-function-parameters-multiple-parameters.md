@@ -1,4 +1,3 @@
-DOKUMENTASI 1 c++ function parameters - multiple parameters
 ---
 date: 2026-12-30T14:21:00 +0700
 title: "c++ function parameters - multiple parameters"
@@ -10,8 +9,6 @@ description: "explanation and examples of passing multiple parameters to functio
 ---
 
 ## General
-
-
 Dalam bahasa pemrograman C++, kita dapat menambahkan sebanyak mungkin parameter ke dalam sebuah fungsi sesuai dengan kebutuhan program.
 
 Parameter merupakan variabel yang digunakan di dalam fungsi untuk menerima informasi atau nilai yang dikirimkan ketika fungsi tersebut dipanggil.
@@ -219,7 +216,7 @@ Ringkasan teknis:
 
 * Fungsi dapat digunakan berulang kali dengan argumen yang berbeda.
 
-## Specifications
+## Spesifications
 Bagian ini tidak memiliki spesifikasi teknis khusus yang ditetapkan secara terpisah dalam halaman W3Schools. Ketentuan penggunaan beberapa parameter mengikuti aturan sintaks dan pemanggilan fungsi dalam bahasa C++.
 
 ## Compability
