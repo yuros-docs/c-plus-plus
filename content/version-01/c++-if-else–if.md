@@ -36,15 +36,18 @@ Contoh lainnya menggunakan variabel "x" dan "y" untuk melakukan perbandingan. W3
 - "cout": perintah untuk menampilkan keluaran.
 - "{ }": tanda pembuka dan penutup blok kode.
 
+
 ## Example
 
 Berikut lima contoh penggunaan pernyataan "if". Tiga contoh pertama mengikuti contoh pada W3Schools, sedangkan dua contoh terakhir merupakan variasi penerapan materi.
 
 ### code snipet 1
 
+```cpp
 if (20 > 18) {
     cout << "20 is greater than 18";
 }
+```
 
 Penjelasan: Program memeriksa apakah 20 lebih besar dari 18. Karena kondisi benar, pesan ditampilkan.
 
@@ -54,12 +57,14 @@ Output:
 
 ### code snipet 2
 
+```cpp
 int x = 20;
 int y = 18;
 
 if (x > y) {
     cout << "x is greater than y";
 }
+```
 
 Penjelasan: Program membandingkan nilai variabel "x" dan "y". Karena 20 lebih besar dari 18, program menampilkan pesan.
 
@@ -69,6 +74,7 @@ x is greater than y
 
 ### code snipet 3
 
+```cpp
 int x = 20;
 int y = 18;
 bool isGreater = x > y;
@@ -76,6 +82,7 @@ bool isGreater = x > y;
 if (isGreater) {
     cout << "x is greater than y";
 }
+```
 
 Penjelasan: Hasil perbandingan "x > y" disimpan dalam variabel boolean "isGreater". Karena nilainya "true", blok "if" dijalankan.
 
@@ -85,11 +92,13 @@ x is greater than y
 
 ### code snipet 4
 
+```cpp
 int age = 20;
 
 if (age >= 18) {
     cout << "You are an adult";
 }
+```
 
 Penjelasan: Program memeriksa apakah umur minimal 18 tahun. Karena umur bernilai 20, kondisi benar dan pesan ditampilkan.
 
@@ -99,11 +108,13 @@ You are an adult
 
 ### code snipet 5
 
+```cpp
 int score = 85;
 
 if (score >= 75) {
     cout << "You passed";
 }
+```
 
 Penjelasan: Program memeriksa apakah nilai minimal 75. Karena nilai 85 memenuhi kondisi, program menampilkan pesan kelulusan.
 
