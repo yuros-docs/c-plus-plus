@@ -66,4 +66,4 @@ cout << besar; // Output: B
 |char dan wchar_t didukung penuh sejak C++98 hingga C++23| Dukungan Unicode spesifik ditambahkan pada C++11 (char16_t, char32_t) dan C++20 (char8_t)|
 
 ## Reference 
-W3Schools C++ Tutorial(https://www.w3schools.com/cpp/)
+W3Schools C++ Tutorial(https://www.w3schools.com/cpp/) (2024)
