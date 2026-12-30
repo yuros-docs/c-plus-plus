@@ -7,11 +7,9 @@
 | terms | programming |
 | owner | Muhammad Abdul Aziz |
 | description | Dokumentasi materi C++ Namespaces (Ruang Nama), mencakup pengertian, konsep utama, atribut penting, dan contoh penerapan dalam C++. |
-
 ---
 
 ## General
-
 Namespace adalah ruang lingkup bernama untuk mengelompokkan identifier (variabel, fungsi, kelas) agar tidak terjadi benturan nama, terutama pada proyek besar atau integrasi pustaka.
 
 | Aspek | Keterangan |
@@ -21,7 +19,6 @@ Namespace adalah ruang lingkup bernama untuk mengelompokkan identifier (variabel
 | Deklarasi singkat | `using namespace ...` / `using ...::...` |
 
 ## Attribute
-
 Cara menggunakan namespace
 
 - Membuat namespace dengan kata kunci `namespace`.
@@ -30,11 +27,9 @@ Cara menggunakan namespace
 - Menggunakan `using nama::anggota;` jika hanya ingin mengambil anggota tertentu.
 
 ## Example
-
 Berikut lima potongan kode untuk memperlihatkan penerapan konsep **C++ Namespaces (Ruang Nama)**.
 
-### Contoh 1 — Mengakses anggota dengan operator `::`
-
+### Contoh 1 — Mengakses anggota dengan operator 
 ```cpp
 #include <iostream>
 using namespace std;
@@ -57,7 +52,6 @@ UIN Jakarta
 ```
 
 ### Contoh 2 — Menggunakan dua namespace dengan nama variabel sama
-
 ```cpp
 #include <iostream>
 using namespace std;
@@ -168,15 +162,12 @@ int main() {
 ```
 
 ## Security and Privacy
-
 Namespace adalah ruang lingkup bernama yang digunakan untuk mengelompokkan fungsi, variabel, dan kelas serta mencegah benturan nama dalam program.
 
 ## Technical Summary
-
 Namespace dibuat menggunakan kata kunci `namespace`. Anggota namespace dapat diakses dengan operator cakupan `::`, misalnya `std::cout`. Program juga dapat memakai deklarasi `using` untuk mempersingkat penulisan, tetapi penggunaannya perlu dibatasi agar tidak menimbulkan konflik nama.
 
 ## Specifications
-
 - Bahasa: C++
 - Kata kunci: `namespace`
 - Operator akses: `::`
@@ -184,7 +175,6 @@ Namespace dibuat menggunakan kata kunci `namespace`. Anggota namespace dapat dia
 - Penggunaan: mengelompokkan identifier dan mengurangi konflik nama.
 
 ## Compatibility
-
 | Komponen | Status Kompatibilitas | Catatan |
 |---|---|---|
 | Compiler C++ modern (GCC, Clang, MSVC) | Didukung | Fitur dasar tersedia sejak C++98 |
