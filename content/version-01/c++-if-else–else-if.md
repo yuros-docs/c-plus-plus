@@ -50,6 +50,7 @@ Berikut lima contoh penggunaan pernyataan "else if". Dua contoh pertama mengikut
 
 ### code snipet 1
 
+```cpp
 int time = 16;
 
 if (time < 12) {
@@ -59,8 +60,9 @@ if (time < 12) {
 } else {
     cout << "Good evening.";
 }
+```
 
-Penjelasan: Program memeriksa nilai "time". Kondisi pertama bernilai "false" karena 16 tidak kurang dari 12. Kondisi kedua bernilai "true" karena 16 kurang dari 18. Oleh karena itu, program menampilkan ""Good day."".
+Penjelasan: Program memeriksa nilai "time". Kondisi pertama bernilai "false" karena 16 tidak kurang dari 12. Kondisi kedua bernilai "true" karena 16 kurang dari 18. Oleh karena itu, program menampilkan "Good day.".
 
 Output:
 
@@ -68,6 +70,7 @@ Good day.
 
 ### code snipet 2
 
+```cpp
 int time = 16;
 bool isMorning = time < 12;
 bool isDay = time < 18;
@@ -79,8 +82,9 @@ if (isMorning) {
 } else {
     cout << "Good evening.";
 }
+```
 
-Penjelasan: Program menyimpan hasil pemeriksaan kondisi ke dalam variabel boolean "isMorning" dan "isDay". Karena "isMorning" bernilai "false" dan "isDay" bernilai "true", program menampilkan ""Good day."".
+Penjelasan: Program menyimpan hasil pemeriksaan kondisi ke dalam variabel boolean "isMorning" dan "isDay". Karena "isMorning" bernilai "false" dan "isDay" bernilai "true", program menampilkan "Good day.".
 
 Output:
 
@@ -88,6 +92,7 @@ Good day.
 
 ### code snipet 3
 
+```cpp
 int score = 85;
 
 if (score >= 90) {
@@ -97,8 +102,9 @@ if (score >= 90) {
 } else {
     cout << "Grade C";
 }
+```
 
-Penjelasan: Program memeriksa nilai berdasarkan beberapa kondisi. Nilai 85 tidak memenuhi kondisi pertama, tetapi memenuhi kondisi kedua. Oleh karena itu, program menampilkan ""Grade B"".
+Penjelasan: Program memeriksa nilai berdasarkan beberapa kondisi. Nilai 85 tidak memenuhi kondisi pertama, tetapi memenuhi kondisi kedua. Oleh karena itu, program menampilkan "Grade B".
 
 Output:
 
@@ -106,6 +112,7 @@ Grade B
 
 ### code snipet 4
 
+```cpp
 int age = 17;
 
 if (age < 13) {
@@ -115,8 +122,9 @@ if (age < 13) {
 } else {
     cout << "Adult";
 }
+```
 
-Penjelasan: Program memeriksa kategori umur. Karena umur 17 tidak kurang dari 13 tetapi kurang dari 18, program menampilkan ""Teenager"".
+Penjelasan: Program memeriksa kategori umur. Karena umur 17 tidak kurang dari 13 tetapi kurang dari 18, program menampilkan "Teenager".
 
 Output:
 
@@ -124,6 +132,7 @@ Teenager
 
 ### code snipet 5
 
+```cpp
 int number = 0;
 
 if (number > 0) {
@@ -133,6 +142,7 @@ if (number > 0) {
 } else {
     cout << "Zero";
 }
+```
 
 Penjelasan: Program memeriksa apakah bilangan positif atau negatif. Karena nilai "number" adalah 0, kedua kondisi bernilai "false", sehingga program menjalankan blok "else".
 
