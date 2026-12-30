@@ -1,11 +1,11 @@
 ---
 date: 2026-12-28T10:00:00+07:00
-title: C++ Boolean Expressions
-group: Booleans
+title: "C++ Boolean Expressions"
+group: "c++"
 sorts: 49
-terms: programing
+terms: "programing"
 owner: Aisyah Nabilah
-description: Membandingkan nilai dan menyimpan hasilnya
+description: "Membandingkan nilai dan menyimpan hasilnya"
 ---
 
 ## General
