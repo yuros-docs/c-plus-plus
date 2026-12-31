@@ -145,6 +145,6 @@ Konsep parameter fungsi pada contoh ini tidak memiliki dampak langsung terhadap 
 | Clang | Kompatibel | Mendukung penuh sintaks dasar fungsi dan float |
 | MSVC (Visual Studio) | Kompatibel | Berjalan tanpa perubahan kode |
 | C Standard Library | Perlu Penyesuaian | C menggunakan printf/scanf alih-alih cout/cin |
-Reference
+## Reference
  * W3Schools. (n.d.). C++ function parameters real-life example. https://www.w3schools.com/cpp/cpp_function_param_examples.asp
 
